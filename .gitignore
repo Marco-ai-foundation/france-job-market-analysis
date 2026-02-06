@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.idea/
+.env
+data/raw/*.csv
+*.ipynb_checkpoints/
