@@ -1,0 +1,1471 @@
+id,poste,ville,contrat,experience,salaire_annuel,competences,teletravail,date_publication,mois_publication,trimestre,salaire_mensuel
+JOB-0001,Data Engineer,Paris,CDI,Junior (0-2 ans),60110,"Python, AWS, Docker, Spark",Hybride,2024-01-17,1,1,5009
+JOB-0002,Data Analyst,Paris,CDI,Junior (0-2 ans),41239,"Pandas, Tableau",Hybride,2024-04-22,4,2,3436
+JOB-0003,Data Scientist,Paris,Alternance,Senior (5+ ans),75198,"PyTorch, SQL",Hybride,2024-05-22,5,2,6266
+JOB-0004,Data Analyst,Rennes,CDI,Junior (0-2 ans),40191,"Excel, Pandas",Présentiel,2024-05-15,5,2,3349
+JOB-0005,ML Engineer,Bordeaux,CDI,Senior (5+ ans),65956,"Python, MLflow, Docker",Présentiel,2024-11-12,11,4,5496
+JOB-0006,BI Analyst,Paris,CDI,Junior (0-2 ans),45154,"Power BI, Tableau, SQL, Excel",Full remote,2024-07-13,7,3,3762
+JOB-0007,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),40466,"Pandas, Excel",Présentiel,2024-12-15,12,4,3372
+JOB-0008,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),54426,"Airflow, Docker",Hybride,2024-11-23,11,4,4535
+JOB-0009,Data Engineer,Paris,CDI,Senior (5+ ans),77714,"SQL, Python",Hybride,2024-07-24,7,3,6476
+JOB-0010,Data Analyst,Paris,Stage,Senior (5+ ans),61320,"Python, Power BI, Tableau",Présentiel,2024-08-22,8,3,5110
+JOB-0011,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),47937,"Tableau, Power BI, Pandas, Python",Full remote,2024-03-11,3,1,3994
+JOB-0012,Data Scientist,Paris,CDI,Junior (0-2 ans),49184,"Scikit-learn, SQL, Python, PyTorch",Hybride,2024-11-01,11,4,4098
+JOB-0013,MLOps Engineer,Lyon,Stage,Senior (5+ ans),76949,"Terraform, Docker",Présentiel,2024-10-01,10,4,6412
+JOB-0014,ML Engineer,Bordeaux,CDI,Junior (0-2 ans),50433,"Kubernetes, Python",Présentiel,2025-01-03,1,1,4202
+JOB-0015,Data Analyst,Lyon,CDI,Senior (5+ ans),50311,"Excel, Tableau, Python, SQL",Hybride,2025-01-25,1,1,4192
+JOB-0016,Data Analyst,Rennes,Stage,Senior (5+ ans),50051,"Excel, Power BI, SQL, Tableau",Hybride,2024-06-06,6,2,4170
+JOB-0017,Data Analyst,Paris,CDD,Junior (0-2 ans),47632,"Power BI, SQL, Python, Tableau",Présentiel,2024-08-31,8,3,3969
+JOB-0018,NLP Engineer,Paris,CDI,Intermédiaire (2-5 ans),77703,"BERT, Hugging Face",Présentiel,2024-06-08,6,2,6475
+JOB-0019,Data Scientist,Nantes,CDI,Senior (5+ ans),64555,"Python, Scikit-learn, Statistiques",Full remote,2024-06-22,6,2,5379
+JOB-0020,Data Analyst,Lyon,CDD,Junior (0-2 ans),38385,"Pandas, SQL, Python, Tableau",Full remote,2024-06-18,6,2,3198
+JOB-0021,Data Analyst,Paris,CDD,Junior (0-2 ans),47605,"Pandas, Tableau",Présentiel,2024-08-30,8,3,3967
+JOB-0022,Data Analyst,Lyon,CDI,Junior (0-2 ans),43666,"Power BI, Excel, Pandas, Python",Hybride,2025-01-08,1,1,3638
+JOB-0023,Data Analyst,Nantes,CDD,Junior (0-2 ans),44274,"Excel, SQL, Python, Tableau",Full remote,2024-10-01,10,4,3689
+JOB-0024,Data Scientist,Paris,CDI,Junior (0-2 ans),51241,"SQL, Statistiques",Full remote,2024-01-26,1,1,4270
+JOB-0025,Data Engineer,Lyon,CDI,Junior (0-2 ans),52849,"SQL, Airflow",Hybride,2024-09-03,9,3,4404
+JOB-0026,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),48354,"Excel, Power BI, Pandas",Hybride,2024-12-22,12,4,4029
+JOB-0027,NLP Engineer,Grenoble,CDD,Intermédiaire (2-5 ans),52747,"Hugging Face, spaCy",Full remote,2024-01-30,1,1,4395
+JOB-0028,Data Engineer,Lyon,Alternance,Junior (0-2 ans),54167,"Airflow, AWS, SQL, Python",Présentiel,2024-02-11,2,1,4513
+JOB-0029,BI Analyst,Paris,CDI,Senior (5+ ans),57497,"SQL, DAX, Power BI",Présentiel,2024-10-31,10,4,4791
+JOB-0030,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),46217,"Excel, Python, Pandas",Full remote,2024-05-15,5,2,3851
+JOB-0031,Data Scientist,Non renseigné,CDI,Intermédiaire (2-5 ans),50005,"Python, SQL",Présentiel,2024-10-15,10,4,4167
+JOB-0032,MLOps Engineer,Paris,CDI,Junior (0-2 ans),62856,"Docker, Kubernetes, CI/CD",Hybride,2024-03-21,3,1,5238
+JOB-0033,Data Scientist,Lyon,CDI,Senior (5+ ans),61899,"Statistiques, Python, TensorFlow, SQL",Full remote,2024-03-09,3,1,5158
+JOB-0034,Data Analyst,Marseille,Alternance,Junior (0-2 ans),42734,"Tableau, Python, Excel",Full remote,2024-12-17,12,4,3561
+JOB-0035,Data Engineer,Paris,CDI,Senior (5+ ans),72757,"Python, Airflow",Hybride,2024-01-23,1,1,6063
+JOB-0036,Data Analyst,Bordeaux,CDD,Junior (0-2 ans),36528,"Power BI, Tableau, Pandas, Excel",Full remote,2024-02-27,2,1,3044
+JOB-0037,Data Analyst,Marseille,Stage,Intermédiaire (2-5 ans),43556,"Tableau, Pandas, Python",Hybride,2024-03-06,3,1,3629
+JOB-0038,Data Analyst,Paris,Stage,Senior (5+ ans),56223,"Excel, Python",Présentiel,2024-05-07,5,2,4685
+JOB-0039,Data Engineer,Paris,CDD,Senior (5+ ans),81463,"Docker, SQL, AWS, Python",Full remote,2024-07-30,7,3,6788
+JOB-0040,Data Analyst,Bordeaux,CDI,Senior (5+ ans),50393,"Pandas, Python, Excel, SQL",Présentiel,2024-02-25,2,1,4199
+JOB-0041,Data Scientist,Paris,CDI,Junior (0-2 ans),58410,"TensorFlow, PyTorch, Scikit-learn",Full remote,2024-01-13,1,1,4867
+JOB-0042,Data Engineer,Paris,CDI,Junior (0-2 ans),61447,"Spark, AWS, Airflow",Présentiel,2024-10-01,10,4,5120
+JOB-0043,Data Scientist,Paris,Alternance,Junior (0-2 ans),56939,"TensorFlow, Python, Statistiques, PyTorch",Hybride,2024-06-25,6,2,4744
+JOB-0044,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),60503,"AWS, SQL, Spark",Full remote,2024-12-28,12,4,5041
+JOB-0045,Data Scientist,Lyon,Alternance,Intermédiaire (2-5 ans),62787,"PyTorch, Scikit-learn, TensorFlow, Statistiques",Full remote,2024-12-06,12,4,5232
+JOB-0047,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),62206,"Docker, SQL, Spark",Hybride,2024-10-07,10,4,5183
+JOB-0049,Data Analyst,Lyon,Stage,Senior (5+ ans),48152,"Pandas, SQL",Hybride,2024-09-20,9,3,4012
+JOB-0050,Data Engineer,Toulouse,CDI,Senior (5+ ans),63585,"Docker, Spark",Full remote,2024-04-11,4,2,5298
+JOB-0051,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),50534,"Power BI, Pandas",Présentiel,2024-10-21,10,4,4211
+JOB-0052,Data Analyst,Non renseigné,CDI,Junior (0-2 ans),42555,"Pandas, SQL, Tableau, Python",Full remote,2024-03-31,3,1,3546
+JOB-0053,ML Engineer,Nantes,CDI,Intermédiaire (2-5 ans),72457,"Kubernetes, PyTorch",Hybride,2024-12-07,12,4,6038
+JOB-0054,Data Scientist,Lyon,CDI,Senior (5+ ans),61021,"Statistiques, PyTorch, SQL",Présentiel,2024-08-16,8,3,5085
+JOB-0055,BI Analyst,Bordeaux,CDI,Junior (0-2 ans),36843,"ETL, Tableau",Présentiel,2024-09-05,9,3,3070
+JOB-0056,Data Engineer,Paris,CDI,Junior (0-2 ans),60937,"Spark, Docker, Python",Full remote,2024-03-18,3,1,5078
+JOB-0057,Data Analyst,Nantes,Alternance,Junior (0-2 ans),44692,"Excel, Tableau, Power BI",Hybride,2024-02-01,2,1,3724
+JOB-0058,Data Analyst,Non renseigné,Stage,Intermédiaire (2-5 ans),53903,"SQL, Tableau, Power BI, Python",Full remote,2024-06-29,6,2,4491
+JOB-0059,Data Analyst,Paris,Alternance,Senior (5+ ans),58276,"Pandas, Tableau, Python, Power BI",Full remote,2024-05-19,5,2,4856
+JOB-0060,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),54235,"PyTorch, Scikit-learn, SQL",Full remote,2024-11-14,11,4,4519
+JOB-0061,Data Scientist,Strasbourg,CDD,Intermédiaire (2-5 ans),51297,"PyTorch, SQL",Full remote,2024-08-24,8,3,4274
+JOB-0062,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),47144,"Power BI, Excel, Pandas",Hybride,2024-02-11,2,1,3928
+JOB-0063,Data Scientist,Bordeaux,CDI,Senior (5+ ans),67629,"PyTorch, Python",Présentiel,2024-01-21,1,1,5635
+JOB-0064,ML Engineer,Rennes,CDI,Junior (0-2 ans),57467,"PyTorch, FastAPI",Hybride,2024-12-08,12,4,4788
+JOB-0065,Data Analyst,Rennes,CDI,Junior (0-2 ans),36016,"Python, Tableau, SQL",Full remote,2024-06-08,6,2,3001
+JOB-0066,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),55049,"Power BI, Python, SQL",Présentiel,2024-12-19,12,4,4587
+JOB-0067,ML Engineer,Paris,CDD,Intermédiaire (2-5 ans),70758,"MLflow, Python, FastAPI, PyTorch",Présentiel,2024-08-07,8,3,5896
+JOB-0068,Data Engineer,Paris,CDD,Junior (0-2 ans),52759,"Airflow, Python, Docker",Hybride,2024-11-21,11,4,4396
+JOB-0069,BI Analyst,Lyon,CDI,Junior (0-2 ans),42268,"ETL, Tableau, Excel, Power BI",Hybride,2025-01-09,1,1,3522
+JOB-0070,Data Engineer,Paris,CDI,Senior (5+ ans),76920,"Airflow, SQL, Docker",Présentiel,2024-11-08,11,4,6410
+JOB-0071,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),71512,"SQL, Spark, AWS",Hybride,2024-05-23,5,2,5959
+JOB-0072,BI Analyst,Nantes,CDI,Junior (0-2 ans),37859,"SQL, Power BI",Présentiel,2024-07-27,7,3,3154
+JOB-0073,Data Scientist,Bordeaux,CDD,Intermédiaire (2-5 ans),53331,"SQL, Python, Statistiques",Hybride,2024-04-23,4,2,4444
+JOB-0074,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),63906,"Statistiques, TensorFlow, SQL, PyTorch",Présentiel,2024-06-18,6,2,5325
+JOB-0075,Data Scientist,Lyon,CDI,Junior (0-2 ans),50684,"Scikit-learn, TensorFlow, Python, Statistiques",Présentiel,2025-01-25,1,1,4223
+JOB-0076,Data Engineer,Paris,Alternance,Junior (0-2 ans),60039,"AWS, Docker, Spark, Python",Full remote,2024-05-31,5,2,5003
+JOB-0077,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52067,"SQL, Pandas, Excel",Présentiel,2024-03-05,3,1,4338
+JOB-0078,Data Engineer,Bordeaux,CDI,Junior (0-2 ans),47062,"Airflow, Docker, AWS",Hybride,2024-04-04,4,2,3921
+JOB-0079,NLP Engineer,Paris,Alternance,Junior (0-2 ans),65328,"Transformers, LangChain",Full remote,2024-10-22,10,4,5444
+JOB-0080,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),76148,"Python, SQL, Docker",Présentiel,2025-01-26,1,1,6345
+JOB-0081,Data Scientist,Non renseigné,CDD,Senior (5+ ans),68006,"SQL, PyTorch, TensorFlow",Présentiel,2024-08-07,8,3,5667
+JOB-0082,Data Scientist,Toulouse,CDD,Intermédiaire (2-5 ans),49568,"PyTorch, Scikit-learn",Hybride,2024-12-04,12,4,4130
+JOB-0083,Data Analyst,Paris,CDD,Junior (0-2 ans),46532,"Power BI, Tableau, Pandas",Hybride,2024-01-17,1,1,3877
+JOB-0084,Data Analyst,Nantes,Alternance,Intermédiaire (2-5 ans),42027,"Python, Excel, Pandas, Power BI",Full remote,2024-10-05,10,4,3502
+JOB-0085,Data Analyst,Paris,CDI,Junior (0-2 ans),43349,"Python, Excel",Présentiel,2025-01-18,1,1,3612
+JOB-0086,ML Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),68422,"FastAPI, Kubernetes, Docker",Présentiel,2024-10-03,10,4,5701
+JOB-0087,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),60096,"Statistiques, TensorFlow, Python",Full remote,2024-04-27,4,2,5008
+JOB-0088,NLP Engineer,Lille,CDD,Senior (5+ ans),65328,"spaCy, BERT, Python, Transformers",Hybride,2024-09-22,9,3,5444
+JOB-0089,Data Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),56736,"Airflow, Python, Docker, SQL",Hybride,2024-06-19,6,2,4728
+JOB-0090,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),54499,"TensorFlow, SQL, Python",Hybride,2024-02-15,2,1,4541
+JOB-0091,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),70133,"Python, Statistiques, SQL, Scikit-learn",Full remote,2024-04-06,4,2,5844
+JOB-0093,BI Analyst,Paris,CDD,Junior (0-2 ans),44725,"DAX, Power BI, ETL, Excel",Présentiel,2024-01-08,1,1,3727
+JOB-0094,Data Engineer,Paris,Stage,Senior (5+ ans),75395,"Python, SQL, Airflow",Présentiel,2024-05-29,5,2,6282
+JOB-0095,Data Scientist,Paris,Alternance,Senior (5+ ans),76111,"SQL, Statistiques",Full remote,2024-07-15,7,3,6342
+JOB-0096,Data Analyst,Toulouse,Alternance,Junior (0-2 ans),38099,"Excel, Power BI",Hybride,2024-09-16,9,3,3174
+JOB-0097,Data Analyst,Paris,Alternance,Senior (5+ ans),58969,"Pandas, Power BI, Python, Tableau",Présentiel,2024-09-04,9,3,4914
+JOB-0098,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),55392,"Scikit-learn, PyTorch, SQL",Full remote,2024-07-29,7,3,4616
+JOB-0099,Data Analyst,Bordeaux,Alternance,Senior (5+ ans),47392,"Pandas, Python, Power BI",Full remote,2024-03-05,3,1,3949
+JOB-0100,Data Scientist,Toulouse,Alternance,Senior (5+ ans),67215,"Python, Statistiques, SQL",Full remote,2025-01-04,1,1,5601
+JOB-0101,Data Analyst,Marseille,Stage,Junior (0-2 ans),37454,"Excel, Tableau, Power BI",Présentiel,2024-02-11,2,1,3121
+JOB-0102,BI Analyst,Marseille,Alternance,Intermédiaire (2-5 ans),41645,"ETL, Excel, SQL",Présentiel,2024-02-05,2,1,3470
+JOB-0103,Data Analyst,Nantes,CDI,Junior (0-2 ans),43996,"Power BI, SQL",Présentiel,2024-12-26,12,4,3666
+JOB-0104,BI Analyst,Paris,CDD,Senior (5+ ans),49140,"Tableau, SQL",Hybride,2024-07-02,7,3,4095
+JOB-0105,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),66659,"Scikit-learn, PyTorch",Full remote,2024-11-08,11,4,5554
+JOB-0106,BI Analyst,Toulouse,CDI,Senior (5+ ans),48154,"Power BI, Excel",Présentiel,2024-05-10,5,2,4012
+JOB-0107,Data Scientist,Nantes,Alternance,Intermédiaire (2-5 ans),56762,"PyTorch, Statistiques, Scikit-learn",Full remote,2024-08-14,8,3,4730
+JOB-0108,NLP Engineer,Grenoble,CDI,Senior (5+ ans),70056,"spaCy, Transformers, LangChain, Python",Hybride,2024-09-04,9,3,5838
+JOB-0109,Data Analyst,Paris,CDI,Junior (0-2 ans),49576,"Excel, SQL, Power BI, Python",Full remote,2024-10-16,10,4,4131
+JOB-0110,BI Analyst,Bordeaux,Stage,Senior (5+ ans),43840,"Excel, Tableau, Power BI, DAX",Hybride,2024-04-22,4,2,3653
+JOB-0111,Data Engineer,Toulouse,CDD,Intermédiaire (2-5 ans),50502,"Docker, SQL, Python, Spark",Présentiel,2024-01-21,1,1,4208
+JOB-0112,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),61996,"TensorFlow, PyTorch",Présentiel,2024-07-31,7,3,5166
+JOB-0113,Data Analyst,Non renseigné,CDI,Senior (5+ ans),62171,"Tableau, Excel, Python, Power BI",Hybride,2024-05-31,5,2,5180
+JOB-0114,Data Engineer,Paris,CDI,Senior (5+ ans),79278,"SQL, Airflow",Présentiel,2024-07-06,7,3,6606
+JOB-0115,Data Analyst,Paris,CDI,Junior (0-2 ans),45411,"Pandas, Excel, Power BI",Présentiel,2024-07-09,7,3,3784
+JOB-0116,Data Analyst,Paris,CDI,Senior (5+ ans),51986,"Excel, Tableau, Python, Pandas",Full remote,2024-11-21,11,4,4332
+JOB-0117,ML Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),70868,"Python, FastAPI",Hybride,2024-09-09,9,3,5905
+JOB-0118,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),55036,"Pandas, Tableau, Power BI",Présentiel,2025-01-15,1,1,4586
+JOB-0119,Data Engineer,Marseille,CDD,Senior (5+ ans),62863,"Airflow, Spark, Python, AWS",Hybride,2024-04-21,4,2,5238
+JOB-0120,Data Scientist,Rennes,Alternance,Junior (0-2 ans),44790,"TensorFlow, Statistiques, PyTorch, Python",Hybride,2024-05-21,5,2,3732
+JOB-0121,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),54519,"Python, Tableau, SQL, Power BI",Hybride,2024-05-04,5,2,4543
+JOB-0122,MLOps Engineer,Lille,CDI,Senior (5+ ans),78755,"Kubernetes, AWS, Terraform, Docker",Hybride,2025-01-31,1,1,6562
+JOB-0123,Data Analyst,Strasbourg,CDI,Senior (5+ ans),50116,"Python, Tableau",Hybride,2024-03-30,3,1,4176
+JOB-0124,Data Analyst,Marseille,CDI,Intermédiaire (2-5 ans),46019,"Tableau, Excel",Full remote,2024-03-30,3,1,3834
+JOB-0125,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"Power BI, Pandas",Hybride,2024-09-19,9,3,3949
+JOB-0126,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),64820,"Docker, AWS, Spark, SQL",Présentiel,2024-01-16,1,1,5401
+JOB-0127,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),47574,"Pandas, Power BI, SQL",Full remote,2024-06-13,6,2,3964
+JOB-0128,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),64830,"Docker, Spark, Airflow, AWS",Présentiel,2024-05-30,5,2,5402
+JOB-0129,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),48678,"PyTorch, Statistiques, Scikit-learn, SQL",Hybride,2024-04-26,4,2,4056
+JOB-0130,Data Scientist,Lille,CDI,Intermédiaire (2-5 ans),48059,"SQL, TensorFlow, Statistiques",Hybride,2024-03-19,3,1,4004
+JOB-0131,Data Engineer,Lyon,CDI,Junior (0-2 ans),51668,"Python, Spark, SQL",Présentiel,2024-01-31,1,1,4305
+JOB-0132,Data Engineer,Lyon,CDI,Junior (0-2 ans),54914,"Docker, Airflow, Python",Hybride,2024-11-03,11,4,4576
+JOB-0133,Data Scientist,Paris,CDI,Junior (0-2 ans),51930,"Scikit-learn, Python, TensorFlow",Présentiel,2024-07-07,7,3,4327
+JOB-0134,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52802,"Tableau, Pandas, SQL, Excel",Présentiel,2024-12-21,12,4,4400
+JOB-0135,Data Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),57257,"Excel, SQL, Python",Full remote,2024-10-16,10,4,4771
+JOB-0136,Data Engineer,Paris,Alternance,Senior (5+ ans),74396,"Docker, AWS",Full remote,2024-07-11,7,3,6199
+JOB-0137,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),70070,"Statistiques, Python, PyTorch, SQL",Full remote,2025-01-21,1,1,5839
+JOB-0138,Data Engineer,Nantes,CDI,Intermédiaire (2-5 ans),53627,"AWS, Airflow, Docker",Hybride,2024-04-20,4,2,4468
+JOB-0139,ML Engineer,Paris,CDI,Junior (0-2 ans),66188,"MLflow, Kubernetes, Docker, Python",Full remote,2024-07-21,7,3,5515
+JOB-0141,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),41663,"Python, Tableau, Excel, SQL",Hybride,2025-01-14,1,1,3471
+JOB-0142,Data Analyst,Paris,Stage,Senior (5+ ans),62929,"Power BI, Tableau, Pandas, Excel",Présentiel,2024-08-01,8,3,5244
+JOB-0143,Data Analyst,Paris,Stage,Junior (0-2 ans),46680,"Power BI, Excel, SQL, Python",Full remote,2024-05-04,5,2,3890
+JOB-0144,Data Scientist,Paris,CDI,Senior (5+ ans),77500,"TensorFlow, Scikit-learn, PyTorch, Python",Full remote,2024-09-18,9,3,6458
+JOB-0145,Data Engineer,Non renseigné,CDI,Senior (5+ ans),63306,"Docker, SQL, AWS",Full remote,2024-03-15,3,1,5275
+JOB-0146,Data Analyst,Paris,CDI,Senior (5+ ans),59542,"Python, Power BI",Hybride,2025-01-21,1,1,4961
+JOB-0147,Data Engineer,Toulouse,CDD,Senior (5+ ans),67864,"Docker, AWS, Spark, Airflow",Hybride,2024-03-18,3,1,5655
+JOB-0148,Data Scientist,Lyon,CDD,Senior (5+ ans),69474,"Python, TensorFlow, PyTorch, Scikit-learn",Hybride,2024-08-19,8,3,5789
+JOB-0149,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),54654,"Tableau, Pandas",Présentiel,2024-07-15,7,3,4554
+JOB-0150,Data Scientist,Lyon,Alternance,Senior (5+ ans),58152,"Statistiques, Scikit-learn, TensorFlow",Présentiel,2024-08-31,8,3,4846
+JOB-0151,Data Scientist,Rennes,CDI,Senior (5+ ans),65575,"PyTorch, Python, Scikit-learn",Full remote,2024-05-06,5,2,5464
+JOB-0152,Data Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),55530,"Spark, Docker, Airflow",Hybride,2025-01-31,1,1,4627
+JOB-0153,Data Scientist,Toulouse,Alternance,Intermédiaire (2-5 ans),50748,"TensorFlow, Python",Présentiel,2024-12-13,12,4,4229
+JOB-0154,Data Scientist,Paris,Alternance,Senior (5+ ans),69762,"Scikit-learn, TensorFlow, Python, Statistiques",Présentiel,2024-03-13,3,1,5813
+JOB-0155,BI Analyst,Paris,CDD,Intermédiaire (2-5 ans),45997,"DAX, SQL",Hybride,2024-10-13,10,4,3833
+JOB-0156,Data Scientist,Lille,Alternance,Intermédiaire (2-5 ans),54994,"PyTorch, Statistiques, Python, TensorFlow",Présentiel,2024-08-04,8,3,4582
+JOB-0157,Data Scientist,Paris,CDI,Senior (5+ ans),70719,"SQL, Scikit-learn, Statistiques",Full remote,2024-03-20,3,1,5893
+JOB-0158,Data Analyst,Marseille,CDI,Senior (5+ ans),47392,"Tableau, SQL, Excel, Power BI",Full remote,2024-11-01,11,4,3949
+JOB-0159,Data Scientist,Paris,Alternance,Senior (5+ ans),73327,"PyTorch, SQL",Full remote,2024-07-29,7,3,6110
+JOB-0160,Data Scientist,Nantes,Stage,Intermédiaire (2-5 ans),60808,"SQL, Scikit-learn, Statistiques, PyTorch",Hybride,2024-04-09,4,2,5067
+JOB-0161,Data Scientist,Rennes,Stage,Intermédiaire (2-5 ans),58152,"SQL, Statistiques, PyTorch",Full remote,2024-04-12,4,2,4846
+JOB-0162,ML Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),65956,"MLflow, Python, FastAPI",Hybride,2024-02-12,2,1,5496
+JOB-0163,ML Engineer,Paris,Stage,Junior (0-2 ans),59318,"Python, PyTorch, Kubernetes",Hybride,2024-01-14,1,1,4943
+JOB-0164,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),67446,"TensorFlow, Scikit-learn",Full remote,2024-06-12,6,2,5620
+JOB-0165,NLP Engineer,Lille,CDD,Senior (5+ ans),72554,"Python, spaCy",Hybride,2024-12-22,12,4,6046
+JOB-0166,ML Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),54636,"Python, Docker",Full remote,2024-03-17,3,1,4553
+JOB-0167,Data Scientist,Bordeaux,CDI,Junior (0-2 ans),45696,"Scikit-learn, TensorFlow, Python",Full remote,2024-05-02,5,2,3808
+JOB-0168,Data Scientist,Lille,CDI,Junior (0-2 ans),42698,"Statistiques, PyTorch, Python",Présentiel,2024-09-20,9,3,3558
+JOB-0169,Data Engineer,Nantes,CDI,Junior (0-2 ans),49737,"SQL, AWS, Airflow",Full remote,2024-12-06,12,4,4144
+JOB-0170,Data Engineer,Lyon,CDI,Senior (5+ ans),62854,"AWS, Docker, Python, SQL",Hybride,2024-01-23,1,1,5237
+JOB-0171,Data Engineer,Grenoble,CDI,Junior (0-2 ans),53164,"Spark, SQL",Présentiel,2024-12-02,12,4,4430
+JOB-0172,Data Engineer,Bordeaux,Alternance,Intermédiaire (2-5 ans),60617,"Spark, AWS",Hybride,2024-11-25,11,4,5051
+JOB-0173,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),47392,"Python, Pandas, SQL, Excel",Hybride,2024-01-19,1,1,3949
+JOB-0174,Data Analyst,Paris,CDI,Junior (0-2 ans),47757,"Tableau, Power BI, Pandas",Hybride,2024-01-19,1,1,3979
+JOB-0175,ML Engineer,Paris,CDI,Senior (5+ ans),84236,"Docker, FastAPI, Python, PyTorch",Hybride,2024-07-23,7,3,7019
+JOB-0176,Data Engineer,Strasbourg,CDI,Senior (5+ ans),67172,"Docker, Airflow, Spark",Présentiel,2024-05-16,5,2,5597
+JOB-0177,ML Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),71091,"MLflow, Docker",Hybride,2024-02-22,2,1,5924
+JOB-0178,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),45791,"Python, Power BI, Excel",Hybride,2024-01-22,1,1,3815
+JOB-0179,Data Engineer,Strasbourg,CDD,Intermédiaire (2-5 ans),54931,"Python, Docker, Airflow, SQL",Présentiel,2025-01-18,1,1,4577
+JOB-0180,Data Engineer,Rennes,CDI,Intermédiaire (2-5 ans),60617,"Python, SQL, Docker",Full remote,2024-11-26,11,4,5051
+JOB-0181,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),67214,"SQL, TensorFlow, Statistiques, Scikit-learn",Full remote,2024-10-20,10,4,5601
+JOB-0182,Data Analyst,Paris,CDI,Junior (0-2 ans),45100,"SQL, Python",Hybride,2024-09-22,9,3,3758
+JOB-0183,Data Scientist,Lyon,CDI,Junior (0-2 ans),50958,"Scikit-learn, Statistiques, TensorFlow",Présentiel,2024-09-08,9,3,4246
+JOB-0184,Data Analyst,Paris,CDI,Junior (0-2 ans),45297,"Power BI, SQL, Excel, Pandas",Hybride,2024-12-29,12,4,3774
+JOB-0185,Data Analyst,Lyon,Alternance,Senior (5+ ans),47327,"Pandas, Python, Excel, Power BI",Full remote,2024-03-03,3,1,3943
+JOB-0186,MLOps Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),63004,"AWS, Terraform, CI/CD",Hybride,2024-10-09,10,4,5250
+JOB-0187,Data Analyst,Marseille,CDI,Intermédiaire (2-5 ans),42931,"Pandas, Power BI, Tableau, Python",Présentiel,2024-02-07,2,1,3577
+JOB-0188,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),54943,"Excel, Python, Tableau, SQL",Hybride,2024-09-14,9,3,4578
+JOB-0189,BI Analyst,Paris,CDI,Junior (0-2 ans),38176,"Power BI, Tableau",Présentiel,2024-04-25,4,2,3181
+JOB-0190,Data Scientist,Rennes,Alternance,Senior (5+ ans),67125,"Scikit-learn, Statistiques, TensorFlow",Full remote,2024-11-16,11,4,5593
+JOB-0191,Data Scientist,Lyon,CDI,Junior (0-2 ans),43930,"Scikit-learn, PyTorch, TensorFlow, SQL",Full remote,2024-01-15,1,1,3660
+JOB-0192,Data Analyst,Rennes,Alternance,Junior (0-2 ans),41287,"Tableau, Power BI",Présentiel,2024-11-23,11,4,3440
+JOB-0193,Data Analyst,Marseille,CDI,Intermédiaire (2-5 ans),48800,"Power BI, Python, Pandas",Hybride,2024-08-20,8,3,4066
+JOB-0194,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),56739,"Excel, Tableau",Full remote,2024-06-09,6,2,4728
+JOB-0195,BI Analyst,Paris,Stage,Intermédiaire (2-5 ans),48624,"Power BI, Tableau, SQL",Hybride,2024-05-03,5,2,4052
+JOB-0196,Data Scientist,Paris,CDI,Junior (0-2 ans),51187,"SQL, Statistiques, PyTorch",Full remote,2024-03-22,3,1,4265
+JOB-0197,ML Engineer,Rennes,Alternance,Junior (0-2 ans),57986,"Kubernetes, MLflow",Hybride,2024-09-12,9,3,4832
+JOB-0198,BI Analyst,Lyon,CDI,Intermédiaire (2-5 ans),38659,"Power BI, ETL, Tableau",Full remote,2024-01-26,1,1,3221
+JOB-0199,Data Analyst,Toulouse,Alternance,Intermédiaire (2-5 ans),42811,"Tableau, SQL, Pandas",Hybride,2024-03-09,3,1,3567
+JOB-0200,BI Analyst,Bordeaux,Alternance,Intermédiaire (2-5 ans),44051,"SQL, DAX, Power BI",Hybride,2024-10-10,10,4,3670
+JOB-0201,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),53527,"Pandas, Tableau, SQL, Power BI",Full remote,2024-07-20,7,3,4460
+JOB-0202,Data Scientist,Grenoble,CDD,Intermédiaire (2-5 ans),48986,"Scikit-learn, Statistiques",Présentiel,2024-07-24,7,3,4082
+JOB-0203,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),63638,"Statistiques, SQL, Scikit-learn",Présentiel,2024-09-20,9,3,5303
+JOB-0204,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),42911,"Pandas, Excel, Tableau, Power BI",Présentiel,2024-09-29,9,3,3575
+JOB-0205,Data Scientist,Lyon,CDI,Junior (0-2 ans),43734,"PyTorch, Python, SQL",Présentiel,2024-06-06,6,2,3644
+JOB-0206,ML Engineer,Bordeaux,CDD,Junior (0-2 ans),49843,"Docker, MLflow, PyTorch",Présentiel,2024-01-27,1,1,4153
+JOB-0207,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),67482,"SQL, Docker, Python",Présentiel,2024-12-24,12,4,5623
+JOB-0208,Data Analyst,Paris,CDI,Junior (0-2 ans),43672,"Python, Power BI, Tableau, Excel",Présentiel,2024-02-01,2,1,3639
+JOB-0209,Data Engineer,Lyon,CDD,Senior (5+ ans),63959,"AWS, Airflow, Spark",Full remote,2024-08-23,8,3,5329
+JOB-0210,BI Analyst,Paris,CDI,Senior (5+ ans),52622,"ETL, Tableau, Excel, SQL",Full remote,2024-05-22,5,2,4385
+JOB-0211,Data Engineer,Paris,Stage,Junior (0-2 ans),59448,"Docker, SQL, Airflow",Hybride,2024-09-02,9,3,4954
+JOB-0212,Data Scientist,Rennes,Alternance,Junior (0-2 ans),44385,"Statistiques, PyTorch",Hybride,2024-07-21,7,3,3698
+JOB-0213,ML Engineer,Rennes,Alternance,Junior (0-2 ans),52736,"FastAPI, Python, Docker",Hybride,2024-12-01,12,4,4394
+JOB-0214,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),41802,"Pandas, Excel, Python, SQL",Présentiel,2025-01-14,1,1,3483
+JOB-0215,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),66878,"SQL, Python, AWS, Docker",Hybride,2025-01-02,1,1,5573
+JOB-0216,Data Scientist,Nantes,CDI,Senior (5+ ans),68120,"SQL, PyTorch",Hybride,2024-11-29,11,4,5676
+JOB-0217,Data Analyst,Non renseigné,CDI,Intermédiaire (2-5 ans),46616,"Pandas, Tableau",Full remote,2024-09-30,9,3,3884
+JOB-0218,Data Engineer,Marseille,CDI,Senior (5+ ans),60617,"SQL, Python, Airflow",Hybride,2024-04-05,4,2,5051
+JOB-0219,NLP Engineer,Rennes,Stage,Senior (5+ ans),69061,"spaCy, BERT",Présentiel,2024-02-24,2,1,5755
+JOB-0220,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),47574,"Excel, Power BI, ETL, DAX",Full remote,2024-02-27,2,1,3964
+JOB-0221,Data Scientist,Bordeaux,CDD,Intermédiaire (2-5 ans),63646,"PyTorch, TensorFlow",Hybride,2024-10-17,10,4,5303
+JOB-0222,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),73686,"Airflow, AWS, Spark",Full remote,2024-07-24,7,3,6140
+JOB-0223,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),68089,"Python, Spark",Hybride,2024-04-30,4,2,5674
+JOB-0224,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),72876,"Python, TensorFlow, Statistiques, SQL",Full remote,2024-02-01,2,1,6073
+JOB-0225,Data Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),61835,"Spark, Python, Docker, SQL",Présentiel,2024-04-23,4,2,5152
+JOB-0226,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),48356,"Excel, Power BI, Tableau, Pandas",Présentiel,2024-04-21,4,2,4029
+JOB-0227,ML Engineer,Nantes,CDD,Senior (5+ ans),73423,"Kubernetes, MLflow, Docker, Python",Présentiel,2024-02-27,2,1,6118
+JOB-0228,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),44548,"Python, Excel",Présentiel,2024-08-14,8,3,3712
+JOB-0229,Data Analyst,Paris,CDD,Junior (0-2 ans),43824,"Power BI, SQL, Pandas, Tableau",Présentiel,2024-07-31,7,3,3652
+JOB-0230,Data Scientist,Paris,CDI,Senior (5+ ans),77231,"Python, SQL, TensorFlow, PyTorch",Présentiel,2024-04-21,4,2,6435
+JOB-0231,Data Engineer,Paris,CDI,Junior (0-2 ans),60259,"Python, Airflow",Full remote,2024-05-26,5,2,5021
+JOB-0232,Data Scientist,Bordeaux,Alternance,Senior (5+ ans),63170,"SQL, TensorFlow, PyTorch, Scikit-learn",Hybride,2024-07-11,7,3,5264
+JOB-0233,Data Analyst,Rennes,Alternance,Junior (0-2 ans),44874,"SQL, Python, Power BI",Présentiel,2024-03-06,3,1,3739
+JOB-0234,Data Engineer,Paris,CDI,Junior (0-2 ans),54343,"Airflow, AWS, Docker",Présentiel,2024-07-13,7,3,4528
+JOB-0235,ML Engineer,Paris,CDI,Junior (0-2 ans),56527,"Python, FastAPI, Kubernetes, Docker",Full remote,2024-05-03,5,2,4710
+JOB-0236,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),51173,"SQL, Python, Pandas, Tableau",Hybride,2024-04-29,4,2,4264
+JOB-0237,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),48295,"Scikit-learn, Statistiques, TensorFlow",Présentiel,2024-11-02,11,4,4024
+JOB-0238,ML Engineer,Lille,CDI,Senior (5+ ans),74197,"MLflow, PyTorch, Kubernetes, FastAPI",Hybride,2024-02-01,2,1,6183
+JOB-0239,Data Engineer,Toulouse,Alternance,Junior (0-2 ans),54888,"Airflow, AWS, Docker, Python",Hybride,2024-11-25,11,4,4574
+JOB-0240,Data Engineer,Lille,CDI,Intermédiaire (2-5 ans),62183,"Spark, Airflow",Full remote,2025-01-21,1,1,5181
+JOB-0241,Data Scientist,Paris,CDI,Senior (5+ ans),70895,"SQL, Python",Présentiel,2024-07-30,7,3,5907
+JOB-0242,NLP Engineer,Lyon,CDI,Junior (0-2 ans),50539,"spaCy, Python",Hybride,2024-07-08,7,3,4211
+JOB-0243,Data Analyst,Bordeaux,CDI,Junior (0-2 ans),44637,"Tableau, Pandas, SQL, Power BI",Full remote,2025-01-24,1,1,3719
+JOB-0244,Data Engineer,Nantes,CDI,Junior (0-2 ans),49199,"Spark, Python, SQL",Full remote,2025-01-14,1,1,4099
+JOB-0245,Data Analyst,Grenoble,CDI,Junior (0-2 ans),43445,"Pandas, Python, Power BI, SQL",Présentiel,2024-06-13,6,2,3620
+JOB-0246,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),78873,"Docker, MLflow, Kubernetes",Hybride,2024-02-20,2,1,6572
+JOB-0247,ML Engineer,Bordeaux,Alternance,Intermédiaire (2-5 ans),55557,"Docker, FastAPI",Hybride,2024-01-24,1,1,4629
+JOB-0248,Data Engineer,Paris,CDI,Junior (0-2 ans),58180,"AWS, Airflow, Spark, Python",Full remote,2024-06-17,6,2,4848
+JOB-0249,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),40098,"Excel, Pandas, Power BI, Tableau",Présentiel,2025-01-13,1,1,3341
+JOB-0250,Data Scientist,Paris,Alternance,Junior (0-2 ans),50829,"Statistiques, SQL, Scikit-learn, TensorFlow",Présentiel,2024-01-31,1,1,4235
+JOB-0251,Data Scientist,Lille,CDI,Senior (5+ ans),62961,"Python, SQL",Full remote,2024-11-18,11,4,5246
+JOB-0252,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),44973,"SQL, Tableau, Power BI",Présentiel,2024-09-06,9,3,3747
+JOB-0253,Data Analyst,Lyon,CDI,Junior (0-2 ans),39433,"Excel, Tableau, Pandas, SQL",Présentiel,2024-12-23,12,4,3286
+JOB-0254,Data Engineer,Lille,Stage,Junior (0-2 ans),60617,"AWS, SQL",Full remote,2024-04-08,4,2,5051
+JOB-0255,Data Engineer,Paris,CDI,Senior (5+ ans),72399,"Spark, Airflow",Hybride,2024-10-16,10,4,6033
+JOB-0256,Data Analyst,Nantes,CDI,Senior (5+ ans),53352,"Pandas, SQL",Full remote,2024-07-26,7,3,4446
+JOB-0257,Data Scientist,Lyon,CDI,Junior (0-2 ans),47699,"Python, SQL",Hybride,2024-11-26,11,4,3974
+JOB-0258,ML Engineer,Lyon,Alternance,Junior (0-2 ans),54944,"Python, PyTorch, MLflow, Docker",Présentiel,2024-08-31,8,3,4578
+JOB-0259,Data Analyst,Strasbourg,CDD,Junior (0-2 ans),39493,"Tableau, SQL, Python, Power BI",Full remote,2024-04-16,4,2,3291
+JOB-0260,Data Engineer,Bordeaux,Alternance,Intermédiaire (2-5 ans),53987,"Spark, SQL",Présentiel,2024-05-03,5,2,4498
+JOB-0261,Data Engineer,Marseille,CDD,Intermédiaire (2-5 ans),63446,"Docker, SQL, Python",Présentiel,2025-01-16,1,1,5287
+JOB-0262,MLOps Engineer,Paris,CDI,Senior (5+ ans),81900,"AWS, Terraform, MLflow",Hybride,2024-01-16,1,1,6825
+JOB-0263,Data Engineer,Lille,CDI,Junior (0-2 ans),49496,"Airflow, Docker, SQL, Spark",Présentiel,2024-12-04,12,4,4124
+JOB-0264,Data Scientist,Bordeaux,CDI,Junior (0-2 ans),46735,"Python, TensorFlow",Full remote,2024-07-13,7,3,3894
+JOB-0265,Data Engineer,Toulouse,Alternance,Intermédiaire (2-5 ans),61296,"Python, Docker",Hybride,2024-08-15,8,3,5108
+JOB-0266,Data Scientist,Paris,CDI,Junior (0-2 ans),53538,"Statistiques, PyTorch, SQL",Full remote,2024-01-14,1,1,4461
+JOB-0267,Data Analyst,Lyon,CDD,Senior (5+ ans),54146,"SQL, Excel, Power BI",Hybride,2024-02-13,2,1,4512
+JOB-0268,Data Engineer,Lyon,Stage,Junior (0-2 ans),53050,"SQL, Airflow, Docker, Python",Hybride,2024-06-03,6,2,4420
+JOB-0269,Data Analyst,Paris,CDI,Junior (0-2 ans),44212,"Power BI, SQL, Excel",Hybride,2024-05-06,5,2,3684
+JOB-0270,Data Engineer,Lyon,CDD,Intermédiaire (2-5 ans),56893,"Spark, Python",Hybride,2024-06-19,6,2,4741
+JOB-0271,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),81738,"FastAPI, MLflow, PyTorch",Hybride,2024-06-13,6,2,6811
+JOB-0272,Data Engineer,Nantes,CDI,Junior (0-2 ans),48436,"Spark, Docker, Airflow",Présentiel,2024-05-04,5,2,4036
+JOB-0273,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),64117,"Scikit-learn, Statistiques, PyTorch, TensorFlow",Présentiel,2024-01-14,1,1,5343
+JOB-0274,NLP Engineer,Lyon,Alternance,Intermédiaire (2-5 ans),60677,"LangChain, Python, Transformers",Présentiel,2024-09-12,9,3,5056
+JOB-0275,Data Analyst,Paris,CDI,Junior (0-2 ans),47029,"Power BI, SQL, Pandas",Présentiel,2024-09-02,9,3,3919
+JOB-0276,Data Engineer,Lyon,Stage,Senior (5+ ans),65354,"AWS, Python, Spark",Présentiel,2024-10-01,10,4,5446
+JOB-0277,Data Engineer,Strasbourg,CDI,Junior (0-2 ans),45225,"Spark, SQL, Python, Docker",Présentiel,2024-12-12,12,4,3768
+JOB-0278,Data Engineer,Rennes,CDI,Senior (5+ ans),66893,"Python, Docker",Hybride,2024-04-23,4,2,5574
+JOB-0279,Data Scientist,Lyon,CDD,Intermédiaire (2-5 ans),54022,"TensorFlow, SQL, Statistiques",Présentiel,2024-10-28,10,4,4501
+JOB-0280,Data Engineer,Paris,Stage,Intermédiaire (2-5 ans),68023,"Airflow, Python, AWS",Présentiel,2024-03-13,3,1,5668
+JOB-0281,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),60489,"SQL, Python, PyTorch",Présentiel,2024-12-22,12,4,5040
+JOB-0282,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),63245,"TensorFlow, Python",Présentiel,2024-03-25,3,1,5270
+JOB-0283,BI Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),38815,"DAX, Excel, ETL",Full remote,2024-07-26,7,3,3234
+JOB-0284,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),72387,"AWS, SQL, Airflow, Spark",Hybride,2024-07-18,7,3,6032
+JOB-0285,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),54835,"Tableau, SQL",Présentiel,2024-04-05,4,2,4569
+JOB-0286,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),59388,"Statistiques, TensorFlow, SQL",Présentiel,2024-07-19,7,3,4949
+JOB-0287,Data Engineer,Paris,Alternance,Intermédiaire (2-5 ans),70508,"Docker, Spark, Python, AWS",Full remote,2024-06-09,6,2,5875
+JOB-0288,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),54830,"Power BI, Pandas, Python, Excel",Hybride,2024-08-04,8,3,4569
+JOB-0289,Data Analyst,Toulouse,CDD,Intermédiaire (2-5 ans),48208,"Tableau, Python",Hybride,2024-05-27,5,2,4017
+JOB-0290,Data Analyst,Paris,CDI,Junior (0-2 ans),48689,"SQL, Power BI, Python",Full remote,2024-07-15,7,3,4057
+JOB-0291,NLP Engineer,Lyon,CDI,Intermédiaire (2-5 ans),68589,"LangChain, Transformers, BERT",Full remote,2024-02-12,2,1,5715
+JOB-0292,Data Engineer,Lille,CDI,Junior (0-2 ans),46069,"AWS, Spark",Full remote,2024-08-22,8,3,3839
+JOB-0293,Data Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),53444,"Python, Spark, AWS, Airflow",Full remote,2025-01-24,1,1,4453
+JOB-0294,Data Engineer,Lyon,Stage,Junior (0-2 ans),46060,"SQL, Spark, Python, Docker",Hybride,2024-06-27,6,2,3838
+JOB-0295,BI Analyst,Paris,Alternance,Junior (0-2 ans),40626,"Power BI, DAX",Présentiel,2024-06-28,6,2,3385
+JOB-0296,BI Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),41420,"Power BI, SQL",Présentiel,2024-06-28,6,2,3451
+JOB-0297,Data Scientist,Toulouse,CDI,Senior (5+ ans),60301,"TensorFlow, Statistiques, PyTorch",Présentiel,2024-12-13,12,4,5025
+JOB-0298,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),75288,"Docker, PyTorch",Présentiel,2024-03-08,3,1,6274
+JOB-0299,Data Analyst,Nantes,Alternance,Senior (5+ ans),45606,"Power BI, Pandas, Python, Excel",Présentiel,2024-05-17,5,2,3800
+JOB-0300,Data Engineer,Paris,CDI,Senior (5+ ans),74945,"Airflow, AWS",Présentiel,2024-05-22,5,2,6245
+JOB-0301,Data Engineer,Marseille,CDI,Intermédiaire (2-5 ans),50699,"Python, Docker, Airflow, Spark",Présentiel,2024-12-23,12,4,4224
+JOB-0302,Data Scientist,Paris,CDI,Junior (0-2 ans),54151,"Scikit-learn, SQL, TensorFlow",Hybride,2024-05-25,5,2,4512
+JOB-0303,Data Scientist,Toulouse,CDD,Intermédiaire (2-5 ans),47190,"PyTorch, Python, Statistiques",Full remote,2024-11-16,11,4,3932
+JOB-0304,ML Engineer,Lyon,CDI,Senior (5+ ans),68980,"Kubernetes, Python, FastAPI",Full remote,2024-12-18,12,4,5748
+JOB-0305,BI Analyst,Marseille,CDI,Senior (5+ ans),42975,"SQL, Tableau, DAX",Full remote,2024-07-09,7,3,3581
+JOB-0306,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),56102,"Docker, SQL, Airflow, Spark",Full remote,2024-12-26,12,4,4675
+JOB-0307,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),47361,"Pandas, Power BI, SQL, Tableau",Présentiel,2024-06-24,6,2,3946
+JOB-0308,ML Engineer,Grenoble,CDI,Junior (0-2 ans),65956,"PyTorch, Kubernetes",Full remote,2025-01-09,1,1,5496
+JOB-0309,ML Engineer,Paris,CDI,Junior (0-2 ans),59103,"PyTorch, FastAPI, Python",Présentiel,2024-10-15,10,4,4925
+JOB-0310,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),48319,"Pandas, Python, Power BI, Excel",Présentiel,2024-08-14,8,3,4026
+JOB-0311,BI Analyst,Paris,CDI,Senior (5+ ans),48088,"ETL, Excel, Tableau, Power BI",Hybride,2024-03-12,3,1,4007
+JOB-0312,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),45854,"Tableau, Excel, SQL, Pandas",Hybride,2024-04-15,4,2,3821
+JOB-0313,Data Scientist,Lyon,Alternance,Junior (0-2 ans),48709,"Scikit-learn, SQL",Hybride,2024-02-27,2,1,4059
+JOB-0314,Data Analyst,Toulouse,CDI,Senior (5+ ans),45569,"Excel, Pandas",Full remote,2024-07-17,7,3,3797
+JOB-0315,BI Analyst,Lyon,CDI,Intermédiaire (2-5 ans),43442,"SQL, ETL, DAX",Full remote,2024-05-14,5,2,3620
+JOB-0316,Data Analyst,Strasbourg,Stage,Intermédiaire (2-5 ans),41895,"Pandas, Tableau, Power BI",Hybride,2024-12-25,12,4,3491
+JOB-0317,Data Scientist,Toulouse,CDI,Junior (0-2 ans),44733,"TensorFlow, Python",Présentiel,2024-04-14,4,2,3727
+JOB-0318,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),67692,"Terraform, Docker, CI/CD, MLflow",Hybride,2025-01-08,1,1,5641
+JOB-0319,NLP Engineer,Paris,CDI,Senior (5+ ans),83323,"Transformers, BERT",Présentiel,2024-01-29,1,1,6943
+JOB-0320,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),46014,"Scikit-learn, Python, PyTorch, SQL",Hybride,2024-09-24,9,3,3834
+JOB-0321,Data Scientist,Lille,CDI,Intermédiaire (2-5 ans),58152,"TensorFlow, Python, Statistiques, Scikit-learn",Hybride,2024-05-19,5,2,4846
+JOB-0322,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),57510,"SQL, Statistiques, TensorFlow",Full remote,2024-09-12,9,3,4792
+JOB-0323,BI Analyst,Paris,CDI,Senior (5+ ans),54976,"ETL, SQL, Power BI, Tableau",Présentiel,2024-01-02,1,1,4581
+JOB-0324,Data Analyst,Marseille,CDI,Intermédiaire (2-5 ans),40154,"Python, Pandas, SQL",Présentiel,2024-12-31,12,4,3346
+JOB-0325,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),69838,"Spark, Docker, Python, AWS",Hybride,2024-03-02,3,1,5819
+JOB-0326,Data Scientist,Strasbourg,CDI,Senior (5+ ans),61409,"SQL, Python",Hybride,2024-05-24,5,2,5117
+JOB-0327,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),75036,"PyTorch, Docker, MLflow",Présentiel,2024-11-14,11,4,6253
+JOB-0328,Data Analyst,Paris,Stage,Senior (5+ ans),52651,"Pandas, Tableau",Full remote,2024-03-18,3,1,4387
+JOB-0329,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),55310,"SQL, Excel, Pandas, Tableau",Hybride,2025-01-12,1,1,4609
+JOB-0330,Data Engineer,Paris,CDI,Junior (0-2 ans),60443,"Python, SQL, Spark",Full remote,2024-01-23,1,1,5036
+JOB-0331,BI Analyst,Strasbourg,CDI,Intermédiaire (2-5 ans),42341,"Excel, SQL, DAX",Présentiel,2024-03-09,3,1,3528
+JOB-0332,Data Engineer,Non renseigné,CDD,Junior (0-2 ans),60194,"SQL, Docker, Spark, AWS",Hybride,2024-07-20,7,3,5016
+JOB-0333,Data Engineer,Bordeaux,CDI,Junior (0-2 ans),52206,"SQL, Docker",Présentiel,2024-02-25,2,1,4350
+JOB-0334,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52435,"Excel, Python, Power BI, Tableau",Hybride,2024-05-15,5,2,4369
+JOB-0335,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),50371,"ETL, DAX, SQL, Excel",Hybride,2024-03-16,3,1,4197
+JOB-0336,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),49226,"Excel, Pandas, Python, SQL",Hybride,2024-08-19,8,3,4102
+JOB-0337,Data Engineer,Lyon,CDI,Junior (0-2 ans),45537,"Python, Docker",Full remote,2024-04-23,4,2,3794
+JOB-0338,Data Analyst,Lille,CDI,Intermédiaire (2-5 ans),45986,"SQL, Tableau, Excel, Pandas",Full remote,2024-02-03,2,1,3832
+JOB-0339,Data Analyst,Toulouse,Alternance,Junior (0-2 ans),36841,"SQL, Pandas, Power BI",Full remote,2024-03-27,3,1,3070
+JOB-0340,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),49468,"ETL, Excel, Power BI",Hybride,2024-04-19,4,2,4122
+JOB-0341,BI Analyst,Paris,CDI,Junior (0-2 ans),47973,"DAX, ETL, Power BI, Tableau",Hybride,2024-09-12,9,3,3997
+JOB-0342,Data Scientist,Lyon,CDI,Junior (0-2 ans),48971,"SQL, Scikit-learn",Présentiel,2024-09-26,9,3,4080
+JOB-0343,Data Analyst,Grenoble,CDI,Junior (0-2 ans),40625,"Pandas, Excel, Power BI",Présentiel,2024-09-05,9,3,3385
+JOB-0344,Data Scientist,Lyon,CDI,Junior (0-2 ans),44950,"TensorFlow, Statistiques",Full remote,2024-01-16,1,1,3745
+JOB-0345,BI Analyst,Bordeaux,CDI,Senior (5+ ans),47992,"Tableau, DAX, Power BI, SQL",Full remote,2024-05-06,5,2,3999
+JOB-0346,Data Engineer,Non renseigné,Alternance,Senior (5+ ans),76797,"SQL, AWS",Hybride,2024-06-30,6,2,6399
+JOB-0347,NLP Engineer,Grenoble,CDI,Junior (0-2 ans),47368,"LangChain, spaCy, Python",Présentiel,2024-12-24,12,4,3947
+JOB-0348,Data Scientist,Lyon,CDI,Senior (5+ ans),66655,"Statistiques, TensorFlow, Scikit-learn",Hybride,2024-01-20,1,1,5554
+JOB-0349,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),55398,"Excel, Tableau",Full remote,2024-03-07,3,1,4616
+JOB-0350,Data Scientist,Paris,Alternance,Senior (5+ ans),58152,"Python, Scikit-learn",Présentiel,2024-12-26,12,4,4846
+JOB-0351,BI Analyst,Bordeaux,Alternance,Senior (5+ ans),49163,"Tableau, Excel",Présentiel,2024-02-21,2,1,4096
+JOB-0352,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),69463,"PyTorch, SQL, TensorFlow",Full remote,2024-12-28,12,4,5788
+JOB-0353,NLP Engineer,Nantes,Stage,Senior (5+ ans),70919,"LangChain, BERT",Full remote,2024-07-12,7,3,5909
+JOB-0354,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),57966,"Statistiques, SQL, Python, PyTorch",Présentiel,2024-06-11,6,2,4830
+JOB-0355,BI Analyst,Rennes,CDI,Intermédiaire (2-5 ans),39982,"Power BI, Tableau, SQL",Full remote,2024-06-26,6,2,3331
+JOB-0356,MLOps Engineer,Paris,Alternance,Junior (0-2 ans),58480,"Terraform, CI/CD, MLflow, Docker",Hybride,2024-04-17,4,2,4873
+JOB-0357,Data Analyst,Paris,CDI,Junior (0-2 ans),45017,"SQL, Power BI",Hybride,2025-01-10,1,1,3751
+JOB-0358,Data Scientist,Paris,CDI,Senior (5+ ans),73334,"Statistiques, SQL, Python",Hybride,2024-10-22,10,4,6111
+JOB-0359,Data Engineer,Nantes,CDI,Junior (0-2 ans),45574,"Spark, Python",Hybride,2024-05-13,5,2,3797
+JOB-0360,NLP Engineer,Paris,CDI,Intermédiaire (2-5 ans),77661,"Python, BERT, LangChain, Hugging Face",Présentiel,2024-11-10,11,4,6471
+JOB-0361,BI Analyst,Nantes,CDI,Intermédiaire (2-5 ans),44293,"Excel, Power BI, SQL, ETL",Hybride,2024-04-15,4,2,3691
+JOB-0363,Data Scientist,Lyon,CDI,Junior (0-2 ans),49509,"SQL, Python",Hybride,2024-12-04,12,4,4125
+JOB-0364,Data Engineer,Lyon,CDI,Junior (0-2 ans),54907,"Spark, Python, Airflow, AWS",Hybride,2024-07-22,7,3,4575
+JOB-0365,Data Scientist,Strasbourg,CDI,Intermédiaire (2-5 ans),51777,"Scikit-learn, TensorFlow, SQL",Hybride,2024-04-05,4,2,4314
+JOB-0366,Data Scientist,Paris,CDI,Junior (0-2 ans),52732,"Statistiques, Python, Scikit-learn",Présentiel,2024-12-07,12,4,4394
+JOB-0367,Data Analyst,Nantes,Alternance,Intermédiaire (2-5 ans),42491,"Python, Tableau, SQL, Pandas",Présentiel,2024-08-02,8,3,3540
+JOB-0368,NLP Engineer,Nantes,Stage,Intermédiaire (2-5 ans),65328,"Transformers, spaCy",Full remote,2024-07-21,7,3,5444
+JOB-0369,BI Analyst,Nantes,CDI,Senior (5+ ans),43124,"ETL, DAX, Power BI, SQL",Hybride,2024-03-29,3,1,3593
+JOB-0371,Data Analyst,Lille,CDI,Intermédiaire (2-5 ans),43051,"Pandas, SQL, Tableau",Hybride,2024-10-11,10,4,3587
+JOB-0372,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),72425,"PyTorch, Statistiques",Présentiel,2024-09-24,9,3,6035
+JOB-0373,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),79796,"Python, FastAPI, MLflow, PyTorch",Présentiel,2024-06-25,6,2,6649
+JOB-0374,BI Analyst,Paris,CDD,Intermédiaire (2-5 ans),49705,"SQL, Power BI, Tableau",Hybride,2024-03-14,3,1,4142
+JOB-0375,Data Engineer,Nantes,CDI,Intermédiaire (2-5 ans),50876,"Docker, SQL, Python",Présentiel,2024-08-31,8,3,4239
+JOB-0376,BI Analyst,Strasbourg,CDI,Senior (5+ ans),49183,"Tableau, ETL, Excel",Présentiel,2024-12-16,12,4,4098
+JOB-0377,Data Analyst,Marseille,CDI,Senior (5+ ans),52027,"Excel, Pandas, Power BI",Présentiel,2024-11-26,11,4,4335
+JOB-0378,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),50763,"Tableau, Excel, SQL",Présentiel,2024-03-22,3,1,4230
+JOB-0379,Data Analyst,Nantes,CDI,Senior (5+ ans),51966,"Tableau, SQL, Python, Pandas",Full remote,2024-01-30,1,1,4330
+JOB-0380,Data Analyst,Lyon,Stage,Intermédiaire (2-5 ans),47079,"Excel, Power BI, Tableau",Présentiel,2024-03-04,3,1,3923
+JOB-0381,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),66685,"AWS, Docker, Spark",Hybride,2024-03-24,3,1,5557
+JOB-0382,ML Engineer,Paris,Alternance,Junior (0-2 ans),63018,"Kubernetes, Python",Full remote,2024-10-19,10,4,5251
+JOB-0383,ML Engineer,Paris,CDI,Junior (0-2 ans),60334,"Docker, Kubernetes",Présentiel,2024-01-11,1,1,5027
+JOB-0384,BI Analyst,Rennes,CDD,Intermédiaire (2-5 ans),38635,"ETL, Power BI",Présentiel,2024-01-05,1,1,3219
+JOB-0385,Data Analyst,Toulouse,Stage,Intermédiaire (2-5 ans),41693,"Pandas, Excel, Power BI, Python",Hybride,2024-08-23,8,3,3474
+JOB-0386,Data Analyst,Lyon,CDD,Senior (5+ ans),54874,"Tableau, SQL, Pandas",Présentiel,2024-12-05,12,4,4572
+JOB-0387,NLP Engineer,Lille,CDD,Intermédiaire (2-5 ans),58311,"spaCy, Python, Transformers",Full remote,2024-06-21,6,2,4859
+JOB-0388,MLOps Engineer,Toulouse,Alternance,Junior (0-2 ans),50830,"Terraform, CI/CD, Kubernetes, Docker",Présentiel,2025-01-26,1,1,4235
+JOB-0389,Data Analyst,Paris,Alternance,Senior (5+ ans),57703,"Pandas, Excel, Python",Présentiel,2024-01-14,1,1,4808
+JOB-0390,Data Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),64262,"Docker, Python, SQL",Hybride,2025-01-06,1,1,5355
+JOB-0391,Data Engineer,Nantes,CDD,Intermédiaire (2-5 ans),58308,"Spark, AWS, Docker, Python",Présentiel,2024-10-12,10,4,4859
+JOB-0392,Data Analyst,Paris,CDI,Junior (0-2 ans),47091,"Python, Excel, SQL, Power BI",Hybride,2024-04-24,4,2,3924
+JOB-0393,Data Engineer,Non renseigné,Alternance,Intermédiaire (2-5 ans),58822,"AWS, Spark, Airflow",Full remote,2024-08-28,8,3,4901
+JOB-0394,Data Analyst,Toulouse,CDD,Intermédiaire (2-5 ans),47560,"Python, Tableau, SQL",Présentiel,2024-07-14,7,3,3963
+JOB-0395,Data Scientist,Paris,Alternance,Junior (0-2 ans),50520,"TensorFlow, SQL",Présentiel,2024-08-22,8,3,4210
+JOB-0396,Data Analyst,Marseille,CDI,Junior (0-2 ans),44204,"Pandas, Python, Excel",Présentiel,2024-01-30,1,1,3683
+JOB-0397,Data Analyst,Paris,Alternance,Junior (0-2 ans),42163,"Power BI, SQL",Full remote,2024-11-10,11,4,3513
+JOB-0398,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),55293,"Python, Statistiques",Full remote,2025-01-09,1,1,4607
+JOB-0399,Data Scientist,Paris,CDI,Senior (5+ ans),69588,"Python, PyTorch",Présentiel,2025-01-10,1,1,5799
+JOB-0400,Data Analyst,Nantes,CDI,Junior (0-2 ans),42805,"Tableau, Pandas, Excel",Full remote,2024-02-03,2,1,3567
+JOB-0401,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),66972,"MLflow, Docker, Kubernetes, FastAPI",Full remote,2024-06-24,6,2,5581
+JOB-0402,MLOps Engineer,Lyon,Alternance,Junior (0-2 ans),50559,"Docker, Kubernetes, AWS",Présentiel,2024-03-08,3,1,4213
+JOB-0403,Data Analyst,Paris,CDI,Junior (0-2 ans),44472,"Pandas, SQL, Power BI, Excel",Hybride,2025-01-29,1,1,3706
+JOB-0404,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),68741,"Python, PyTorch, Statistiques, Scikit-learn",Hybride,2024-07-13,7,3,5728
+JOB-0405,Data Analyst,Non renseigné,Alternance,Junior (0-2 ans),48764,"Pandas, SQL, Excel, Python",Présentiel,2024-02-21,2,1,4063
+JOB-0406,Data Engineer,Paris,CDD,Junior (0-2 ans),55594,"AWS, Docker",Full remote,2024-05-24,5,2,4632
+JOB-0407,Data Analyst,Paris,CDI,Junior (0-2 ans),44930,"Tableau, Python, Excel",Présentiel,2024-07-28,7,3,3744
+JOB-0408,Data Analyst,Paris,CDI,Junior (0-2 ans),51361,"Excel, Python, SQL",Full remote,2024-12-09,12,4,4280
+JOB-0409,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),46667,"Tableau, SQL",Présentiel,2025-01-05,1,1,3888
+JOB-0410,Data Analyst,Paris,CDI,Senior (5+ ans),59804,"Excel, Power BI, SQL",Full remote,2024-03-30,3,1,4983
+JOB-0411,BI Analyst,Marseille,CDI,Intermédiaire (2-5 ans),40294,"ETL, SQL, DAX",Full remote,2024-01-05,1,1,3357
+JOB-0412,BI Analyst,Nantes,CDI,Intermédiaire (2-5 ans),41147,"DAX, Tableau, SQL",Hybride,2024-06-24,6,2,3428
+JOB-0413,Data Analyst,Paris,Stage,Junior (0-2 ans),45136,"Pandas, Power BI, Tableau",Présentiel,2024-03-26,3,1,3761
+JOB-0414,Data Analyst,Nantes,CDI,Senior (5+ ans),46679,"SQL, Power BI",Présentiel,2024-09-04,9,3,3889
+JOB-0415,ML Engineer,Nantes,CDI,Intermédiaire (2-5 ans),56506,"MLflow, Python, PyTorch",Hybride,2024-09-06,9,3,4708
+JOB-0416,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"SQL, Tableau, Python",Présentiel,2024-06-22,6,2,3949
+JOB-0417,Data Scientist,Nantes,CDD,Intermédiaire (2-5 ans),56435,"Scikit-learn, SQL, TensorFlow, Statistiques",Présentiel,2024-11-24,11,4,4702
+JOB-0418,Data Scientist,Lille,CDD,Senior (5+ ans),65188,"Python, Scikit-learn",Présentiel,2024-08-28,8,3,5432
+JOB-0419,BI Analyst,Marseille,CDI,Intermédiaire (2-5 ans),41118,"Tableau, ETL",Full remote,2024-09-16,9,3,3426
+JOB-0420,Data Analyst,Toulouse,CDI,Junior (0-2 ans),37141,"Power BI, Tableau, Pandas",Full remote,2024-09-12,9,3,3095
+JOB-0421,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),69281,"SQL, PyTorch",Full remote,2024-10-12,10,4,5773
+JOB-0422,Data Scientist,Lille,Alternance,Senior (5+ ans),66617,"TensorFlow, Statistiques, Scikit-learn, PyTorch",Présentiel,2024-08-21,8,3,5551
+JOB-0423,NLP Engineer,Paris,CDI,Junior (0-2 ans),54600,"spaCy, BERT, Transformers",Présentiel,2024-12-02,12,4,4550
+JOB-0424,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),51452,"TensorFlow, PyTorch",Présentiel,2024-05-29,5,2,4287
+JOB-0425,Data Scientist,Paris,CDI,Senior (5+ ans),75763,"Scikit-learn, SQL, Python",Hybride,2024-11-08,11,4,6313
+JOB-0426,Data Analyst,Paris,Alternance,Junior (0-2 ans),47914,"Pandas, Excel",Full remote,2025-01-22,1,1,3992
+JOB-0427,Data Scientist,Strasbourg,Alternance,Intermédiaire (2-5 ans),61069,"SQL, Statistiques, Scikit-learn",Hybride,2024-01-03,1,1,5089
+JOB-0428,Data Scientist,Paris,Stage,Senior (5+ ans),72276,"Statistiques, Scikit-learn, PyTorch",Présentiel,2024-03-06,3,1,6023
+JOB-0429,Data Analyst,Non renseigné,CDD,Intermédiaire (2-5 ans),47390,"Power BI, Tableau, Python",Hybride,2024-07-22,7,3,3949
+JOB-0430,NLP Engineer,Grenoble,CDI,Junior (0-2 ans),51905,"BERT, LangChain, spaCy",Présentiel,2024-10-07,10,4,4325
+JOB-0431,BI Analyst,Nantes,Stage,Intermédiaire (2-5 ans),41730,"Power BI, DAX",Présentiel,2024-05-28,5,2,3477
+JOB-0432,Data Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),52489,"AWS, Docker",Présentiel,2024-11-22,11,4,4374
+JOB-0433,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),65346,"PyTorch, SQL, TensorFlow, Scikit-learn",Full remote,2024-09-24,9,3,5445
+JOB-0434,Data Analyst,Non renseigné,CDI,Junior (0-2 ans),50838,"Python, Excel, Tableau",Full remote,2024-02-01,2,1,4236
+JOB-0435,Data Engineer,Paris,Alternance,Junior (0-2 ans),62720,"Python, AWS, SQL",Présentiel,2024-11-27,11,4,5226
+JOB-0436,Data Engineer,Paris,Alternance,Senior (5+ ans),76602,"Docker, Python, Airflow",Hybride,2024-08-01,8,3,6383
+JOB-0437,NLP Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),69223,"LangChain, spaCy",Full remote,2024-11-13,11,4,5768
+JOB-0438,BI Analyst,Marseille,CDI,Junior (0-2 ans),41527,"ETL, Tableau, Power BI, DAX",Full remote,2024-05-30,5,2,3460
+JOB-0439,Data Scientist,Grenoble,CDI,Senior (5+ ans),65878,"Statistiques, Python, SQL, PyTorch",Hybride,2024-05-22,5,2,5489
+JOB-0440,Data Engineer,Paris,CDD,Junior (0-2 ans),62200,"Airflow, SQL, Python",Full remote,2024-06-14,6,2,5183
+JOB-0441,Data Engineer,Bordeaux,CDD,Senior (5+ ans),68303,"Airflow, AWS, Spark",Full remote,2024-12-28,12,4,5691
+JOB-0442,Data Scientist,Paris,CDI,Junior (0-2 ans),49278,"Scikit-learn, SQL, Statistiques, Python",Hybride,2024-04-23,4,2,4106
+JOB-0444,Data Scientist,Strasbourg,CDD,Intermédiaire (2-5 ans),53833,"PyTorch, TensorFlow",Hybride,2024-02-28,2,1,4486
+JOB-0445,Data Scientist,Lyon,CDI,Senior (5+ ans),62427,"Statistiques, PyTorch, SQL",Hybride,2024-01-23,1,1,5202
+JOB-0446,Data Analyst,Nantes,CDI,Junior (0-2 ans),44760,"Python, Tableau",Présentiel,2024-01-04,1,1,3730
+JOB-0447,Data Engineer,Paris,CDD,Junior (0-2 ans),56349,"Airflow, Python, SQL, Spark",Présentiel,2025-01-14,1,1,4695
+JOB-0448,ML Engineer,Toulouse,Stage,Intermédiaire (2-5 ans),58052,"Python, Kubernetes",Présentiel,2024-06-18,6,2,4837
+JOB-0449,Data Analyst,Paris,CDI,Junior (0-2 ans),43398,"Tableau, Python",Hybride,2024-07-27,7,3,3616
+JOB-0450,Data Scientist,Toulouse,CDI,Junior (0-2 ans),47732,"Python, Statistiques, PyTorch, TensorFlow",Présentiel,2024-11-12,11,4,3977
+JOB-0451,Data Analyst,Bordeaux,CDI,Senior (5+ ans),50387,"Tableau, SQL, Excel",Présentiel,2024-06-03,6,2,4198
+JOB-0452,Data Engineer,Paris,Stage,Intermédiaire (2-5 ans),66702,"Python, Airflow, SQL, Spark",Full remote,2024-03-10,3,1,5558
+JOB-0453,Data Engineer,Lille,Alternance,Junior (0-2 ans),50536,"SQL, Spark, AWS, Python",Présentiel,2024-10-11,10,4,4211
+JOB-0454,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),50499,"SQL, Excel, Python, Tableau",Présentiel,2025-01-06,1,1,4208
+JOB-0455,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),74117,"Scikit-learn, PyTorch",Présentiel,2024-05-09,5,2,6176
+JOB-0456,Data Analyst,Paris,Alternance,Senior (5+ ans),60631,"Power BI, Tableau, SQL, Python",Présentiel,2024-02-04,2,1,5052
+JOB-0457,Data Analyst,Paris,CDD,Senior (5+ ans),56786,"Python, Pandas, SQL",Hybride,2024-11-13,11,4,4732
+JOB-0458,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),50723,"Excel, Tableau, Python, Pandas",Présentiel,2024-07-05,7,3,4226
+JOB-0459,ML Engineer,Rennes,CDI,Intermédiaire (2-5 ans),58726,"FastAPI, Kubernetes",Hybride,2024-07-03,7,3,4893
+JOB-0460,Data Analyst,Bordeaux,Alternance,Intermédiaire (2-5 ans),43373,"Excel, Power BI, SQL",Full remote,2024-11-26,11,4,3614
+JOB-0461,Data Engineer,Marseille,Alternance,Junior (0-2 ans),53945,"SQL, Spark, Python, AWS",Full remote,2024-01-10,1,1,4495
+JOB-0462,ML Engineer,Toulouse,Alternance,Intermédiaire (2-5 ans),55082,"PyTorch, Python, Docker, Kubernetes",Présentiel,2024-08-29,8,3,4590
+JOB-0463,Data Engineer,Paris,CDI,Senior (5+ ans),81612,"Docker, Spark, SQL, Airflow",Présentiel,2024-09-18,9,3,6801
+JOB-0464,Data Analyst,Non renseigné,CDI,Junior (0-2 ans),48010,"Pandas, Python, Tableau, Power BI",Full remote,2024-04-01,4,2,4000
+JOB-0465,Data Engineer,Lyon,Alternance,Junior (0-2 ans),54817,"Airflow, Spark, Python, Docker",Hybride,2024-04-28,4,2,4568
+JOB-0466,Data Analyst,Paris,CDI,Junior (0-2 ans),40729,"Power BI, Pandas, Tableau",Full remote,2024-01-21,1,1,3394
+JOB-0467,MLOps Engineer,Paris,Alternance,Intermédiaire (2-5 ans),73379,"Terraform, CI/CD, Kubernetes",Hybride,2024-11-30,11,4,6114
+JOB-0468,Data Scientist,Toulouse,Alternance,Junior (0-2 ans),45974,"SQL, Scikit-learn, PyTorch",Hybride,2024-06-25,6,2,3831
+JOB-0469,Data Scientist,Lyon,CDD,Intermédiaire (2-5 ans),50267,"SQL, Scikit-learn",Full remote,2024-02-09,2,1,4188
+JOB-0470,Data Scientist,Paris,CDI,Junior (0-2 ans),49248,"PyTorch, Python, Scikit-learn, SQL",Hybride,2025-01-03,1,1,4104
+JOB-0471,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),47668,"Power BI, SQL, Python, Tableau",Full remote,2024-10-20,10,4,3972
+JOB-0472,Data Engineer,Paris,CDI,Senior (5+ ans),77906,"Python, SQL",Hybride,2024-04-02,4,2,6492
+JOB-0473,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),67088,"PyTorch, TensorFlow, Python, SQL",Hybride,2024-11-06,11,4,5590
+JOB-0474,MLOps Engineer,Marseille,CDI,Senior (5+ ans),70412,"Kubernetes, AWS, Terraform, CI/CD",Présentiel,2024-09-18,9,3,5867
+JOB-0475,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),47543,"SQL, Python, Power BI, Tableau",Full remote,2024-02-25,2,1,3961
+JOB-0476,Data Analyst,Lyon,Stage,Intermédiaire (2-5 ans),47587,"Tableau, SQL",Full remote,2024-08-31,8,3,3965
+JOB-0477,BI Analyst,Toulouse,Alternance,Intermédiaire (2-5 ans),38728,"SQL, Excel",Présentiel,2024-03-07,3,1,3227
+JOB-0478,BI Analyst,Lyon,CDI,Senior (5+ ans),47164,"ETL, Excel, DAX, Power BI",Full remote,2024-12-23,12,4,3930
+JOB-0479,Data Scientist,Paris,Alternance,Senior (5+ ans),79197,"TensorFlow, Statistiques, Python",Hybride,2024-03-09,3,1,6599
+JOB-0480,Data Analyst,Bordeaux,Stage,Junior (0-2 ans),40988,"Tableau, Power BI, Excel, SQL",Full remote,2024-12-29,12,4,3415
+JOB-0481,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60912,"Docker, SQL, Spark",Hybride,2024-07-04,7,3,5076
+JOB-0482,Data Analyst,Paris,CDD,Junior (0-2 ans),43453,"Power BI, Tableau, Excel, Pandas",Hybride,2024-12-14,12,4,3621
+JOB-0483,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),72505,"TensorFlow, Statistiques",Présentiel,2024-09-04,9,3,6042
+JOB-0484,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),47290,"Python, SQL, Pandas, Power BI",Présentiel,2024-03-23,3,1,3940
+JOB-0485,Data Analyst,Lyon,Alternance,Senior (5+ ans),49079,"Pandas, SQL, Python, Power BI",Présentiel,2024-01-03,1,1,4089
+JOB-0486,ML Engineer,Lille,CDI,Intermédiaire (2-5 ans),70955,"Python, Docker",Full remote,2024-07-08,7,3,5912
+JOB-0487,Data Analyst,Paris,CDI,Senior (5+ ans),57583,"Pandas, Tableau, Excel, Power BI",Présentiel,2024-01-30,1,1,4798
+JOB-0488,NLP Engineer,Lille,CDD,Intermédiaire (2-5 ans),55104,"LangChain, BERT",Hybride,2024-04-09,4,2,4592
+JOB-0489,Data Analyst,Toulouse,CDI,Junior (0-2 ans),37143,"Pandas, SQL",Hybride,2024-05-02,5,2,3095
+JOB-0490,Data Engineer,Grenoble,CDI,Junior (0-2 ans),54879,"Spark, Airflow, AWS",Présentiel,2024-04-12,4,2,4573
+JOB-0491,Data Scientist,Bordeaux,CDI,Junior (0-2 ans),48806,"PyTorch, Statistiques, TensorFlow",Hybride,2024-05-21,5,2,4067
+JOB-0492,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),47357,"Excel, Python",Hybride,2024-09-16,9,3,3946
+JOB-0493,Data Analyst,Paris,CDI,Senior (5+ ans),55705,"Excel, Tableau, Pandas, Power BI",Hybride,2024-07-12,7,3,4642
+JOB-0494,Data Engineer,Bordeaux,Alternance,Senior (5+ ans),65766,"Docker, Airflow, Python",Hybride,2024-02-29,2,1,5480
+JOB-0495,Data Analyst,Paris,Alternance,Junior (0-2 ans),46740,"Python, Excel, Power BI, Pandas",Présentiel,2024-10-01,10,4,3895
+JOB-0496,Data Analyst,Lille,CDI,Junior (0-2 ans),37914,"Pandas, Excel, SQL, Tableau",Full remote,2024-08-31,8,3,3159
+JOB-0497,Data Scientist,Paris,CDD,Junior (0-2 ans),54013,"PyTorch, Scikit-learn, SQL, TensorFlow",Full remote,2024-04-30,4,2,4501
+JOB-0498,Data Engineer,Marseille,CDI,Junior (0-2 ans),50917,"AWS, Spark",Full remote,2024-02-24,2,1,4243
+JOB-0499,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),56105,"Tableau, SQL",Hybride,2024-07-09,7,3,4675
+JOB-0500,Data Engineer,Lyon,Stage,Senior (5+ ans),60617,"Airflow, SQL, Spark",Hybride,2024-04-23,4,2,5051
+JOB-0501,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),65956,"Python, MLflow, Docker, PyTorch",Présentiel,2024-03-30,3,1,5496
+JOB-0502,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),54852,"Python, Scikit-learn",Hybride,2024-10-24,10,4,4571
+JOB-0503,Data Analyst,Paris,Alternance,Junior (0-2 ans),48513,"Python, Excel, Power BI",Présentiel,2024-06-24,6,2,4042
+JOB-0504,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),61512,"TensorFlow, SQL, PyTorch",Hybride,2024-04-02,4,2,5126
+JOB-0505,Data Engineer,Grenoble,CDD,Senior (5+ ans),62395,"Spark, SQL, Airflow, AWS",Full remote,2024-03-15,3,1,5199
+JOB-0506,ML Engineer,Bordeaux,CDI,Junior (0-2 ans),55400,"Kubernetes, PyTorch, Docker",Hybride,2024-06-02,6,2,4616
+JOB-0507,Data Analyst,Marseille,CDI,Junior (0-2 ans),43082,"SQL, Python",Hybride,2024-08-31,8,3,3590
+JOB-0508,ML Engineer,Paris,Alternance,Junior (0-2 ans),59996,"MLflow, FastAPI, Docker",Hybride,2024-01-11,1,1,4999
+JOB-0509,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),59063,"Statistiques, PyTorch, Scikit-learn, SQL",Hybride,2024-06-15,6,2,4921
+JOB-0510,Data Engineer,Lyon,Alternance,Senior (5+ ans),64502,"AWS, Spark, Airflow",Présentiel,2024-03-15,3,1,5375
+JOB-0511,BI Analyst,Toulouse,Stage,Intermédiaire (2-5 ans),39819,"DAX, Excel, SQL, ETL",Full remote,2024-06-24,6,2,3318
+JOB-0512,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"Power BI, Excel, Pandas, Python",Présentiel,2024-10-27,10,4,3949
+JOB-0513,Data Scientist,Lyon,CDI,Senior (5+ ans),62782,"PyTorch, Scikit-learn",Présentiel,2024-05-08,5,2,5231
+JOB-0514,NLP Engineer,Nantes,CDI,Junior (0-2 ans),49946,"Python, LangChain",Hybride,2024-10-07,10,4,4162
+JOB-0515,Data Analyst,Bordeaux,CDI,Senior (5+ ans),50486,"Excel, Tableau",Full remote,2024-02-13,2,1,4207
+JOB-0516,Data Engineer,Marseille,CDI,Junior (0-2 ans),53335,"Airflow, SQL, AWS",Présentiel,2024-03-28,3,1,4444
+JOB-0517,Data Analyst,Nantes,Alternance,Intermédiaire (2-5 ans),44980,"Power BI, Tableau, Excel",Présentiel,2024-08-15,8,3,3748
+JOB-0518,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),47266,"Pandas, Tableau, Power BI",Présentiel,2024-11-23,11,4,3938
+JOB-0519,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),62664,"Airflow, Spark",Hybride,2024-07-30,7,3,5222
+JOB-0520,Data Analyst,Paris,CDI,Senior (5+ ans),60020,"Excel, Pandas",Hybride,2024-09-30,9,3,5001
+JOB-0521,Data Analyst,Strasbourg,Stage,Intermédiaire (2-5 ans),45588,"Power BI, Excel",Présentiel,2024-04-28,4,2,3799
+JOB-0522,ML Engineer,Lyon,CDI,Senior (5+ ans),65956,"Kubernetes, PyTorch, MLflow",Présentiel,2025-01-12,1,1,5496
+JOB-0523,Data Engineer,Lille,CDI,Junior (0-2 ans),48636,"SQL, AWS, Spark, Docker",Présentiel,2025-01-15,1,1,4053
+JOB-0524,Data Scientist,Paris,CDI,Junior (0-2 ans),49642,"TensorFlow, Python",Présentiel,2024-08-21,8,3,4136
+JOB-0525,Data Engineer,Paris,CDD,Junior (0-2 ans),52971,"SQL, Python",Présentiel,2024-01-12,1,1,4414
+JOB-0526,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),48479,"SQL, Python, Pandas, Power BI",Full remote,2024-09-09,9,3,4039
+JOB-0527,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),55038,"Power BI, SQL, Excel",Full remote,2025-01-19,1,1,4586
+JOB-0528,NLP Engineer,Paris,Alternance,Junior (0-2 ans),57685,"Hugging Face, LangChain, spaCy",Hybride,2024-01-07,1,1,4807
+JOB-0529,Data Analyst,Bordeaux,CDI,Senior (5+ ans),50305,"Python, SQL, Pandas",Hybride,2025-01-11,1,1,4192
+JOB-0530,ML Engineer,Lyon,Stage,Intermédiaire (2-5 ans),64174,"Docker, FastAPI, PyTorch, MLflow",Présentiel,2024-01-22,1,1,5347
+JOB-0531,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),60617,"SQL, Spark, Python",Présentiel,2024-04-21,4,2,5051
+JOB-0532,MLOps Engineer,Paris,CDI,Junior (0-2 ans),68250,"AWS, Docker, MLflow",Full remote,2024-01-05,1,1,5687
+JOB-0533,NLP Engineer,Toulouse,CDD,Intermédiaire (2-5 ans),55334,"spaCy, Python",Full remote,2024-03-21,3,1,4611
+JOB-0534,Data Scientist,Nantes,CDI,Senior (5+ ans),68924,"Python, PyTorch, TensorFlow, SQL",Full remote,2024-12-25,12,4,5743
+JOB-0535,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),59029,"PyTorch, TensorFlow, SQL, Statistiques",Full remote,2024-01-11,1,1,4919
+JOB-0536,Data Engineer,Paris,CDI,Senior (5+ ans),80511,"Docker, Airflow, Spark",Présentiel,2024-12-22,12,4,6709
+JOB-0537,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),53801,"TensorFlow, Statistiques, Scikit-learn",Full remote,2024-09-28,9,3,4483
+JOB-0538,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),51572,"Pandas, Tableau",Hybride,2025-01-10,1,1,4297
+JOB-0539,Data Analyst,Paris,Alternance,Senior (5+ ans),59490,"Excel, SQL",Présentiel,2024-10-02,10,4,4957
+JOB-0541,Data Engineer,Paris,CDI,Junior (0-2 ans),52845,"SQL, Python",Full remote,2024-02-24,2,1,4403
+JOB-0542,Data Scientist,Paris,CDD,Senior (5+ ans),71919,"SQL, Statistiques, TensorFlow, Python",Hybride,2024-04-23,4,2,5993
+JOB-0543,Data Engineer,Paris,Stage,Junior (0-2 ans),60617,"Python, Airflow, Docker",Hybride,2024-10-12,10,4,5051
+JOB-0544,Data Engineer,Strasbourg,Alternance,Senior (5+ ans),63542,"AWS, Spark",Présentiel,2024-01-21,1,1,5295
+JOB-0545,Data Engineer,Lille,CDI,Junior (0-2 ans),50293,"Python, Docker, SQL, Spark",Hybride,2024-04-07,4,2,4191
+JOB-0546,Data Analyst,Nantes,CDD,Senior (5+ ans),46191,"Pandas, Tableau, Power BI, Excel",Full remote,2025-01-27,1,1,3849
+JOB-0547,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),64759,"SQL, Docker",Présentiel,2024-07-24,7,3,5396
+JOB-0548,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),64924,"TensorFlow, Statistiques, PyTorch",Hybride,2024-07-30,7,3,5410
+JOB-0549,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),76828,"MLflow, PyTorch, Kubernetes, Docker",Présentiel,2024-05-10,5,2,6402
+JOB-0550,Data Scientist,Lyon,Stage,Junior (0-2 ans),51580,"TensorFlow, Statistiques",Full remote,2024-09-22,9,3,4298
+JOB-0551,Data Analyst,Non renseigné,CDI,Senior (5+ ans),46365,"Excel, SQL",Présentiel,2024-05-21,5,2,3863
+JOB-0552,BI Analyst,Lyon,CDD,Intermédiaire (2-5 ans),38499,"SQL, Excel",Hybride,2024-03-20,3,1,3208
+JOB-0553,Data Analyst,Paris,CDD,Junior (0-2 ans),47392,"SQL, Tableau, Power BI",Présentiel,2024-04-21,4,2,3949
+JOB-0554,Data Engineer,Bordeaux,Alternance,Junior (0-2 ans),53702,"Docker, AWS, Python, Spark",Présentiel,2024-06-02,6,2,4475
+JOB-0555,Data Analyst,Lille,CDI,Senior (5+ ans),52494,"Excel, Power BI, Tableau",Full remote,2025-01-29,1,1,4374
+JOB-0556,Data Analyst,Nantes,CDD,Junior (0-2 ans),39312,"Power BI, SQL, Excel, Pandas",Full remote,2024-06-12,6,2,3276
+JOB-0557,Data Scientist,Paris,CDI,Junior (0-2 ans),49822,"PyTorch, SQL",Hybride,2025-01-20,1,1,4151
+JOB-0558,Data Engineer,Lyon,CDI,Junior (0-2 ans),54347,"SQL, Docker, Spark",Full remote,2024-08-31,8,3,4528
+JOB-0559,Data Engineer,Paris,CDI,Junior (0-2 ans),55362,"Airflow, SQL, AWS, Docker",Présentiel,2024-04-11,4,2,4613
+JOB-0560,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),48810,"Statistiques, Scikit-learn, PyTorch, Python",Hybride,2024-08-08,8,3,4067
+JOB-0561,Data Scientist,Strasbourg,CDI,Intermédiaire (2-5 ans),53588,"TensorFlow, PyTorch, Scikit-learn",Hybride,2024-06-25,6,2,4465
+JOB-0562,Data Engineer,Paris,CDI,Senior (5+ ans),74661,"Airflow, AWS, SQL, Docker",Full remote,2024-04-29,4,2,6221
+JOB-0563,Data Analyst,Paris,Alternance,Senior (5+ ans),57846,"Pandas, SQL",Full remote,2024-11-13,11,4,4820
+JOB-0564,BI Analyst,Marseille,Alternance,Junior (0-2 ans),37186,"SQL, Tableau, Excel, Power BI",Full remote,2024-06-18,6,2,3098
+JOB-0565,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),48905,"Tableau, Power BI, Python",Présentiel,2024-12-23,12,4,4075
+JOB-0566,Data Engineer,Paris,Stage,Intermédiaire (2-5 ans),75307,"SQL, Python, Spark",Full remote,2024-12-22,12,4,6275
+JOB-0567,Data Engineer,Paris,CDD,Junior (0-2 ans),56658,"Docker, Spark, AWS",Full remote,2024-01-10,1,1,4721
+JOB-0568,Data Analyst,Marseille,CDI,Senior (5+ ans),49748,"Pandas, SQL, Excel, Python",Présentiel,2024-09-29,9,3,4145
+JOB-0569,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),51576,"SQL, Pandas, Python, Excel",Hybride,2024-06-19,6,2,4298
+JOB-0570,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),56435,"PyTorch, TensorFlow, Scikit-learn",Présentiel,2024-05-21,5,2,4702
+JOB-0571,ML Engineer,Toulouse,Alternance,Senior (5+ ans),71709,"MLflow, Docker",Full remote,2024-03-18,3,1,5975
+JOB-0572,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),69133,"PyTorch, Statistiques, Scikit-learn, SQL",Full remote,2024-10-20,10,4,5761
+JOB-0573,Data Analyst,Grenoble,Stage,Intermédiaire (2-5 ans),49086,"Python, Pandas, Tableau, Excel",Présentiel,2024-12-16,12,4,4090
+JOB-0574,ML Engineer,Marseille,CDI,Intermédiaire (2-5 ans),62576,"PyTorch, Kubernetes, FastAPI, Docker",Présentiel,2024-03-21,3,1,5214
+JOB-0575,Data Scientist,Lyon,Stage,Junior (0-2 ans),45072,"Scikit-learn, Python, TensorFlow",Hybride,2024-07-29,7,3,3756
+JOB-0576,Data Scientist,Bordeaux,Alternance,Intermédiaire (2-5 ans),53530,"TensorFlow, Scikit-learn, Statistiques, Python",Full remote,2024-04-04,4,2,4460
+JOB-0577,Data Analyst,Grenoble,CDD,Intermédiaire (2-5 ans),40504,"Python, Tableau, Pandas, SQL",Présentiel,2024-01-14,1,1,3375
+JOB-0578,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),48214,"SQL, TensorFlow, Scikit-learn, PyTorch",Hybride,2024-08-30,8,3,4017
+JOB-0579,Data Analyst,Paris,CDI,Senior (5+ ans),53510,"Excel, Power BI",Full remote,2025-01-15,1,1,4459
+JOB-0580,Data Engineer,Paris,CDI,Junior (0-2 ans),60462,"AWS, Airflow, Spark",Hybride,2024-05-06,5,2,5038
+JOB-0581,Data Scientist,Bordeaux,CDD,Senior (5+ ans),60823,"TensorFlow, SQL, Python, PyTorch",Full remote,2024-08-19,8,3,5068
+JOB-0582,Data Scientist,Marseille,Alternance,Junior (0-2 ans),42928,"SQL, Python, PyTorch, TensorFlow",Présentiel,2024-01-26,1,1,3577
+JOB-0583,Data Analyst,Paris,Alternance,Senior (5+ ans),57533,"Power BI, Python, Pandas",Hybride,2024-11-09,11,4,4794
+JOB-0584,BI Analyst,Nantes,Stage,Intermédiaire (2-5 ans),43236,"Excel, SQL, DAX, ETL",Présentiel,2024-12-22,12,4,3603
+JOB-0585,Data Scientist,Paris,CDI,Junior (0-2 ans),48452,"Statistiques, Scikit-learn, SQL",Full remote,2024-05-08,5,2,4037
+JOB-0586,Data Scientist,Toulouse,Alternance,Junior (0-2 ans),44105,"Python, PyTorch, Statistiques, TensorFlow",Hybride,2024-11-20,11,4,3675
+JOB-0587,Data Scientist,Lyon,CDI,Senior (5+ ans),63627,"Statistiques, Scikit-learn, SQL, TensorFlow",Hybride,2024-01-23,1,1,5302
+JOB-0588,ML Engineer,Strasbourg,CDD,Intermédiaire (2-5 ans),65972,"PyTorch, FastAPI",Full remote,2025-01-28,1,1,5497
+JOB-0589,Data Engineer,Paris,CDI,Senior (5+ ans),78563,"Spark, SQL, Python",Full remote,2024-04-13,4,2,6546
+JOB-0590,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),41852,"Tableau, SQL, Power BI",Full remote,2024-04-21,4,2,3487
+JOB-0591,Data Engineer,Lyon,CDI,Junior (0-2 ans),49910,"Python, SQL, Spark, Airflow",Présentiel,2024-10-12,10,4,4159
+JOB-0592,ML Engineer,Paris,CDI,Junior (0-2 ans),60001,"Python, PyTorch, FastAPI",Présentiel,2024-10-22,10,4,5000
+JOB-0593,ML Engineer,Paris,Stage,Junior (0-2 ans),61350,"PyTorch, FastAPI, Docker",Présentiel,2024-12-04,12,4,5112
+JOB-0594,Data Engineer,Toulouse,Alternance,Junior (0-2 ans),54442,"Docker, AWS, Spark",Full remote,2024-02-17,2,1,4536
+JOB-0595,ML Engineer,Paris,Alternance,Senior (5+ ans),65956,"MLflow, Python, Docker",Hybride,2024-03-09,3,1,5496
+JOB-0596,Data Analyst,Marseille,CDI,Intermédiaire (2-5 ans),41256,"Pandas, Python",Présentiel,2024-01-30,1,1,3438
+JOB-0597,Data Analyst,Bordeaux,CDD,Senior (5+ ans),48376,"Pandas, Tableau, Excel",Hybride,2024-11-07,11,4,4031
+JOB-0598,ML Engineer,Paris,CDD,Intermédiaire (2-5 ans),67441,"MLflow, FastAPI",Hybride,2024-09-23,9,3,5620
+JOB-0599,Data Engineer,Lyon,Alternance,Senior (5+ ans),65486,"Docker, Spark",Full remote,2024-01-01,1,1,5457
+JOB-0600,Data Analyst,Lyon,Alternance,Intermédiaire (2-5 ans),43584,"Tableau, Power BI",Hybride,2024-01-24,1,1,3632
+JOB-0601,Data Scientist,Lyon,CDD,Junior (0-2 ans),51588,"PyTorch, TensorFlow",Hybride,2024-02-04,2,1,4299
+JOB-0602,Data Scientist,Lyon,CDI,Junior (0-2 ans),50053,"TensorFlow, PyTorch, SQL, Statistiques",Présentiel,2024-11-11,11,4,4171
+JOB-0603,NLP Engineer,Lille,CDI,Senior (5+ ans),68330,"Transformers, LangChain, Python, spaCy",Full remote,2024-09-03,9,3,5694
+JOB-0604,Data Analyst,Lyon,Alternance,Senior (5+ ans),47703,"Power BI, SQL, Excel",Présentiel,2025-01-06,1,1,3975
+JOB-0605,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),58662,"Spark, Python, SQL",Hybride,2024-01-16,1,1,4888
+JOB-0606,Data Scientist,Paris,CDI,Junior (0-2 ans),57637,"SQL, Scikit-learn, Python, Statistiques",Présentiel,2024-06-10,6,2,4803
+JOB-0607,Data Engineer,Paris,CDI,Senior (5+ ans),79481,"Airflow, Spark, SQL",Présentiel,2024-06-03,6,2,6623
+JOB-0608,Data Analyst,Paris,CDI,Junior (0-2 ans),41805,"Power BI, Tableau",Full remote,2024-09-04,9,3,3483
+JOB-0609,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),46900,"Tableau, ETL, Power BI, SQL",Présentiel,2024-12-12,12,4,3908
+JOB-0610,MLOps Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),75926,"Docker, Terraform, CI/CD, AWS",Présentiel,2024-10-31,10,4,6327
+JOB-0611,BI Analyst,Paris,Alternance,Junior (0-2 ans),43772,"ETL, Tableau, SQL, DAX",Hybride,2024-11-23,11,4,3647
+JOB-0612,BI Analyst,Non renseigné,CDI,Junior (0-2 ans),47781,"Excel, SQL, Tableau",Full remote,2024-03-21,3,1,3981
+JOB-0613,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),54711,"Tableau, Excel",Présentiel,2024-06-12,6,2,4559
+JOB-0614,Data Analyst,Rennes,Alternance,Intermédiaire (2-5 ans),40667,"SQL, Excel",Présentiel,2024-06-22,6,2,3388
+JOB-0615,Data Scientist,Paris,CDI,Senior (5+ ans),74138,"Python, SQL",Full remote,2024-02-14,2,1,6178
+JOB-0616,Data Scientist,Non renseigné,CDD,Intermédiaire (2-5 ans),64787,"PyTorch, SQL, TensorFlow, Scikit-learn",Hybride,2024-04-11,4,2,5398
+JOB-0617,Data Engineer,Non renseigné,CDI,Senior (5+ ans),68819,"AWS, SQL, Python",Présentiel,2024-08-27,8,3,5734
+JOB-0618,Data Analyst,Paris,CDD,Senior (5+ ans),47392,"Python, Pandas, Tableau",Présentiel,2024-05-12,5,2,3949
+JOB-0619,BI Analyst,Paris,CDD,Intermédiaire (2-5 ans),46856,"Excel, ETL, SQL",Full remote,2024-08-31,8,3,3904
+JOB-0620,Data Analyst,Lyon,Alternance,Junior (0-2 ans),47392,"Tableau, Pandas, Python",Présentiel,2024-02-22,2,1,3949
+JOB-0621,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),58152,"TensorFlow, Statistiques",Hybride,2024-07-24,7,3,4846
+JOB-0622,Data Engineer,Paris,CDI,Junior (0-2 ans),57458,"Airflow, Python, Spark",Full remote,2024-12-21,12,4,4788
+JOB-0623,Data Engineer,Lille,CDI,Senior (5+ ans),66835,"Docker, SQL, AWS, Spark",Présentiel,2024-02-09,2,1,5569
+JOB-0624,Data Engineer,Nantes,Alternance,Junior (0-2 ans),48775,"Airflow, Spark, Python, SQL",Full remote,2024-06-06,6,2,4064
+JOB-0625,NLP Engineer,Paris,CDI,Senior (5+ ans),81698,"spaCy, Transformers, Python",Full remote,2024-04-21,4,2,6808
+JOB-0626,ML Engineer,Marseille,Stage,Intermédiaire (2-5 ans),67837,"PyTorch, FastAPI",Hybride,2024-09-29,9,3,5653
+JOB-0627,Data Analyst,Toulouse,CDI,Junior (0-2 ans),42102,"Excel, Tableau, Pandas",Hybride,2025-01-02,1,1,3508
+JOB-0628,MLOps Engineer,Paris,CDI,Junior (0-2 ans),65908,"MLflow, Kubernetes, CI/CD, Docker",Hybride,2024-10-08,10,4,5492
+JOB-0629,NLP Engineer,Paris,CDD,Senior (5+ ans),80868,"spaCy, Python",Full remote,2024-08-09,8,3,6739
+JOB-0630,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),72698,"Airflow, AWS, SQL",Présentiel,2024-03-29,3,1,6058
+JOB-0631,Data Scientist,Paris,CDI,Senior (5+ ans),76051,"Scikit-learn, TensorFlow, PyTorch",Full remote,2024-01-06,1,1,6337
+JOB-0632,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),55074,"Python, SQL, Pandas",Présentiel,2024-07-31,7,3,4589
+JOB-0633,BI Analyst,Strasbourg,CDD,Senior (5+ ans),42779,"Power BI, Excel, DAX, Tableau",Hybride,2024-07-15,7,3,3564
+JOB-0634,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),73954,"Scikit-learn, Statistiques, TensorFlow, PyTorch",Présentiel,2024-10-22,10,4,6162
+JOB-0635,Data Scientist,Grenoble,CDD,Intermédiaire (2-5 ans),48581,"Statistiques, SQL",Présentiel,2024-02-10,2,1,4048
+JOB-0636,Data Analyst,Bordeaux,Stage,Senior (5+ ans),52714,"Power BI, Tableau, SQL",Présentiel,2024-11-08,11,4,4392
+JOB-0637,Data Analyst,Lyon,Alternance,Senior (5+ ans),48324,"Pandas, Tableau",Présentiel,2024-06-08,6,2,4027
+JOB-0638,Data Engineer,Strasbourg,CDI,Junior (0-2 ans),50713,"AWS, Airflow, Spark",Hybride,2024-06-29,6,2,4226
+JOB-0639,NLP Engineer,Lille,CDI,Junior (0-2 ans),52026,"LangChain, spaCy, BERT, Python",Présentiel,2024-08-30,8,3,4335
+JOB-0640,Data Engineer,Toulouse,CDD,Junior (0-2 ans),45255,"AWS, Python, Spark, SQL",Full remote,2024-03-05,3,1,3771
+JOB-0641,Data Scientist,Marseille,CDI,Junior (0-2 ans),46804,"TensorFlow, PyTorch, Python",Présentiel,2024-02-27,2,1,3900
+JOB-0642,Data Engineer,Strasbourg,Alternance,Intermédiaire (2-5 ans),60136,"SQL, Spark, Docker",Hybride,2024-04-02,4,2,5011
+JOB-0643,ML Engineer,Marseille,CDI,Junior (0-2 ans),48009,"MLflow, PyTorch",Hybride,2025-01-20,1,1,4000
+JOB-0644,MLOps Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),74255,"Kubernetes, Terraform, CI/CD, Docker",Présentiel,2024-05-15,5,2,6187
+JOB-0645,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),66842,"Kubernetes, MLflow, PyTorch",Hybride,2024-12-15,12,4,5570
+JOB-0646,Data Engineer,Lyon,CDI,Senior (5+ ans),63015,"Spark, Airflow",Hybride,2024-12-13,12,4,5251
+JOB-0647,Data Scientist,Lyon,Stage,Junior (0-2 ans),44193,"PyTorch, TensorFlow, SQL, Statistiques",Présentiel,2024-05-19,5,2,3682
+JOB-0648,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),58152,"SQL, Scikit-learn, Statistiques",Présentiel,2024-06-21,6,2,4846
+JOB-0649,Data Engineer,Grenoble,CDI,Junior (0-2 ans),60617,"Python, Docker",Hybride,2024-02-20,2,1,5051
+JOB-0650,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),51158,"Scikit-learn, Python, Statistiques",Présentiel,2024-02-17,2,1,4263
+JOB-0651,Data Analyst,Toulouse,Alternance,Junior (0-2 ans),38925,"Pandas, SQL, Tableau, Power BI",Présentiel,2024-03-07,3,1,3243
+JOB-0652,Data Scientist,Bordeaux,CDD,Senior (5+ ans),66970,"Python, Scikit-learn",Hybride,2024-05-30,5,2,5580
+JOB-0653,Data Scientist,Rennes,CDD,Senior (5+ ans),66938,"SQL, TensorFlow, Statistiques",Full remote,2024-02-07,2,1,5578
+JOB-0654,Data Analyst,Paris,CDI,Senior (5+ ans),57251,"Excel, Python, Power BI",Full remote,2024-09-08,9,3,4770
+JOB-0655,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),79087,"Kubernetes, AWS",Hybride,2024-04-21,4,2,6590
+JOB-0656,Data Engineer,Paris,CDI,Junior (0-2 ans),56349,"Python, Docker",Présentiel,2025-01-07,1,1,4695
+JOB-0657,Data Analyst,Paris,Alternance,Junior (0-2 ans),42127,"SQL, Pandas, Power BI, Python",Full remote,2024-12-24,12,4,3510
+JOB-0658,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),65945,"SQL, PyTorch, Statistiques",Présentiel,2024-02-05,2,1,5495
+JOB-0659,Data Scientist,Paris,Stage,Senior (5+ ans),77355,"Python, Statistiques, TensorFlow",Hybride,2024-12-15,12,4,6446
+JOB-0660,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),64057,"Statistiques, TensorFlow, Python",Hybride,2025-01-24,1,1,5338
+JOB-0661,ML Engineer,Toulouse,CDI,Junior (0-2 ans),65956,"FastAPI, PyTorch, Docker",Présentiel,2024-07-18,7,3,5496
+JOB-0663,Data Engineer,Toulouse,CDI,Junior (0-2 ans),53175,"Docker, Spark, Airflow, AWS",Hybride,2024-01-09,1,1,4431
+JOB-0664,Data Analyst,Paris,Alternance,Junior (0-2 ans),42550,"Python, Tableau",Hybride,2024-12-13,12,4,3545
+JOB-0665,BI Analyst,Lyon,Alternance,Junior (0-2 ans),42860,"SQL, Power BI",Hybride,2024-11-30,11,4,3571
+JOB-0666,Data Analyst,Strasbourg,CDD,Junior (0-2 ans),40989,"Python, SQL, Pandas, Excel",Full remote,2024-06-06,6,2,3415
+JOB-0667,ML Engineer,Paris,CDD,Senior (5+ ans),79879,"Python, FastAPI",Hybride,2024-10-31,10,4,6656
+JOB-0668,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),65131,"FastAPI, Kubernetes, Docker, Python",Présentiel,2024-10-21,10,4,5427
+JOB-0669,Data Scientist,Paris,Stage,Junior (0-2 ans),58152,"Statistiques, Scikit-learn",Hybride,2024-02-02,2,1,4846
+JOB-0670,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),50804,"Python, Power BI, Pandas, Excel",Full remote,2024-03-09,3,1,4233
+JOB-0671,Data Analyst,Marseille,CDD,Senior (5+ ans),52245,"Power BI, SQL",Full remote,2024-01-04,1,1,4353
+JOB-0672,Data Analyst,Paris,CDD,Senior (5+ ans),59339,"Pandas, Power BI, Python",Full remote,2024-03-14,3,1,4944
+JOB-0673,Data Engineer,Lyon,CDI,Senior (5+ ans),67997,"Docker, Python, SQL, Spark",Hybride,2024-11-09,11,4,5666
+JOB-0674,NLP Engineer,Toulouse,Alternance,Intermédiaire (2-5 ans),52048,"BERT, Hugging Face",Full remote,2024-03-01,3,1,4337
+JOB-0675,MLOps Engineer,Grenoble,CDD,Senior (5+ ans),74780,"AWS, Kubernetes, MLflow, CI/CD",Présentiel,2024-04-16,4,2,6231
+JOB-0676,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),46823,"Power BI, Python, Tableau",Présentiel,2024-01-23,1,1,3901
+JOB-0677,Data Analyst,Paris,CDI,Junior (0-2 ans),49379,"Power BI, SQL, Tableau, Excel",Full remote,2024-10-02,10,4,4114
+JOB-0678,Data Analyst,Lille,CDI,Junior (0-2 ans),47392,"Pandas, Power BI",Présentiel,2024-10-23,10,4,3949
+JOB-0679,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),59275,"TensorFlow, Scikit-learn",Full remote,2024-05-01,5,2,4939
+JOB-0680,Data Engineer,Marseille,CDI,Junior (0-2 ans),49976,"AWS, Airflow, Python",Hybride,2024-03-15,3,1,4164
+JOB-0681,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),43419,"Pandas, Python, Excel",Hybride,2024-04-13,4,2,3618
+JOB-0682,Data Scientist,Paris,CDD,Junior (0-2 ans),56624,"SQL, PyTorch",Hybride,2024-03-28,3,1,4718
+JOB-0683,ML Engineer,Paris,CDI,Junior (0-2 ans),66430,"MLflow, PyTorch, FastAPI, Python",Hybride,2024-09-24,9,3,5535
+JOB-0684,Data Scientist,Grenoble,CDD,Senior (5+ ans),60249,"Python, SQL, Scikit-learn",Full remote,2024-06-16,6,2,5020
+JOB-0685,Data Scientist,Non renseigné,Stage,Senior (5+ ans),79194,"Python, SQL, PyTorch, Statistiques",Hybride,2025-01-10,1,1,6599
+JOB-0686,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),72860,"Python, Kubernetes, MLflow, FastAPI",Full remote,2024-10-12,10,4,6071
+JOB-0687,ML Engineer,Nantes,CDI,Junior (0-2 ans),48770,"Docker, PyTorch, Python",Full remote,2024-09-02,9,3,4064
+JOB-0688,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60617,"Python, Airflow, AWS, Docker",Présentiel,2024-07-26,7,3,5051
+JOB-0689,Data Analyst,Marseille,CDD,Intermédiaire (2-5 ans),41077,"Pandas, SQL",Hybride,2024-12-19,12,4,3423
+JOB-0690,Data Scientist,Paris,CDI,Junior (0-2 ans),57991,"Statistiques, PyTorch, Scikit-learn, TensorFlow",Full remote,2024-11-13,11,4,4832
+JOB-0691,BI Analyst,Bordeaux,CDI,Senior (5+ ans),48580,"Tableau, SQL, DAX, Power BI",Hybride,2024-08-26,8,3,4048
+JOB-0692,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),63086,"AWS, SQL",Full remote,2024-06-20,6,2,5257
+JOB-0693,Data Analyst,Paris,CDI,Senior (5+ ans),59275,"Pandas, Python, Tableau, Power BI",Hybride,2024-05-16,5,2,4939
+JOB-0694,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),71592,"SQL, Statistiques, Python",Hybride,2024-12-29,12,4,5966
+JOB-0695,Data Scientist,Lille,Alternance,Intermédiaire (2-5 ans),58470,"PyTorch, Python, Scikit-learn",Hybride,2024-02-14,2,1,4872
+JOB-0696,Data Analyst,Strasbourg,CDI,Senior (5+ ans),46252,"Python, Excel",Full remote,2024-12-22,12,4,3854
+JOB-0697,Data Analyst,Paris,CDI,Senior (5+ ans),59795,"Excel, Power BI",Présentiel,2024-10-04,10,4,4982
+JOB-0698,NLP Engineer,Lyon,CDI,Intermédiaire (2-5 ans),62173,"spaCy, Hugging Face",Full remote,2024-01-12,1,1,5181
+JOB-0699,BI Analyst,Paris,Stage,Intermédiaire (2-5 ans),49073,"DAX, Tableau, ETL",Hybride,2024-10-30,10,4,4089
+JOB-0700,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),65781,"SQL, Spark, Docker, Airflow",Full remote,2024-09-04,9,3,5481
+JOB-0701,Data Scientist,Paris,Alternance,Junior (0-2 ans),56213,"SQL, Scikit-learn, Statistiques",Présentiel,2024-10-01,10,4,4684
+JOB-0702,Data Analyst,Grenoble,Alternance,Intermédiaire (2-5 ans),47392,"Python, Pandas, Tableau, SQL",Full remote,2024-06-11,6,2,3949
+JOB-0703,Data Engineer,Paris,CDI,Junior (0-2 ans),62699,"Python, Spark, AWS, Docker",Hybride,2024-08-17,8,3,5224
+JOB-0704,Data Scientist,Paris,CDI,Senior (5+ ans),76177,"SQL, Scikit-learn, PyTorch",Hybride,2024-03-20,3,1,6348
+JOB-0705,Data Analyst,Bordeaux,Stage,Intermédiaire (2-5 ans),48017,"Excel, Power BI, Pandas, Tableau",Présentiel,2024-03-16,3,1,4001
+JOB-0706,ML Engineer,Bordeaux,Stage,Intermédiaire (2-5 ans),59941,"FastAPI, Kubernetes",Full remote,2024-03-12,3,1,4995
+JOB-0707,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),69240,"Airflow, Spark",Full remote,2024-06-16,6,2,5770
+JOB-0708,Data Analyst,Toulouse,CDD,Junior (0-2 ans),36331,"Python, SQL, Tableau",Présentiel,2024-08-16,8,3,3027
+JOB-0709,Data Engineer,Rennes,Stage,Intermédiaire (2-5 ans),59550,"Spark, AWS, Python",Présentiel,2024-07-03,7,3,4962
+JOB-0710,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),51637,"TensorFlow, PyTorch",Hybride,2024-06-06,6,2,4303
+JOB-0711,MLOps Engineer,Marseille,CDI,Intermédiaire (2-5 ans),59854,"Terraform, MLflow, AWS",Hybride,2024-03-24,3,1,4987
+JOB-0712,ML Engineer,Grenoble,CDI,Senior (5+ ans),71177,"MLflow, FastAPI",Full remote,2024-03-14,3,1,5931
+JOB-0713,Data Analyst,Lyon,Alternance,Senior (5+ ans),52730,"Tableau, Power BI",Full remote,2024-01-04,1,1,4394
+JOB-0714,Data Scientist,Strasbourg,CDI,Intermédiaire (2-5 ans),57320,"Statistiques, Scikit-learn, PyTorch, Python",Hybride,2024-05-28,5,2,4776
+JOB-0715,Data Engineer,Paris,Alternance,Senior (5+ ans),73807,"Airflow, AWS, Docker",Full remote,2024-01-14,1,1,6150
+JOB-0716,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),66575,"Kubernetes, Python, Docker, PyTorch",Full remote,2024-09-08,9,3,5547
+JOB-0717,BI Analyst,Toulouse,CDI,Senior (5+ ans),47043,"SQL, DAX, Tableau",Présentiel,2024-09-03,9,3,3920
+JOB-0718,Data Engineer,Marseille,CDD,Intermédiaire (2-5 ans),66521,"Python, Spark, Docker, SQL",Full remote,2024-10-24,10,4,5543
+JOB-0719,Data Analyst,Paris,Alternance,Junior (0-2 ans),47526,"SQL, Excel",Hybride,2024-08-02,8,3,3960
+JOB-0720,Data Engineer,Rennes,CDI,Junior (0-2 ans),48472,"Python, AWS, SQL, Spark",Full remote,2025-01-26,1,1,4039
+JOB-0721,Data Analyst,Bordeaux,CDI,Senior (5+ ans),50449,"Excel, Pandas, Tableau, SQL",Présentiel,2024-10-23,10,4,4204
+JOB-0722,Data Scientist,Paris,CDI,Junior (0-2 ans),51556,"SQL, TensorFlow, Scikit-learn",Full remote,2024-04-21,4,2,4296
+JOB-0723,Data Analyst,Paris,CDI,Senior (5+ ans),55865,"Pandas, Tableau, SQL, Python",Hybride,2024-02-09,2,1,4655
+JOB-0724,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52866,"Excel, Python, Power BI, Pandas",Présentiel,2025-01-25,1,1,4405
+JOB-0725,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),68038,"Kubernetes, Terraform",Présentiel,2024-03-13,3,1,5669
+JOB-0726,Data Engineer,Paris,CDI,Senior (5+ ans),80432,"Docker, Python, AWS",Full remote,2025-01-31,1,1,6702
+JOB-0727,Data Scientist,Paris,CDI,Junior (0-2 ans),54704,"Statistiques, PyTorch, Python, Scikit-learn",Full remote,2024-05-09,5,2,4558
+JOB-0728,Data Analyst,Paris,CDI,Junior (0-2 ans),45195,"Tableau, Python",Présentiel,2024-04-12,4,2,3766
+JOB-0729,Data Analyst,Paris,CDI,Senior (5+ ans),58959,"Tableau, Excel, Pandas",Full remote,2024-09-13,9,3,4913
+JOB-0730,ML Engineer,Toulouse,CDI,Junior (0-2 ans),51818,"Python, MLflow, PyTorch, Docker",Full remote,2024-05-24,5,2,4318
+JOB-0731,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),41906,"Tableau, Power BI",Hybride,2024-12-23,12,4,3492
+JOB-0732,Data Engineer,Paris,Stage,Junior (0-2 ans),58942,"Airflow, Docker, SQL",Présentiel,2024-04-26,4,2,4911
+JOB-0733,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),64144,"Scikit-learn, SQL, TensorFlow, Statistiques",Hybride,2024-10-12,10,4,5345
+JOB-0734,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),65952,"AWS, Spark, Airflow",Full remote,2024-10-10,10,4,5496
+JOB-0735,Data Scientist,Grenoble,CDI,Senior (5+ ans),58152,"PyTorch, TensorFlow, Scikit-learn",Full remote,2024-12-11,12,4,4846
+JOB-0736,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),61053,"Python, Scikit-learn",Hybride,2024-07-24,7,3,5087
+JOB-0737,Data Engineer,Grenoble,Alternance,Senior (5+ ans),68031,"Python, Spark",Full remote,2024-06-22,6,2,5669
+JOB-0738,Data Analyst,Marseille,CDI,Junior (0-2 ans),47392,"Pandas, Power BI, Excel",Présentiel,2025-01-27,1,1,3949
+JOB-0739,Data Engineer,Paris,Alternance,Intermédiaire (2-5 ans),72044,"Spark, Airflow, AWS",Hybride,2024-09-18,9,3,6003
+JOB-0740,Data Analyst,Bordeaux,CDI,Junior (0-2 ans),44911,"Python, Pandas, SQL",Full remote,2025-01-12,1,1,3742
+JOB-0741,Data Analyst,Paris,CDD,Senior (5+ ans),61492,"Tableau, Excel, Python",Hybride,2024-11-14,11,4,5124
+JOB-0742,Data Engineer,Bordeaux,CDD,Intermédiaire (2-5 ans),53266,"Airflow, SQL, Spark",Présentiel,2024-09-11,9,3,4438
+JOB-0743,Data Scientist,Paris,CDI,Senior (5+ ans),69765,"Python, PyTorch, SQL, Statistiques",Hybride,2024-08-18,8,3,5813
+JOB-0744,Data Scientist,Paris,CDI,Junior (0-2 ans),53116,"PyTorch, TensorFlow, Scikit-learn, SQL",Hybride,2024-03-09,3,1,4426
+JOB-0745,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),73663,"PyTorch, Statistiques, SQL",Hybride,2024-10-14,10,4,6138
+JOB-0746,BI Analyst,Lyon,CDI,Intermédiaire (2-5 ans),39969,"DAX, Tableau, ETL",Hybride,2024-02-01,2,1,3330
+JOB-0747,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),53793,"Tableau, SQL, Excel, Python",Full remote,2024-08-07,8,3,4482
+JOB-0748,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),67061,"Scikit-learn, TensorFlow",Présentiel,2024-02-13,2,1,5588
+JOB-0749,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),49592,"DAX, Tableau",Full remote,2024-08-23,8,3,4132
+JOB-0750,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),72324,"Docker, Airflow",Présentiel,2024-01-12,1,1,6027
+JOB-0751,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),71348,"Docker, Kubernetes, CI/CD",Hybride,2024-09-14,9,3,5945
+JOB-0752,ML Engineer,Nantes,CDI,Junior (0-2 ans),51900,"PyTorch, Kubernetes, Python",Présentiel,2024-04-19,4,2,4325
+JOB-0753,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),53678,"Tableau, SQL",Présentiel,2024-10-23,10,4,4473
+JOB-0754,Data Analyst,Paris,CDI,Senior (5+ ans),59778,"Power BI, Python, Excel",Full remote,2024-11-29,11,4,4981
+JOB-0755,ML Engineer,Lyon,CDI,Intermédiaire (2-5 ans),59376,"PyTorch, Kubernetes, MLflow",Hybride,2024-11-15,11,4,4948
+JOB-0756,Data Scientist,Nantes,CDI,Senior (5+ ans),60523,"PyTorch, Statistiques, Scikit-learn, TensorFlow",Hybride,2024-04-19,4,2,5043
+JOB-0757,Data Engineer,Lille,Stage,Junior (0-2 ans),47393,"AWS, Docker, Airflow, Spark",Présentiel,2024-11-16,11,4,3949
+JOB-0758,Data Analyst,Paris,CDI,Junior (0-2 ans),43231,"Pandas, Excel, Power BI, Python",Hybride,2024-02-02,2,1,3602
+JOB-0759,Data Engineer,Marseille,CDI,Junior (0-2 ans),54945,"Spark, AWS",Full remote,2024-07-26,7,3,4578
+JOB-0760,Data Analyst,Paris,CDI,Senior (5+ ans),60075,"Power BI, Pandas, Tableau",Hybride,2024-11-27,11,4,5006
+JOB-0761,BI Analyst,Paris,CDI,Junior (0-2 ans),45927,"ETL, DAX, Power BI",Présentiel,2024-01-22,1,1,3827
+JOB-0762,NLP Engineer,Lyon,CDI,Senior (5+ ans),71190,"spaCy, BERT",Hybride,2024-02-02,2,1,5932
+JOB-0763,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),49725,"Excel, Power BI",Full remote,2024-02-27,2,1,4143
+JOB-0764,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),60453,"AWS, Spark, Airflow, Python",Full remote,2024-11-03,11,4,5037
+JOB-0765,Data Analyst,Lille,CDI,Intermédiaire (2-5 ans),47392,"Pandas, Python, Power BI",Full remote,2024-03-14,3,1,3949
+JOB-0766,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),49309,"SQL, Power BI, Excel, Tableau",Full remote,2024-06-11,6,2,4109
+JOB-0767,Data Scientist,Lyon,CDI,Junior (0-2 ans),46143,"TensorFlow, SQL",Présentiel,2024-07-07,7,3,3845
+JOB-0768,ML Engineer,Paris,Stage,Intermédiaire (2-5 ans),66046,"FastAPI, Python, PyTorch, Kubernetes",Présentiel,2024-07-15,7,3,5503
+JOB-0769,Data Scientist,Rennes,CDI,Senior (5+ ans),61276,"Statistiques, Scikit-learn",Hybride,2024-07-17,7,3,5106
+JOB-0770,Data Analyst,Rennes,Stage,Senior (5+ ans),47392,"SQL, Python, Excel",Full remote,2024-03-23,3,1,3949
+JOB-0771,BI Analyst,Toulouse,Alternance,Senior (5+ ans),40302,"SQL, Tableau, ETL",Hybride,2024-08-29,8,3,3358
+JOB-0772,Data Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),50055,"SQL, Spark",Présentiel,2024-02-03,2,1,4171
+JOB-0773,Data Scientist,Toulouse,Alternance,Intermédiaire (2-5 ans),60013,"PyTorch, Python, Statistiques",Présentiel,2024-11-24,11,4,5001
+JOB-0774,Data Analyst,Paris,CDD,Junior (0-2 ans),50274,"Pandas, Excel",Hybride,2024-10-21,10,4,4189
+JOB-0775,Data Analyst,Paris,CDI,Senior (5+ ans),61122,"Python, Tableau, Power BI, Pandas",Hybride,2024-09-01,9,3,5093
+JOB-0776,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),46143,"Tableau, Power BI, SQL",Hybride,2024-07-07,7,3,3845
+JOB-0777,Data Analyst,Marseille,Stage,Senior (5+ ans),45364,"SQL, Pandas",Présentiel,2024-11-27,11,4,3780
+JOB-0778,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60617,"Docker, SQL, Python",Hybride,2024-11-12,11,4,5051
+JOB-0779,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),59364,"Python, PyTorch, SQL, Scikit-learn",Présentiel,2024-09-10,9,3,4947
+JOB-0780,Data Analyst,Nantes,CDI,Senior (5+ ans),50126,"Excel, Power BI, Tableau",Full remote,2024-08-08,8,3,4177
+JOB-0781,BI Analyst,Toulouse,Stage,Junior (0-2 ans),38122,"Power BI, Excel, ETL, DAX",Full remote,2024-01-15,1,1,3176
+JOB-0782,Data Analyst,Paris,CDD,Senior (5+ ans),53642,"Tableau, Power BI, SQL",Full remote,2024-08-28,8,3,4470
+JOB-0783,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),47055,"Power BI, Pandas, Excel, SQL",Full remote,2024-10-12,10,4,3921
+JOB-0784,Data Analyst,Paris,CDI,Senior (5+ ans),54966,"Pandas, Tableau, SQL, Power BI",Hybride,2024-09-15,9,3,4580
+JOB-0785,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),64250,"Python, AWS, SQL, Airflow",Full remote,2024-09-14,9,3,5354
+JOB-0786,Data Scientist,Paris,CDI,Junior (0-2 ans),50060,"Statistiques, SQL, Scikit-learn, PyTorch",Full remote,2024-06-09,6,2,4171
+JOB-0787,Data Analyst,Paris,Alternance,Senior (5+ ans),61147,"Excel, Power BI, Pandas, Python",Présentiel,2025-01-24,1,1,5095
+JOB-0788,BI Analyst,Lyon,CDI,Junior (0-2 ans),36345,"Excel, Power BI, ETL, SQL",Full remote,2024-03-17,3,1,3028
+JOB-0789,Data Analyst,Paris,CDI,Junior (0-2 ans),49073,"Power BI, SQL, Pandas",Full remote,2024-08-14,8,3,4089
+JOB-0790,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),53882,"Scikit-learn, Python, TensorFlow, Statistiques",Full remote,2024-05-25,5,2,4490
+JOB-0791,Data Analyst,Paris,CDI,Junior (0-2 ans),42441,"Tableau, Python, SQL, Excel",Présentiel,2024-04-02,4,2,3536
+JOB-0792,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),57598,"Python, TensorFlow, PyTorch",Hybride,2024-07-10,7,3,4799
+JOB-0793,Data Engineer,Rennes,Alternance,Junior (0-2 ans),53152,"Airflow, Docker",Hybride,2024-11-17,11,4,4429
+JOB-0794,NLP Engineer,Non renseigné,CDI,Senior (5+ ans),70750,"BERT, Transformers, spaCy, LangChain",Présentiel,2024-10-18,10,4,5895
+JOB-0795,Data Analyst,Marseille,Alternance,Junior (0-2 ans),43905,"Pandas, SQL",Présentiel,2024-11-04,11,4,3658
+JOB-0796,Data Scientist,Paris,CDI,Senior (5+ ans),70221,"Python, PyTorch, Scikit-learn",Full remote,2024-07-17,7,3,5851
+JOB-0797,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),82064,"Docker, Kubernetes",Hybride,2025-01-11,1,1,6838
+JOB-0798,ML Engineer,Paris,CDD,Junior (0-2 ans),56690,"Python, Docker, PyTorch, Kubernetes",Hybride,2024-07-17,7,3,4724
+JOB-0799,Data Scientist,Lyon,CDI,Senior (5+ ans),66229,"Statistiques, Scikit-learn, SQL",Présentiel,2024-08-06,8,3,5519
+JOB-0800,Data Analyst,Lyon,Stage,Intermédiaire (2-5 ans),47641,"Pandas, Python, Power BI, Excel",Présentiel,2024-11-27,11,4,3970
+JOB-0801,Data Scientist,Paris,CDI,Senior (5+ ans),69143,"TensorFlow, Scikit-learn, Statistiques",Présentiel,2024-06-02,6,2,5761
+JOB-0802,ML Engineer,Lyon,CDI,Junior (0-2 ans),52632,"Python, MLflow",Full remote,2024-09-18,9,3,4386
+JOB-0803,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),61281,"TensorFlow, PyTorch, Python",Présentiel,2024-01-09,1,1,5106
+JOB-0804,Data Analyst,Nantes,CDI,Junior (0-2 ans),38596,"SQL, Pandas, Power BI",Présentiel,2024-06-01,6,2,3216
+JOB-0805,Data Scientist,Bordeaux,Alternance,Intermédiaire (2-5 ans),58475,"TensorFlow, Scikit-learn, Statistiques",Full remote,2024-02-10,2,1,4872
+JOB-0806,Data Engineer,Toulouse,Alternance,Junior (0-2 ans),51168,"Python, Docker, Airflow, AWS",Full remote,2024-03-28,3,1,4264
+JOB-0807,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),59795,"AWS, Airflow, Spark, Docker",Présentiel,2024-07-03,7,3,4982
+JOB-0808,Data Engineer,Rennes,CDD,Senior (5+ ans),60617,"SQL, Docker",Full remote,2024-04-07,4,2,5051
+JOB-0809,Data Analyst,Paris,Stage,Senior (5+ ans),61246,"Power BI, Python",Présentiel,2024-05-03,5,2,5103
+JOB-0810,Data Scientist,Non renseigné,Alternance,Junior (0-2 ans),42232,"SQL, Scikit-learn, PyTorch",Hybride,2024-01-12,1,1,3519
+JOB-0811,Data Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),49361,"Power BI, SQL, Pandas",Présentiel,2024-05-04,5,2,4113
+JOB-0812,Data Analyst,Lyon,Alternance,Junior (0-2 ans),41371,"SQL, Power BI",Hybride,2024-09-10,9,3,3447
+JOB-0813,Data Engineer,Toulouse,CDD,Junior (0-2 ans),49206,"Airflow, Docker, AWS",Full remote,2024-12-31,12,4,4100
+JOB-0814,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),57137,"Pandas, Power BI, Tableau",Full remote,2024-09-10,9,3,4761
+JOB-0815,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),64369,"Spark, SQL",Hybride,2024-06-25,6,2,5364
+JOB-0816,Data Scientist,Lyon,CDD,Intermédiaire (2-5 ans),59910,"PyTorch, SQL, Scikit-learn, Statistiques",Présentiel,2024-12-30,12,4,4992
+JOB-0817,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),63184,"SQL, Scikit-learn, Statistiques",Hybride,2024-12-19,12,4,5265
+JOB-0818,Data Engineer,Nantes,CDI,Junior (0-2 ans),51891,"Airflow, Python, Docker, SQL",Hybride,2024-04-30,4,2,4324
+JOB-0819,Data Analyst,Paris,CDI,Senior (5+ ans),59498,"Pandas, Python, Tableau",Présentiel,2024-01-17,1,1,4958
+JOB-0820,ML Engineer,Paris,CDI,Junior (0-2 ans),58042,"PyTorch, Kubernetes, Docker, FastAPI",Hybride,2025-01-28,1,1,4836
+JOB-0821,Data Analyst,Marseille,CDI,Junior (0-2 ans),37739,"Tableau, Pandas, SQL, Excel",Full remote,2024-08-12,8,3,3144
+JOB-0822,ML Engineer,Non renseigné,Alternance,Senior (5+ ans),73401,"MLflow, Python, FastAPI, Docker",Full remote,2024-03-26,3,1,6116
+JOB-0823,Data Engineer,Marseille,Stage,Junior (0-2 ans),46761,"Docker, Airflow, AWS",Présentiel,2024-02-20,2,1,3896
+JOB-0824,Data Analyst,Paris,Alternance,Junior (0-2 ans),41257,"Power BI, Pandas",Full remote,2024-05-05,5,2,3438
+JOB-0825,ML Engineer,Lyon,CDI,Junior (0-2 ans),51812,"Docker, Kubernetes, FastAPI",Présentiel,2024-12-06,12,4,4317
+JOB-0826,Data Analyst,Bordeaux,CDI,Senior (5+ ans),54504,"Power BI, Pandas",Hybride,2024-08-22,8,3,4542
+JOB-0827,NLP Engineer,Lyon,CDD,Senior (5+ ans),66460,"Hugging Face, Python, BERT",Full remote,2024-06-22,6,2,5538
+JOB-0828,Data Scientist,Grenoble,CDI,Junior (0-2 ans),43733,"PyTorch, Scikit-learn",Présentiel,2024-01-30,1,1,3644
+JOB-0829,MLOps Engineer,Grenoble,Alternance,Senior (5+ ans),71605,"MLflow, Terraform, CI/CD",Présentiel,2025-01-15,1,1,5967
+JOB-0830,Data Scientist,Paris,Alternance,Senior (5+ ans),75465,"Scikit-learn, SQL, Statistiques, TensorFlow",Full remote,2024-10-05,10,4,6288
+JOB-0831,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),56767,"Airflow, SQL, Spark, Python",Full remote,2024-10-02,10,4,4730
+JOB-0832,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),48986,"TensorFlow, Scikit-learn, Python, PyTorch",Présentiel,2024-06-08,6,2,4082
+JOB-0833,Data Scientist,Bordeaux,CDI,Junior (0-2 ans),45517,"Statistiques, TensorFlow, Scikit-learn, SQL",Présentiel,2024-08-04,8,3,3793
+JOB-0834,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),75427,"AWS, CI/CD, Docker, MLflow",Présentiel,2024-03-04,3,1,6285
+JOB-0835,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),60918,"PyTorch, Statistiques",Présentiel,2024-12-31,12,4,5076
+JOB-0836,BI Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),41735,"Tableau, ETL, Power BI",Présentiel,2024-07-12,7,3,3477
+JOB-0837,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),69052,"SQL, Python, Scikit-learn",Présentiel,2024-08-05,8,3,5754
+JOB-0839,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),49590,"Statistiques, SQL, PyTorch",Hybride,2024-12-18,12,4,4132
+JOB-0840,NLP Engineer,Lyon,Stage,Senior (5+ ans),66063,"BERT, Hugging Face",Hybride,2024-12-30,12,4,5505
+JOB-0841,Data Scientist,Rennes,CDI,Intermédiaire (2-5 ans),51324,"Scikit-learn, SQL, Statistiques, Python",Présentiel,2024-03-21,3,1,4277
+JOB-0842,NLP Engineer,Paris,Stage,Intermédiaire (2-5 ans),69905,"Python, LangChain, spaCy",Présentiel,2024-05-28,5,2,5825
+JOB-0843,Data Analyst,Paris,CDI,Senior (5+ ans),62227,"Excel, Power BI, SQL",Full remote,2024-03-13,3,1,5185
+JOB-0844,ML Engineer,Paris,Stage,Intermédiaire (2-5 ans),67093,"PyTorch, FastAPI, Kubernetes",Full remote,2024-03-03,3,1,5591
+JOB-0845,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),72897,"Statistiques, SQL, TensorFlow",Hybride,2024-08-31,8,3,6074
+JOB-0846,ML Engineer,Lille,CDI,Junior (0-2 ans),55489,"Kubernetes, FastAPI, MLflow, Python",Présentiel,2024-06-15,6,2,4624
+JOB-0847,Data Analyst,Toulouse,CDD,Intermédiaire (2-5 ans),48659,"Excel, Tableau, SQL",Présentiel,2024-08-14,8,3,4054
+JOB-0848,Data Engineer,Toulouse,Alternance,Intermédiaire (2-5 ans),64043,"Docker, Spark, Python, AWS",Présentiel,2024-02-13,2,1,5336
+JOB-0849,Data Analyst,Toulouse,CDD,Junior (0-2 ans),47392,"Tableau, Python, Power BI, Excel",Full remote,2024-03-02,3,1,3949
+JOB-0850,Data Engineer,Lyon,Stage,Junior (0-2 ans),50966,"SQL, AWS",Hybride,2024-02-13,2,1,4247
+JOB-0851,ML Engineer,Toulouse,CDI,Junior (0-2 ans),56837,"Docker, Kubernetes",Full remote,2024-07-31,7,3,4736
+JOB-0853,Data Analyst,Bordeaux,CDI,Senior (5+ ans),47551,"Python, SQL, Excel, Tableau",Full remote,2024-12-31,12,4,3962
+JOB-0854,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52393,"Excel, Power BI, SQL",Full remote,2024-04-13,4,2,4366
+JOB-0855,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),44289,"Power BI, SQL, Excel, Tableau",Hybride,2024-08-25,8,3,3690
+JOB-0856,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),58472,"Spark, AWS",Présentiel,2024-12-11,12,4,4872
+JOB-0857,Data Analyst,Bordeaux,CDD,Junior (0-2 ans),41316,"Power BI, Pandas, SQL, Excel",Présentiel,2024-04-14,4,2,3443
+JOB-0858,ML Engineer,Paris,CDI,Junior (0-2 ans),62639,"MLflow, Kubernetes",Présentiel,2024-08-19,8,3,5219
+JOB-0859,Data Analyst,Lille,Stage,Intermédiaire (2-5 ans),49333,"Python, SQL, Tableau, Pandas",Hybride,2024-11-02,11,4,4111
+JOB-0860,Data Analyst,Nantes,Stage,Senior (5+ ans),53915,"Tableau, Pandas",Hybride,2024-01-24,1,1,4492
+JOB-0862,Data Scientist,Non renseigné,Alternance,Senior (5+ ans),64208,"TensorFlow, SQL, PyTorch, Python",Présentiel,2024-06-13,6,2,5350
+JOB-0863,Data Scientist,Lyon,CDD,Junior (0-2 ans),48283,"Scikit-learn, Python, SQL, Statistiques",Full remote,2024-12-10,12,4,4023
+JOB-0864,Data Analyst,Lyon,CDD,Intermédiaire (2-5 ans),42048,"Tableau, SQL, Pandas",Présentiel,2024-01-16,1,1,3504
+JOB-0865,BI Analyst,Lille,CDI,Junior (0-2 ans),39233,"DAX, Tableau, Excel",Full remote,2025-01-28,1,1,3269
+JOB-0866,ML Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),65941,"Kubernetes, Python",Full remote,2025-01-15,1,1,5495
+JOB-0867,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),57229,"Tableau, Excel",Présentiel,2024-04-23,4,2,4769
+JOB-0868,Data Analyst,Lyon,CDI,Junior (0-2 ans),36828,"Pandas, Tableau, Python, SQL",Full remote,2024-11-22,11,4,3069
+JOB-0869,Data Scientist,Marseille,CDD,Intermédiaire (2-5 ans),48917,"Scikit-learn, Statistiques, PyTorch, Python",Présentiel,2024-03-06,3,1,4076
+JOB-0870,Data Engineer,Paris,Stage,Senior (5+ ans),76169,"Docker, Spark, SQL, AWS",Full remote,2024-12-20,12,4,6347
+JOB-0871,Data Engineer,Toulouse,CDD,Senior (5+ ans),68988,"Airflow, Python",Hybride,2024-08-09,8,3,5749
+JOB-0872,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),82121,"Docker, MLflow, Python",Présentiel,2024-04-24,4,2,6843
+JOB-0873,Data Analyst,Strasbourg,CDI,Intermédiaire (2-5 ans),47392,"Python, Excel, SQL",Présentiel,2024-01-13,1,1,3949
+JOB-0875,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),40009,"Tableau, Excel",Hybride,2024-05-06,5,2,3334
+JOB-0876,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"Tableau, Python, SQL",Présentiel,2024-11-13,11,4,3949
+JOB-0877,Data Scientist,Paris,CDI,Junior (0-2 ans),55243,"Python, SQL",Hybride,2024-12-21,12,4,4603
+JOB-0878,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),57344,"Tableau, Power BI, SQL",Full remote,2024-12-12,12,4,4778
+JOB-0879,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),48551,"Power BI, Python, SQL, Tableau",Hybride,2024-08-25,8,3,4045
+JOB-0880,ML Engineer,Marseille,CDD,Intermédiaire (2-5 ans),60041,"Python, Kubernetes, Docker, MLflow",Full remote,2024-02-25,2,1,5003
+JOB-0881,Data Analyst,Toulouse,CDI,Senior (5+ ans),47060,"Tableau, Python",Présentiel,2024-09-17,9,3,3921
+JOB-0882,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),52080,"Python, SQL",Full remote,2024-03-06,3,1,4340
+JOB-0883,Data Scientist,Paris,Stage,Senior (5+ ans),70861,"Statistiques, PyTorch, Scikit-learn",Full remote,2024-08-28,8,3,5905
+JOB-0884,Data Scientist,Paris,CDI,Junior (0-2 ans),58088,"PyTorch, Scikit-learn, Python, SQL",Présentiel,2024-10-13,10,4,4840
+JOB-0885,BI Analyst,Paris,CDI,Junior (0-2 ans),39493,"SQL, Tableau",Full remote,2024-12-07,12,4,3291
+JOB-0886,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),57568,"Statistiques, TensorFlow, PyTorch, Scikit-learn",Hybride,2024-03-24,3,1,4797
+JOB-0887,Data Analyst,Marseille,Stage,Intermédiaire (2-5 ans),42832,"Pandas, Python",Présentiel,2024-04-27,4,2,3569
+JOB-0888,Data Scientist,Paris,CDI,Senior (5+ ans),72247,"PyTorch, SQL, Scikit-learn",Hybride,2024-04-04,4,2,6020
+JOB-0889,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),82084,"Python, PyTorch, Docker, MLflow",Full remote,2024-11-19,11,4,6840
+JOB-0890,Data Engineer,Bordeaux,CDI,Junior (0-2 ans),48490,"Spark, SQL",Full remote,2024-05-14,5,2,4040
+JOB-0891,Data Engineer,Paris,CDD,Junior (0-2 ans),62456,"SQL, Spark",Full remote,2024-01-11,1,1,5204
+JOB-0893,ML Engineer,Nantes,Stage,Senior (5+ ans),69604,"Kubernetes, Python, MLflow, FastAPI",Full remote,2024-04-07,4,2,5800
+JOB-0894,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46270,"Python, SQL, Pandas, Excel",Hybride,2024-03-17,3,1,3855
+JOB-0895,Data Scientist,Paris,Alternance,Senior (5+ ans),71194,"Statistiques, SQL, Scikit-learn, TensorFlow",Full remote,2024-08-28,8,3,5932
+JOB-0896,ML Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),61567,"MLflow, Docker, Kubernetes, FastAPI",Hybride,2024-04-01,4,2,5130
+JOB-0897,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),58109,"SQL, TensorFlow, PyTorch",Présentiel,2024-10-25,10,4,4842
+JOB-0898,Data Engineer,Paris,Alternance,Intermédiaire (2-5 ans),63544,"Airflow, SQL",Hybride,2024-08-05,8,3,5295
+JOB-0899,BI Analyst,Toulouse,Stage,Intermédiaire (2-5 ans),40635,"SQL, Power BI, ETL, DAX",Hybride,2024-09-22,9,3,3386
+JOB-0900,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),55162,"SQL, PyTorch, Statistiques",Hybride,2024-07-07,7,3,4596
+JOB-0901,ML Engineer,Paris,CDI,Junior (0-2 ans),66426,"Docker, Python",Hybride,2024-02-12,2,1,5535
+JOB-0902,Data Analyst,Lyon,CDI,Junior (0-2 ans),37560,"Python, SQL, Tableau",Full remote,2024-07-03,7,3,3130
+JOB-0903,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52227,"Pandas, Excel, Python",Présentiel,2024-11-05,11,4,4352
+JOB-0904,MLOps Engineer,Grenoble,Alternance,Intermédiaire (2-5 ans),58391,"Docker, CI/CD, AWS",Hybride,2024-07-25,7,3,4865
+JOB-0905,NLP Engineer,Lille,Alternance,Junior (0-2 ans),50951,"BERT, Hugging Face, Transformers, Python",Full remote,2025-01-05,1,1,4245
+JOB-0906,Data Engineer,Lyon,CDI,Senior (5+ ans),67468,"Docker, Airflow, Spark",Full remote,2024-06-09,6,2,5622
+JOB-0907,ML Engineer,Paris,Stage,Intermédiaire (2-5 ans),70158,"Kubernetes, MLflow, Python",Hybride,2024-03-12,3,1,5846
+JOB-0908,Data Engineer,Paris,Stage,Junior (0-2 ans),62173,"Spark, Docker, SQL, Airflow",Hybride,2024-12-17,12,4,5181
+JOB-0909,ML Engineer,Bordeaux,CDD,Junior (0-2 ans),57444,"Python, MLflow, FastAPI, Kubernetes",Full remote,2024-06-18,6,2,4787
+JOB-0910,Data Engineer,Lille,Stage,Intermédiaire (2-5 ans),65524,"Airflow, SQL, Docker",Full remote,2024-09-30,9,3,5460
+JOB-0911,Data Scientist,Lyon,CDI,Senior (5+ ans),62898,"TensorFlow, Python, Scikit-learn, Statistiques",Présentiel,2024-10-10,10,4,5241
+JOB-0912,Data Analyst,Lille,CDD,Junior (0-2 ans),42546,"SQL, Power BI",Hybride,2024-04-15,4,2,3545
+JOB-0914,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),71963,"Kubernetes, Terraform, AWS",Hybride,2024-08-09,8,3,5996
+JOB-0915,ML Engineer,Nantes,CDI,Intermédiaire (2-5 ans),69984,"MLflow, PyTorch, Kubernetes",Hybride,2024-04-13,4,2,5832
+JOB-0916,Data Analyst,Non renseigné,CDI,Intermédiaire (2-5 ans),47224,"Tableau, Excel",Présentiel,2024-09-08,9,3,3935
+JOB-0917,Data Scientist,Toulouse,Alternance,Junior (0-2 ans),44136,"TensorFlow, PyTorch, SQL",Présentiel,2024-03-30,3,1,3678
+JOB-0918,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),66165,"PyTorch, Scikit-learn, Python",Hybride,2024-12-23,12,4,5513
+JOB-0919,NLP Engineer,Paris,Alternance,Junior (0-2 ans),62686,"BERT, spaCy, Python, LangChain",Présentiel,2025-01-04,1,1,5223
+JOB-0920,BI Analyst,Strasbourg,CDI,Senior (5+ ans),46943,"Tableau, SQL",Full remote,2024-09-15,9,3,3911
+JOB-0921,ML Engineer,Paris,CDI,Junior (0-2 ans),64174,"Python, Kubernetes, FastAPI, MLflow",Présentiel,2024-12-21,12,4,5347
+JOB-0922,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),56565,"Airflow, Python",Full remote,2024-05-08,5,2,4713
+JOB-0923,Data Analyst,Strasbourg,CDI,Intermédiaire (2-5 ans),45984,"Power BI, SQL, Tableau",Présentiel,2024-12-02,12,4,3832
+JOB-0924,Data Analyst,Rennes,CDI,Senior (5+ ans),50142,"Python, SQL",Présentiel,2024-02-21,2,1,4178
+JOB-0925,Data Analyst,Paris,Alternance,Junior (0-2 ans),45620,"SQL, Excel, Python, Power BI",Hybride,2024-04-01,4,2,3801
+JOB-0926,Data Analyst,Paris,CDD,Junior (0-2 ans),42768,"SQL, Tableau, Pandas, Python",Présentiel,2024-06-06,6,2,3564
+JOB-0927,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),56184,"Scikit-learn, TensorFlow",Full remote,2024-04-12,4,2,4682
+JOB-0928,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),49118,"Pandas, SQL",Full remote,2024-02-19,2,1,4093
+JOB-0929,ML Engineer,Lille,CDI,Junior (0-2 ans),50192,"MLflow, Python, Docker",Hybride,2024-10-14,10,4,4182
+JOB-0930,Data Engineer,Toulouse,Stage,Intermédiaire (2-5 ans),51248,"Python, SQL, AWS",Full remote,2024-07-01,7,3,4270
+JOB-0931,Data Scientist,Paris,CDD,Junior (0-2 ans),58152,"SQL, Scikit-learn",Full remote,2024-12-02,12,4,4846
+JOB-0932,ML Engineer,Toulouse,CDI,Junior (0-2 ans),49997,"Kubernetes, Docker",Présentiel,2024-09-12,9,3,4166
+JOB-0933,MLOps Engineer,Paris,CDI,Senior (5+ ans),84740,"Kubernetes, CI/CD, Docker, AWS",Hybride,2024-11-19,11,4,7061
+JOB-0934,Data Engineer,Nantes,Stage,Intermédiaire (2-5 ans),54018,"SQL, Spark, Airflow",Full remote,2024-06-20,6,2,4501
+JOB-0935,Data Analyst,Strasbourg,CDI,Intermédiaire (2-5 ans),41970,"Python, Tableau, SQL, Power BI",Full remote,2024-11-11,11,4,3497
+JOB-0936,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),70597,"MLflow, Python",Full remote,2024-03-11,3,1,5883
+JOB-0937,Data Scientist,Paris,CDI,Junior (0-2 ans),54929,"Scikit-learn, Statistiques",Hybride,2025-01-13,1,1,4577
+JOB-0938,BI Analyst,Paris,CDI,Senior (5+ ans),47382,"DAX, Excel",Présentiel,2024-05-27,5,2,3948
+JOB-0939,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),78630,"MLflow, Python",Présentiel,2024-05-07,5,2,6552
+JOB-0940,ML Engineer,Nantes,CDI,Senior (5+ ans),73742,"Docker, PyTorch, Kubernetes, FastAPI",Full remote,2024-02-03,2,1,6145
+JOB-0941,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),50356,"Power BI, ETL",Full remote,2024-03-29,3,1,4196
+JOB-0942,Data Engineer,Lille,Stage,Junior (0-2 ans),50408,"Airflow, Docker",Hybride,2024-03-25,3,1,4200
+JOB-0943,Data Engineer,Paris,CDI,Junior (0-2 ans),61719,"AWS, Airflow, SQL",Hybride,2024-09-03,9,3,5143
+JOB-0944,Data Analyst,Grenoble,CDI,Junior (0-2 ans),44446,"Power BI, Tableau, Pandas",Full remote,2024-09-03,9,3,3703
+JOB-0945,Data Analyst,Paris,Alternance,Senior (5+ ans),52810,"Tableau, Pandas, Python",Présentiel,2025-01-07,1,1,4400
+JOB-0946,Data Analyst,Non renseigné,CDI,Junior (0-2 ans),40731,"Tableau, Power BI, SQL, Python",Full remote,2025-01-01,1,1,3394
+JOB-0947,Data Scientist,Paris,CDI,Junior (0-2 ans),50834,"PyTorch, TensorFlow, SQL, Scikit-learn",Hybride,2024-07-21,7,3,4236
+JOB-0948,MLOps Engineer,Paris,CDI,Intermédiaire (2-5 ans),75657,"Docker, MLflow, Terraform, AWS",Hybride,2024-10-16,10,4,6304
+JOB-0949,Data Analyst,Bordeaux,Stage,Senior (5+ ans),46120,"Excel, Tableau, Power BI, Pandas",Présentiel,2024-07-07,7,3,3843
+JOB-0950,Data Engineer,Nantes,Stage,Intermédiaire (2-5 ans),61260,"Airflow, Python",Hybride,2024-11-19,11,4,5105
+JOB-0951,Data Engineer,Paris,CDD,Junior (0-2 ans),52842,"Airflow, SQL, Spark, Python",Présentiel,2024-10-23,10,4,4403
+JOB-0952,NLP Engineer,Marseille,CDI,Senior (5+ ans),67336,"LangChain, Transformers, BERT, spaCy",Présentiel,2024-02-11,2,1,5611
+JOB-0953,Data Scientist,Paris,CDI,Senior (5+ ans),75178,"PyTorch, TensorFlow, SQL",Présentiel,2024-06-06,6,2,6264
+JOB-0954,Data Engineer,Bordeaux,Stage,Senior (5+ ans),64243,"Docker, AWS",Hybride,2024-03-14,3,1,5353
+JOB-0955,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),49041,"Python, Power BI",Full remote,2024-02-19,2,1,4086
+JOB-0956,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),44612,"Power BI, Python, Tableau, Pandas",Full remote,2024-12-26,12,4,3717
+JOB-0957,Data Analyst,Lyon,CDI,Junior (0-2 ans),36865,"Python, Pandas, Tableau, SQL",Présentiel,2024-04-03,4,2,3072
+JOB-0959,Data Analyst,Paris,CDI,Junior (0-2 ans),48674,"Tableau, Python",Hybride,2024-09-05,9,3,4056
+JOB-0960,Data Engineer,Paris,CDI,Senior (5+ ans),78626,"Docker, AWS",Full remote,2024-02-19,2,1,6552
+JOB-0961,Data Analyst,Lille,CDI,Intermédiaire (2-5 ans),46359,"Power BI, Pandas, Excel",Présentiel,2024-08-07,8,3,3863
+JOB-0962,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),54863,"TensorFlow, SQL",Hybride,2024-11-08,11,4,4571
+JOB-0963,Data Analyst,Paris,CDI,Junior (0-2 ans),43962,"Pandas, Power BI, Python",Full remote,2024-11-04,11,4,3663
+JOB-0964,Data Analyst,Lyon,Stage,Senior (5+ ans),48719,"Excel, Power BI",Présentiel,2024-12-17,12,4,4059
+JOB-0965,Data Engineer,Lyon,CDI,Junior (0-2 ans),47371,"Spark, Python, Docker, AWS",Présentiel,2024-06-15,6,2,3947
+JOB-0966,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60824,"Spark, Airflow",Hybride,2024-12-03,12,4,5068
+JOB-0967,BI Analyst,Strasbourg,Alternance,Junior (0-2 ans),36756,"ETL, Power BI",Présentiel,2024-10-19,10,4,3063
+JOB-0968,ML Engineer,Nantes,CDI,Intermédiaire (2-5 ans),68770,"Docker, MLflow",Hybride,2024-03-27,3,1,5730
+JOB-0969,BI Analyst,Rennes,CDI,Intermédiaire (2-5 ans),38094,"Power BI, ETL",Présentiel,2024-12-24,12,4,3174
+JOB-0970,Data Analyst,Paris,Alternance,Junior (0-2 ans),43325,"Power BI, Excel, Python",Présentiel,2024-05-11,5,2,3610
+JOB-0971,Data Engineer,Rennes,CDD,Intermédiaire (2-5 ans),56898,"Docker, Airflow, Python, Spark",Hybride,2024-04-24,4,2,4741
+JOB-0972,NLP Engineer,Bordeaux,CDD,Intermédiaire (2-5 ans),60147,"LangChain, Transformers, BERT",Full remote,2024-04-24,4,2,5012
+JOB-0973,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46911,"Python, SQL, Excel, Tableau",Hybride,2024-07-13,7,3,3909
+JOB-0974,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),59933,"Airflow, Spark, AWS",Présentiel,2024-03-05,3,1,4994
+JOB-0975,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),52779,"SQL, TensorFlow, Scikit-learn, PyTorch",Full remote,2024-09-12,9,3,4398
+JOB-0976,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),71642,"Python, AWS, Spark, SQL",Présentiel,2024-12-18,12,4,5970
+JOB-0977,Data Analyst,Grenoble,Alternance,Intermédiaire (2-5 ans),46166,"Power BI, Excel",Présentiel,2024-07-11,7,3,3847
+JOB-0978,Data Analyst,Lille,CDI,Intermédiaire (2-5 ans),40814,"Python, SQL, Pandas, Power BI",Présentiel,2024-07-19,7,3,3401
+JOB-0979,Data Analyst,Lille,Stage,Junior (0-2 ans),35345,"Tableau, Power BI",Hybride,2024-08-04,8,3,2945
+JOB-0980,Data Engineer,Grenoble,Alternance,Intermédiaire (2-5 ans),60541,"Docker, Spark, AWS, Airflow",Full remote,2024-12-24,12,4,5045
+JOB-0981,BI Analyst,Paris,CDI,Senior (5+ ans),55837,"SQL, Tableau, Excel, DAX",Full remote,2024-10-22,10,4,4653
+JOB-0982,Data Analyst,Nantes,CDI,Junior (0-2 ans),37443,"Pandas, Python",Présentiel,2024-11-29,11,4,3120
+JOB-0983,Data Analyst,Bordeaux,CDD,Intermédiaire (2-5 ans),47783,"Power BI, Pandas",Présentiel,2024-03-27,3,1,3981
+JOB-0984,BI Analyst,Paris,Stage,Junior (0-2 ans),39081,"SQL, DAX",Présentiel,2024-06-22,6,2,3256
+JOB-0985,Data Engineer,Rennes,CDD,Intermédiaire (2-5 ans),65328,"Python, SQL",Hybride,2024-09-07,9,3,5444
+JOB-0986,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),47827,"PyTorch, Python, SQL, TensorFlow",Hybride,2024-05-20,5,2,3985
+JOB-0987,Data Engineer,Paris,CDI,Junior (0-2 ans),55810,"Airflow, AWS",Full remote,2024-01-12,1,1,4650
+JOB-0988,Data Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),57147,"AWS, SQL",Hybride,2024-09-04,9,3,4762
+JOB-0989,MLOps Engineer,Nantes,CDI,Junior (0-2 ans),54451,"Docker, AWS, Kubernetes",Hybride,2024-12-24,12,4,4537
+JOB-0990,Data Analyst,Lyon,CDI,Senior (5+ ans),48876,"SQL, Tableau, Pandas",Full remote,2024-12-03,12,4,4073
+JOB-0991,BI Analyst,Paris,CDD,Junior (0-2 ans),44802,"Excel, Tableau, SQL, ETL",Full remote,2024-10-21,10,4,3733
+JOB-0992,Data Analyst,Paris,CDD,Senior (5+ ans),51894,"SQL, Pandas",Présentiel,2024-06-01,6,2,4324
+JOB-0993,Data Scientist,Lyon,CDI,Senior (5+ ans),63177,"Scikit-learn, TensorFlow",Full remote,2024-09-22,9,3,5264
+JOB-0994,BI Analyst,Paris,CDI,Junior (0-2 ans),48064,"ETL, Tableau, DAX",Présentiel,2024-10-02,10,4,4005
+JOB-0995,Data Scientist,Nantes,CDD,Junior (0-2 ans),48024,"Scikit-learn, PyTorch",Hybride,2024-04-20,4,2,4002
+JOB-0996,NLP Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),57196,"LangChain, BERT",Hybride,2024-02-08,2,1,4766
+JOB-0997,Data Scientist,Paris,CDD,Junior (0-2 ans),58152,"Python, TensorFlow, SQL",Présentiel,2024-03-14,3,1,4846
+JOB-0998,Data Scientist,Paris,Alternance,Senior (5+ ans),73366,"PyTorch, Scikit-learn, TensorFlow, SQL",Présentiel,2024-11-27,11,4,6113
+JOB-0999,ML Engineer,Toulouse,CDI,Junior (0-2 ans),49792,"Kubernetes, Python, PyTorch",Full remote,2024-05-18,5,2,4149
+JOB-1000,Data Analyst,Non renseigné,CDI,Junior (0-2 ans),46841,"SQL, Excel, Tableau, Python",Full remote,2024-04-25,4,2,3903
+JOB-1001,Data Analyst,Paris,Stage,Junior (0-2 ans),47392,"SQL, Python",Présentiel,2025-01-07,1,1,3949
+JOB-1003,Data Engineer,Strasbourg,CDI,Senior (5+ ans),63645,"SQL, Spark, Airflow",Hybride,2024-10-30,10,4,5303
+JOB-1004,Data Analyst,Paris,CDI,Junior (0-2 ans),51056,"Python, Power BI",Présentiel,2025-01-11,1,1,4254
+JOB-1005,Data Analyst,Strasbourg,CDD,Intermédiaire (2-5 ans),43030,"Pandas, Tableau",Hybride,2024-12-27,12,4,3585
+JOB-1006,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),57582,"TensorFlow, SQL, Scikit-learn",Hybride,2024-11-21,11,4,4798
+JOB-1007,BI Analyst,Rennes,CDI,Intermédiaire (2-5 ans),39854,"ETL, SQL",Full remote,2025-01-08,1,1,3321
+JOB-1008,Data Analyst,Paris,CDD,Junior (0-2 ans),44874,"Tableau, Power BI, SQL",Hybride,2024-12-12,12,4,3739
+JOB-1009,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),51662,"Statistiques, Python, SQL, PyTorch",Présentiel,2024-04-07,4,2,4305
+JOB-1010,BI Analyst,Bordeaux,Alternance,Intermédiaire (2-5 ans),44514,"Tableau, Power BI, SQL, ETL",Hybride,2024-03-27,3,1,3709
+JOB-1011,Data Engineer,Marseille,CDI,Junior (0-2 ans),50031,"Spark, SQL",Présentiel,2024-06-29,6,2,4169
+JOB-1012,NLP Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),60614,"spaCy, Hugging Face",Présentiel,2025-01-27,1,1,5051
+JOB-1013,BI Analyst,Paris,CDI,Junior (0-2 ans),46128,"ETL, DAX",Hybride,2024-04-21,4,2,3844
+JOB-1014,BI Analyst,Strasbourg,Stage,Intermédiaire (2-5 ans),39332,"Excel, DAX",Hybride,2024-01-30,1,1,3277
+JOB-1015,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),53456,"TensorFlow, Scikit-learn",Hybride,2024-06-30,6,2,4454
+JOB-1016,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),50843,"Power BI, SQL",Hybride,2024-01-04,1,1,4236
+JOB-1017,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),47970,"Excel, Power BI, Python",Présentiel,2024-05-17,5,2,3997
+JOB-1018,Data Analyst,Paris,Alternance,Junior (0-2 ans),50330,"Pandas, Power BI, SQL",Hybride,2024-12-29,12,4,4194
+JOB-1019,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46616,"Excel, SQL, Python, Pandas",Full remote,2024-09-02,9,3,3884
+JOB-1020,NLP Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),51625,"LangChain, Hugging Face, spaCy",Hybride,2024-09-13,9,3,4302
+JOB-1021,Data Engineer,Bordeaux,Alternance,Junior (0-2 ans),52973,"Python, SQL",Full remote,2024-06-25,6,2,4414
+JOB-1022,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),55577,"SQL, Statistiques, Python",Hybride,2024-09-02,9,3,4631
+JOB-1023,Data Analyst,Lyon,Alternance,Junior (0-2 ans),43070,"Pandas, Tableau",Full remote,2024-05-07,5,2,3589
+JOB-1024,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),55965,"Power BI, Python, Pandas, Excel",Full remote,2024-12-24,12,4,4663
+JOB-1025,Data Engineer,Toulouse,CDI,Senior (5+ ans),70609,"Docker, SQL, AWS, Python",Full remote,2024-07-24,7,3,5884
+JOB-1026,Data Analyst,Grenoble,Stage,Intermédiaire (2-5 ans),46490,"Python, SQL, Tableau, Pandas",Hybride,2024-09-25,9,3,3874
+JOB-1027,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),50600,"Python, Statistiques, SQL",Présentiel,2024-01-27,1,1,4216
+JOB-1028,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),61850,"Scikit-learn, TensorFlow, Python",Full remote,2024-01-21,1,1,5154
+JOB-1029,Data Analyst,Nantes,CDI,Junior (0-2 ans),44146,"Tableau, SQL, Power BI",Full remote,2024-05-09,5,2,3678
+JOB-1030,NLP Engineer,Paris,CDI,Junior (0-2 ans),57466,"LangChain, BERT",Full remote,2024-06-18,6,2,4788
+JOB-1031,Data Scientist,Lille,Alternance,Intermédiaire (2-5 ans),60490,"TensorFlow, Scikit-learn, PyTorch, Python",Présentiel,2024-07-15,7,3,5040
+JOB-1032,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),47385,"Tableau, Python",Full remote,2024-12-26,12,4,3948
+JOB-1033,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),58152,"PyTorch, SQL, Scikit-learn",Présentiel,2025-01-04,1,1,4846
+JOB-1034,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),48288,"Excel, Pandas, Power BI, Tableau",Présentiel,2024-03-01,3,1,4024
+JOB-1035,BI Analyst,Paris,CDI,Senior (5+ ans),52093,"SQL, Power BI, Tableau, Excel",Full remote,2024-05-28,5,2,4341
+JOB-1036,Data Analyst,Lyon,Alternance,Intermédiaire (2-5 ans),43572,"Power BI, Pandas, SQL, Tableau",Hybride,2025-01-19,1,1,3631
+JOB-1037,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),60472,"Scikit-learn, Python",Full remote,2024-10-19,10,4,5039
+JOB-1038,Data Analyst,Nantes,Alternance,Senior (5+ ans),51320,"Tableau, Pandas, Excel",Hybride,2024-04-22,4,2,4276
+JOB-1039,Data Analyst,Paris,CDI,Junior (0-2 ans),45287,"Python, Excel, SQL, Tableau",Full remote,2024-05-22,5,2,3773
+JOB-1040,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),48481,"Power BI, DAX",Full remote,2024-01-01,1,1,4040
+JOB-1041,Data Engineer,Toulouse,Stage,Intermédiaire (2-5 ans),54757,"AWS, Spark, SQL, Airflow",Présentiel,2024-05-30,5,2,4563
+JOB-1042,Data Scientist,Paris,Alternance,Senior (5+ ans),72119,"PyTorch, TensorFlow",Full remote,2024-05-11,5,2,6009
+JOB-1043,MLOps Engineer,Non renseigné,Stage,Senior (5+ ans),75588,"Docker, MLflow, CI/CD, AWS",Présentiel,2024-11-05,11,4,6299
+JOB-1044,Data Engineer,Lille,CDI,Junior (0-2 ans),45966,"Docker, Airflow, SQL, AWS",Full remote,2025-01-08,1,1,3830
+JOB-1045,Data Engineer,Paris,Stage,Junior (0-2 ans),57435,"Airflow, SQL",Full remote,2024-04-06,4,2,4786
+JOB-1046,Data Engineer,Rennes,CDI,Junior (0-2 ans),48432,"SQL, Docker, Airflow",Présentiel,2024-11-07,11,4,4036
+JOB-1047,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46791,"Power BI, SQL, Python, Excel",Full remote,2024-11-04,11,4,3899
+JOB-1048,Data Analyst,Paris,CDI,Junior (0-2 ans),45129,"SQL, Python, Tableau, Pandas",Hybride,2024-03-14,3,1,3760
+JOB-1049,NLP Engineer,Toulouse,Alternance,Junior (0-2 ans),48701,"BERT, spaCy",Présentiel,2024-02-13,2,1,4058
+JOB-1050,Data Analyst,Lyon,CDD,Intermédiaire (2-5 ans),48533,"Excel, Pandas",Hybride,2024-03-20,3,1,4044
+JOB-1051,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),45182,"SQL, Pandas",Présentiel,2024-05-31,5,2,3765
+JOB-1052,Data Analyst,Marseille,CDI,Junior (0-2 ans),44916,"SQL, Python",Hybride,2024-07-16,7,3,3743
+JOB-1053,Data Analyst,Nantes,CDI,Senior (5+ ans),51704,"Pandas, SQL, Power BI",Full remote,2024-02-26,2,1,4308
+JOB-1054,Data Analyst,Rennes,CDI,Junior (0-2 ans),39422,"SQL, Excel, Pandas",Full remote,2024-11-05,11,4,3285
+JOB-1055,Data Analyst,Paris,CDI,Junior (0-2 ans),51731,"Python, Excel, Tableau",Hybride,2024-02-23,2,1,4310
+JOB-1056,Data Analyst,Lyon,CDI,Junior (0-2 ans),36759,"SQL, Pandas, Python, Excel",Full remote,2024-06-12,6,2,3063
+JOB-1057,Data Analyst,Paris,Alternance,Senior (5+ ans),62308,"SQL, Tableau",Hybride,2025-01-07,1,1,5192
+JOB-1058,Data Analyst,Paris,Stage,Junior (0-2 ans),43104,"Excel, Pandas, Power BI",Hybride,2024-09-03,9,3,3592
+JOB-1059,Data Engineer,Paris,Alternance,Intermédiaire (2-5 ans),58593,"SQL, Airflow, AWS, Spark",Hybride,2024-10-02,10,4,4882
+JOB-1060,Data Scientist,Lyon,Alternance,Intermédiaire (2-5 ans),49079,"PyTorch, SQL, Scikit-learn, TensorFlow",Full remote,2024-04-30,4,2,4089
+JOB-1061,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),57174,"Scikit-learn, Python, Statistiques",Hybride,2024-07-03,7,3,4764
+JOB-1062,ML Engineer,Marseille,Alternance,Junior (0-2 ans),52524,"MLflow, Kubernetes",Full remote,2024-04-17,4,2,4377
+JOB-1064,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),55748,"Python, SQL, Pandas, Power BI",Full remote,2024-02-10,2,1,4645
+JOB-1065,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),54407,"Power BI, Python",Présentiel,2024-09-27,9,3,4533
+JOB-1066,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),58383,"Docker, Python, Spark, AWS",Full remote,2024-01-31,1,1,4865
+JOB-1067,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),51442,"Excel, ETL",Présentiel,2024-08-20,8,3,4286
+JOB-1068,Data Engineer,Lille,Stage,Intermédiaire (2-5 ans),60617,"SQL, Airflow, Docker, AWS",Full remote,2024-09-24,9,3,5051
+JOB-1069,Data Scientist,Rennes,Alternance,Intermédiaire (2-5 ans),62534,"Scikit-learn, SQL",Full remote,2025-01-16,1,1,5211
+JOB-1070,MLOps Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),61645,"CI/CD, MLflow, AWS",Full remote,2024-01-28,1,1,5137
+JOB-1071,ML Engineer,Toulouse,CDI,Junior (0-2 ans),53083,"Docker, MLflow",Hybride,2024-01-15,1,1,4423
+JOB-1072,Data Analyst,Paris,CDI,Junior (0-2 ans),46266,"Excel, Python",Présentiel,2024-04-13,4,2,3855
+JOB-1073,Data Engineer,Paris,CDI,Senior (5+ ans),77966,"Python, AWS, Airflow, Docker",Full remote,2024-06-10,6,2,6497
+JOB-1074,Data Analyst,Paris,Stage,Senior (5+ ans),62258,"Tableau, Python, Excel",Hybride,2025-01-06,1,1,5188
+JOB-1075,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),68243,"Statistiques, Python, Scikit-learn, PyTorch",Présentiel,2024-07-14,7,3,5686
+JOB-1076,Data Scientist,Marseille,CDI,Junior (0-2 ans),50038,"SQL, Python, Statistiques, TensorFlow",Full remote,2024-04-20,4,2,4169
+JOB-1077,ML Engineer,Nantes,Alternance,Junior (0-2 ans),52873,"MLflow, FastAPI, Docker, PyTorch",Full remote,2024-06-22,6,2,4406
+JOB-1078,Data Analyst,Toulouse,Stage,Junior (0-2 ans),36481,"Pandas, Power BI, Python, SQL",Présentiel,2024-11-06,11,4,3040
+JOB-1079,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),53250,"Python, Excel",Présentiel,2024-02-14,2,1,4437
+JOB-1080,Data Scientist,Lyon,CDI,Junior (0-2 ans),45451,"TensorFlow, Statistiques",Hybride,2024-06-29,6,2,3787
+JOB-1081,Data Analyst,Paris,Alternance,Junior (0-2 ans),40312,"Excel, Power BI, Python",Full remote,2024-10-18,10,4,3359
+JOB-1082,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),62839,"PyTorch, Scikit-learn, SQL, Statistiques",Présentiel,2024-11-15,11,4,5236
+JOB-1083,NLP Engineer,Paris,CDD,Intermédiaire (2-5 ans),80322,"LangChain, Python, BERT",Présentiel,2024-05-05,5,2,6693
+JOB-1084,Data Engineer,Lyon,CDI,Junior (0-2 ans),45832,"SQL, AWS, Airflow",Full remote,2024-04-24,4,2,3819
+JOB-1085,Data Scientist,Non renseigné,CDI,Intermédiaire (2-5 ans),59600,"Statistiques, SQL, Python, PyTorch",Full remote,2025-01-09,1,1,4966
+JOB-1086,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),45954,"Excel, SQL, Pandas",Hybride,2024-11-05,11,4,3829
+JOB-1087,Data Scientist,Nantes,CDI,Junior (0-2 ans),50519,"Statistiques, Scikit-learn",Hybride,2024-03-15,3,1,4209
+JOB-1088,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60617,"Python, Spark, Airflow",Hybride,2024-04-19,4,2,5051
+JOB-1089,Data Analyst,Marseille,Stage,Intermédiaire (2-5 ans),46722,"Excel, Python, SQL",Full remote,2024-02-05,2,1,3893
+JOB-1090,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),54300,"Tableau, Python, Excel",Full remote,2024-01-28,1,1,4525
+JOB-1091,Data Analyst,Strasbourg,CDI,Senior (5+ ans),52776,"Python, Excel",Hybride,2024-09-03,9,3,4398
+JOB-1092,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),50054,"PyTorch, Statistiques, SQL",Full remote,2024-10-14,10,4,4171
+JOB-1093,ML Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),66575,"PyTorch, Docker, MLflow, Python",Full remote,2024-08-22,8,3,5547
+JOB-1094,NLP Engineer,Lyon,CDI,Senior (5+ ans),72970,"Transformers, spaCy, Python, Hugging Face",Full remote,2024-11-20,11,4,6080
+JOB-1095,Data Scientist,Rennes,CDI,Junior (0-2 ans),44143,"SQL, Statistiques",Full remote,2024-11-03,11,4,3678
+JOB-1096,Data Scientist,Paris,Stage,Senior (5+ ans),74988,"Python, TensorFlow, Statistiques, PyTorch",Hybride,2024-06-06,6,2,6249
+JOB-1097,Data Scientist,Marseille,CDD,Intermédiaire (2-5 ans),56503,"SQL, PyTorch, TensorFlow",Hybride,2024-10-04,10,4,4708
+JOB-1098,Data Scientist,Grenoble,CDI,Senior (5+ ans),58152,"SQL, TensorFlow, Scikit-learn",Présentiel,2024-10-31,10,4,4846
+JOB-1099,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),51229,"Power BI, Excel, SQL, Pandas",Full remote,2024-02-15,2,1,4269
+JOB-1100,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),58356,"AWS, Python, Airflow, Spark",Présentiel,2024-01-17,1,1,4863
+JOB-1101,Data Engineer,Marseille,CDI,Senior (5+ ans),68612,"Airflow, Python, SQL, Docker",Full remote,2024-06-28,6,2,5717
+JOB-1102,NLP Engineer,Strasbourg,CDI,Senior (5+ ans),70005,"LangChain, Transformers, Python, Hugging Face",Full remote,2024-09-16,9,3,5833
+JOB-1103,Data Analyst,Marseille,CDI,Senior (5+ ans),47392,"Pandas, Python, SQL",Hybride,2024-01-17,1,1,3949
+JOB-1104,Data Analyst,Paris,CDI,Senior (5+ ans),52834,"Tableau, Excel, Pandas, SQL",Présentiel,2024-08-08,8,3,4402
+JOB-1105,Data Analyst,Grenoble,CDI,Intermédiaire (2-5 ans),46150,"Tableau, Power BI",Full remote,2024-11-21,11,4,3845
+JOB-1107,ML Engineer,Lyon,CDD,Senior (5+ ans),76966,"Docker, MLflow, PyTorch, Kubernetes",Full remote,2024-02-17,2,1,6413
+JOB-1108,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),48527,"Tableau, Pandas",Full remote,2024-10-19,10,4,4043
+JOB-1109,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),50452,"TensorFlow, Scikit-learn, Statistiques, PyTorch",Full remote,2024-06-01,6,2,4204
+JOB-1110,Data Analyst,Marseille,Alternance,Senior (5+ ans),54106,"Excel, SQL, Pandas",Full remote,2024-03-14,3,1,4508
+JOB-1111,Data Engineer,Toulouse,CDD,Junior (0-2 ans),46308,"AWS, Python, Docker",Full remote,2024-05-24,5,2,3859
+JOB-1112,Data Analyst,Paris,CDI,Senior (5+ ans),56553,"Power BI, SQL",Hybride,2024-01-12,1,1,4712
+JOB-1113,Data Scientist,Lyon,CDD,Junior (0-2 ans),50705,"SQL, TensorFlow, PyTorch",Full remote,2024-04-02,4,2,4225
+JOB-1114,Data Analyst,Strasbourg,CDD,Intermédiaire (2-5 ans),46852,"SQL, Excel",Hybride,2024-09-04,9,3,3904
+JOB-1115,MLOps Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),74978,"Docker, Kubernetes, Terraform",Présentiel,2024-01-12,1,1,6248
+JOB-1116,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),51841,"Python, TensorFlow",Full remote,2024-04-22,4,2,4320
+JOB-1117,Data Analyst,Nantes,CDI,Junior (0-2 ans),36409,"SQL, Excel",Présentiel,2024-10-09,10,4,3034
+JOB-1118,Data Engineer,Lyon,Alternance,Intermédiaire (2-5 ans),54566,"SQL, Spark, Docker",Full remote,2024-12-17,12,4,4547
+JOB-1119,ML Engineer,Nantes,Stage,Junior (0-2 ans),52491,"Docker, PyTorch, MLflow, FastAPI",Hybride,2024-08-09,8,3,4374
+JOB-1120,BI Analyst,Paris,Alternance,Senior (5+ ans),47788,"SQL, DAX, Excel, Power BI",Full remote,2024-10-17,10,4,3982
+JOB-1121,Data Scientist,Strasbourg,Alternance,Intermédiaire (2-5 ans),61596,"Statistiques, TensorFlow",Présentiel,2024-07-28,7,3,5133
+JOB-1123,Data Scientist,Paris,CDI,Junior (0-2 ans),49770,"TensorFlow, Scikit-learn, PyTorch",Full remote,2024-01-05,1,1,4147
+JOB-1124,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),69220,"Scikit-learn, Statistiques, Python",Hybride,2024-05-25,5,2,5768
+JOB-1125,Data Engineer,Lyon,CDI,Junior (0-2 ans),60617,"Docker, Python, Airflow, Spark",Hybride,2024-06-11,6,2,5051
+JOB-1126,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),73706,"Docker, Kubernetes",Full remote,2024-03-04,3,1,6142
+JOB-1127,Data Scientist,Toulouse,CDD,Junior (0-2 ans),43387,"TensorFlow, Python",Présentiel,2024-10-21,10,4,3615
+JOB-1128,MLOps Engineer,Strasbourg,CDI,Senior (5+ ans),72679,"Docker, AWS, Terraform",Hybride,2024-11-26,11,4,6056
+JOB-1129,Data Analyst,Lyon,Alternance,Intermédiaire (2-5 ans),42106,"Excel, Pandas, Tableau",Hybride,2024-02-10,2,1,3508
+JOB-1130,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),75998,"Airflow, Docker, Python, SQL",Présentiel,2024-02-22,2,1,6333
+JOB-1131,Data Analyst,Paris,CDI,Junior (0-2 ans),45106,"Pandas, Power BI, Python",Full remote,2024-02-15,2,1,3758
+JOB-1132,Data Analyst,Strasbourg,CDI,Senior (5+ ans),49831,"Pandas, SQL",Hybride,2024-01-23,1,1,4152
+JOB-1133,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),42768,"Power BI, Excel, Python, SQL",Présentiel,2024-08-23,8,3,3564
+JOB-1134,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),49663,"Pandas, Power BI, SQL",Présentiel,2024-09-27,9,3,4138
+JOB-1136,Data Analyst,Lyon,Alternance,Intermédiaire (2-5 ans),42599,"Python, SQL, Tableau, Pandas",Full remote,2024-04-18,4,2,3549
+JOB-1137,Data Analyst,Paris,Alternance,Junior (0-2 ans),44887,"Excel, Python",Présentiel,2025-01-24,1,1,3740
+JOB-1138,Data Scientist,Marseille,Alternance,Intermédiaire (2-5 ans),58152,"PyTorch, Scikit-learn, Python",Full remote,2024-04-22,4,2,4846
+JOB-1140,Data Scientist,Nantes,Stage,Intermédiaire (2-5 ans),64685,"Scikit-learn, SQL",Full remote,2025-01-16,1,1,5390
+JOB-1141,Data Analyst,Paris,CDI,Junior (0-2 ans),43172,"Pandas, Tableau, Power BI",Hybride,2024-05-15,5,2,3597
+JOB-1142,Data Analyst,Lyon,CDI,Junior (0-2 ans),47392,"Tableau, Power BI, Excel",Full remote,2024-08-13,8,3,3949
+JOB-1144,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),58633,"Python, SQL, Docker, Airflow",Full remote,2024-01-28,1,1,4886
+JOB-1145,BI Analyst,Non renseigné,CDI,Intermédiaire (2-5 ans),40076,"Power BI, DAX, Excel",Hybride,2024-07-20,7,3,3339
+JOB-1146,Data Analyst,Bordeaux,Alternance,Junior (0-2 ans),43996,"Python, Pandas",Hybride,2024-11-22,11,4,3666
+JOB-1148,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"Python, SQL, Power BI",Hybride,2024-06-20,6,2,3949
+JOB-1149,Data Analyst,Non renseigné,Alternance,Junior (0-2 ans),40475,"Tableau, Excel",Hybride,2024-10-25,10,4,3372
+JOB-1150,Data Analyst,Marseille,CDI,Junior (0-2 ans),43232,"Tableau, Excel",Full remote,2024-09-25,9,3,3602
+JOB-1151,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),49184,"TensorFlow, SQL, Statistiques, PyTorch",Hybride,2024-10-06,10,4,4098
+JOB-1152,Data Analyst,Lyon,CDI,Junior (0-2 ans),40796,"Excel, Pandas, Power BI",Full remote,2024-05-18,5,2,3399
+JOB-1153,Data Engineer,Bordeaux,CDI,Senior (5+ ans),69141,"Docker, SQL",Hybride,2024-09-11,9,3,5761
+JOB-1154,Data Analyst,Non renseigné,CDD,Intermédiaire (2-5 ans),41622,"Pandas, SQL",Full remote,2024-07-12,7,3,3468
+JOB-1155,Data Engineer,Rennes,Alternance,Intermédiaire (2-5 ans),65988,"AWS, SQL, Spark",Présentiel,2024-06-27,6,2,5499
+JOB-1156,BI Analyst,Paris,CDI,Senior (5+ ans),55247,"Power BI, SQL, Tableau",Présentiel,2024-03-03,3,1,4603
+JOB-1157,Data Scientist,Lyon,Stage,Senior (5+ ans),60341,"Python, PyTorch, SQL",Présentiel,2024-03-16,3,1,5028
+JOB-1158,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),63240,"Scikit-learn, TensorFlow, SQL, PyTorch",Full remote,2024-05-30,5,2,5270
+JOB-1159,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46741,"Power BI, Excel",Full remote,2024-08-08,8,3,3895
+JOB-1160,Data Scientist,Lille,CDI,Junior (0-2 ans),46263,"Statistiques, PyTorch, Scikit-learn",Full remote,2024-12-31,12,4,3855
+JOB-1161,Data Analyst,Grenoble,CDI,Intermédiaire (2-5 ans),48801,"Excel, Python",Full remote,2024-08-30,8,3,4066
+JOB-1162,NLP Engineer,Paris,CDD,Intermédiaire (2-5 ans),73669,"Python, spaCy, BERT",Présentiel,2024-06-08,6,2,6139
+JOB-1163,Data Analyst,Paris,Alternance,Senior (5+ ans),58806,"Pandas, Python",Hybride,2024-03-10,3,1,4900
+JOB-1164,Data Scientist,Paris,CDI,Junior (0-2 ans),58242,"SQL, Statistiques, Scikit-learn, PyTorch",Hybride,2024-02-19,2,1,4853
+JOB-1165,Data Analyst,Paris,CDI,Senior (5+ ans),63134,"Excel, Power BI, Pandas, Python",Hybride,2024-08-03,8,3,5261
+JOB-1166,NLP Engineer,Lyon,Stage,Junior (0-2 ans),47969,"Python, Hugging Face, spaCy",Full remote,2024-10-24,10,4,3997
+JOB-1167,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),57532,"Python, SQL, Scikit-learn",Hybride,2024-12-09,12,4,4794
+JOB-1168,Data Analyst,Lille,Alternance,Intermédiaire (2-5 ans),47643,"SQL, Pandas",Hybride,2024-11-28,11,4,3970
+JOB-1169,Data Analyst,Toulouse,Alternance,Intermédiaire (2-5 ans),42681,"Excel, SQL, Tableau, Pandas",Présentiel,2024-12-11,12,4,3556
+JOB-1170,Data Scientist,Nantes,Alternance,Intermédiaire (2-5 ans),50629,"PyTorch, SQL, Scikit-learn, Python",Présentiel,2024-11-23,11,4,4219
+JOB-1171,BI Analyst,Paris,CDI,Senior (5+ ans),50858,"Excel, DAX",Présentiel,2024-04-12,4,2,4238
+JOB-1172,Data Analyst,Paris,CDD,Junior (0-2 ans),43777,"Python, Pandas",Full remote,2024-08-30,8,3,3648
+JOB-1173,Data Analyst,Lyon,CDI,Senior (5+ ans),50941,"Power BI, Pandas, Python",Full remote,2024-10-06,10,4,4245
+JOB-1174,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),41386,"Power BI, Python",Présentiel,2024-01-12,1,1,3448
+JOB-1175,Data Analyst,Lille,CDD,Junior (0-2 ans),37866,"Pandas, Tableau, Python, Power BI",Hybride,2024-05-28,5,2,3155
+JOB-1176,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),51506,"Power BI, Pandas, SQL",Hybride,2024-08-01,8,3,4292
+JOB-1177,ML Engineer,Paris,CDI,Junior (0-2 ans),61513,"Python, MLflow, Docker",Full remote,2024-11-26,11,4,5126
+JOB-1178,Data Engineer,Nantes,CDI,Senior (5+ ans),66124,"SQL, Airflow, AWS",Hybride,2024-01-05,1,1,5510
+JOB-1179,MLOps Engineer,Paris,Alternance,Intermédiaire (2-5 ans),71091,"Terraform, AWS, MLflow",Présentiel,2024-02-02,2,1,5924
+JOB-1180,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),56727,"Pandas, Python, Excel",Présentiel,2024-06-04,6,2,4727
+JOB-1181,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),43913,"DAX, Power BI, Tableau",Full remote,2024-12-23,12,4,3659
+JOB-1182,Data Scientist,Rennes,CDI,Intermédiaire (2-5 ans),58046,"Python, PyTorch, Statistiques",Présentiel,2024-03-22,3,1,4837
+JOB-1183,Data Analyst,Nantes,CDI,Intermédiaire (2-5 ans),49442,"Python, Pandas, SQL",Full remote,2025-01-07,1,1,4120
+JOB-1185,ML Engineer,Toulouse,Alternance,Senior (5+ ans),65956,"Python, Kubernetes, MLflow",Full remote,2024-11-22,11,4,5496
+JOB-1186,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60617,"SQL, Docker, AWS",Hybride,2024-09-27,9,3,5051
+JOB-1187,ML Engineer,Paris,CDD,Intermédiaire (2-5 ans),66530,"Python, PyTorch, FastAPI, Kubernetes",Full remote,2024-07-03,7,3,5544
+JOB-1188,ML Engineer,Lyon,Alternance,Intermédiaire (2-5 ans),60715,"FastAPI, MLflow, Kubernetes, Python",Full remote,2024-10-19,10,4,5059
+JOB-1189,ML Engineer,Lyon,CDI,Senior (5+ ans),76942,"Python, Kubernetes",Hybride,2024-11-16,11,4,6411
+JOB-1190,Data Scientist,Paris,CDI,Senior (5+ ans),71026,"Python, PyTorch, SQL",Full remote,2024-01-27,1,1,5918
+JOB-1191,Data Engineer,Paris,CDI,Senior (5+ ans),79466,"Airflow, Spark, Python",Full remote,2024-05-27,5,2,6622
+JOB-1192,Data Analyst,Toulouse,Alternance,Senior (5+ ans),52674,"Excel, Power BI, SQL, Pandas",Présentiel,2024-02-26,2,1,4389
+JOB-1193,Data Engineer,Rennes,Stage,Intermédiaire (2-5 ans),62652,"Spark, Airflow",Hybride,2024-04-12,4,2,5221
+JOB-1194,Data Scientist,Bordeaux,CDI,Intermédiaire (2-5 ans),53122,"TensorFlow, Python, Scikit-learn, SQL",Full remote,2024-10-15,10,4,4426
+JOB-1195,BI Analyst,Nantes,Alternance,Junior (0-2 ans),43607,"Excel, DAX",Présentiel,2024-11-09,11,4,3633
+JOB-1197,Data Engineer,Paris,CDI,Senior (5+ ans),80059,"Python, Docker",Full remote,2025-01-31,1,1,6671
+JOB-1198,ML Engineer,Paris,CDD,Intermédiaire (2-5 ans),62702,"FastAPI, Python, Kubernetes, MLflow",Hybride,2025-01-27,1,1,5225
+JOB-1199,Data Scientist,Paris,Alternance,Intermédiaire (2-5 ans),56487,"SQL, Python",Présentiel,2024-07-07,7,3,4707
+JOB-1200,Data Scientist,Paris,Stage,Junior (0-2 ans),50994,"Statistiques, Python",Full remote,2024-07-30,7,3,4249
+JOB-1201,Data Engineer,Marseille,Alternance,Intermédiaire (2-5 ans),55136,"Docker, SQL",Full remote,2024-02-09,2,1,4594
+JOB-1202,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),52623,"Pandas, Python, Excel, SQL",Présentiel,2024-07-22,7,3,4385
+JOB-1203,Data Scientist,Paris,CDI,Junior (0-2 ans),49725,"Scikit-learn, SQL, TensorFlow, Python",Hybride,2024-12-31,12,4,4143
+JOB-1204,Data Scientist,Paris,CDD,Senior (5+ ans),69069,"Statistiques, TensorFlow",Hybride,2024-12-23,12,4,5755
+JOB-1205,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),64549,"SQL, TensorFlow, Python, PyTorch",Full remote,2024-09-23,9,3,5379
+JOB-1206,Data Analyst,Bordeaux,CDI,Intermédiaire (2-5 ans),41639,"SQL, Python",Présentiel,2024-08-13,8,3,3469
+JOB-1207,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),62312,"Spark, Docker",Présentiel,2024-07-15,7,3,5192
+JOB-1208,Data Scientist,Rennes,CDI,Senior (5+ ans),58152,"SQL, Python, PyTorch",Hybride,2024-08-15,8,3,4846
+JOB-1209,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),47439,"Pandas, Excel",Full remote,2024-10-04,10,4,3953
+JOB-1210,ML Engineer,Rennes,Stage,Senior (5+ ans),72203,"Docker, MLflow, PyTorch",Full remote,2024-06-23,6,2,6016
+JOB-1212,BI Analyst,Rennes,CDI,Intermédiaire (2-5 ans),39458,"DAX, Tableau, Power BI, Excel",Hybride,2025-01-16,1,1,3288
+JOB-1213,MLOps Engineer,Paris,Stage,Junior (0-2 ans),61581,"CI/CD, Docker, Kubernetes, Terraform",Hybride,2024-06-21,6,2,5131
+JOB-1214,Data Engineer,Paris,CDI,Junior (0-2 ans),56576,"Docker, AWS, Python",Full remote,2024-06-06,6,2,4714
+JOB-1215,Data Engineer,Paris,CDI,Junior (0-2 ans),59810,"Python, Airflow, Docker",Hybride,2024-01-19,1,1,4984
+JOB-1216,NLP Engineer,Lyon,Alternance,Junior (0-2 ans),51667,"BERT, Python",Hybride,2024-11-08,11,4,4305
+JOB-1217,Data Engineer,Rennes,CDI,Junior (0-2 ans),47322,"Spark, Airflow, SQL",Full remote,2024-11-18,11,4,3943
+JOB-1218,Data Analyst,Marseille,CDD,Junior (0-2 ans),44828,"SQL, Python, Power BI, Excel",Hybride,2024-01-22,1,1,3735
+JOB-1219,Data Engineer,Paris,Stage,Senior (5+ ans),76003,"Python, Spark, Docker",Présentiel,2024-04-30,4,2,6333
+JOB-1220,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),62053,"Scikit-learn, TensorFlow",Présentiel,2024-07-09,7,3,5171
+JOB-1221,ML Engineer,Nantes,CDI,Intermédiaire (2-5 ans),56004,"PyTorch, Python, Docker",Présentiel,2024-07-03,7,3,4667
+JOB-1222,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),73269,"Statistiques, Python, Scikit-learn",Hybride,2024-01-23,1,1,6105
+JOB-1223,Data Analyst,Paris,CDD,Junior (0-2 ans),44436,"Excel, Tableau",Présentiel,2025-01-14,1,1,3703
+JOB-1224,Data Scientist,Toulouse,CDI,Junior (0-2 ans),49982,"Python, Scikit-learn, SQL, TensorFlow",Full remote,2024-02-09,2,1,4165
+JOB-1225,NLP Engineer,Grenoble,CDD,Senior (5+ ans),69107,"BERT, Transformers, Python, spaCy",Full remote,2024-11-06,11,4,5758
+JOB-1226,Data Scientist,Lyon,CDI,Junior (0-2 ans),43341,"TensorFlow, Scikit-learn, PyTorch, Python",Hybride,2024-04-28,4,2,3611
+JOB-1227,Data Scientist,Bordeaux,CDI,Junior (0-2 ans),50407,"SQL, TensorFlow, Python, Scikit-learn",Présentiel,2024-09-15,9,3,4200
+JOB-1228,Data Analyst,Paris,CDI,Junior (0-2 ans),47392,"Python, Tableau, Pandas",Présentiel,2024-05-05,5,2,3949
+JOB-1229,ML Engineer,Paris,CDD,Junior (0-2 ans),61979,"Docker, FastAPI, MLflow",Full remote,2024-02-11,2,1,5164
+JOB-1230,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),59254,"Scikit-learn, SQL",Full remote,2024-03-26,3,1,4937
+JOB-1231,Data Analyst,Paris,CDD,Senior (5+ ans),54864,"SQL, Python, Pandas, Tableau",Full remote,2024-12-19,12,4,4572
+JOB-1232,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),48012,"Power BI, Excel, Python",Hybride,2024-12-22,12,4,4001
+JOB-1233,Data Engineer,Nantes,CDI,Senior (5+ ans),67604,"AWS, Docker, Python",Présentiel,2024-01-24,1,1,5633
+JOB-1234,Data Analyst,Strasbourg,Stage,Senior (5+ ans),47421,"Power BI, Pandas, Excel, Python",Présentiel,2024-03-09,3,1,3951
+JOB-1235,Data Engineer,Bordeaux,CDD,Senior (5+ ans),69119,"Python, SQL, Docker, Spark",Présentiel,2024-07-08,7,3,5759
+JOB-1236,Data Engineer,Lyon,CDI,Junior (0-2 ans),53901,"AWS, Spark, Python, Airflow",Hybride,2024-09-09,9,3,4491
+JOB-1237,Data Scientist,Lyon,Alternance,Intermédiaire (2-5 ans),52319,"TensorFlow, PyTorch, SQL",Hybride,2025-01-22,1,1,4359
+JOB-1238,Data Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),53600,"Python, Power BI, Excel, Tableau",Présentiel,2024-06-09,6,2,4466
+JOB-1239,Data Analyst,Paris,CDI,Junior (0-2 ans),46445,"Python, Pandas, Excel",Hybride,2024-11-06,11,4,3870
+JOB-1240,ML Engineer,Strasbourg,CDD,Junior (0-2 ans),51993,"MLflow, FastAPI",Full remote,2024-01-15,1,1,4332
+JOB-1241,Data Engineer,Paris,Alternance,Intermédiaire (2-5 ans),73426,"Python, Airflow",Full remote,2024-07-08,7,3,6118
+JOB-1242,Data Analyst,Rennes,CDD,Intermédiaire (2-5 ans),48238,"Python, Power BI, Excel, SQL",Présentiel,2024-12-27,12,4,4019
+JOB-1243,BI Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),47562,"Power BI, Tableau",Présentiel,2024-12-08,12,4,3963
+JOB-1244,Data Analyst,Paris,CDI,Senior (5+ ans),57353,"SQL, Excel, Python, Tableau",Hybride,2024-05-21,5,2,4779
+JOB-1245,Data Scientist,Bordeaux,CDD,Junior (0-2 ans),46806,"TensorFlow, Python, SQL, Statistiques",Présentiel,2024-09-23,9,3,3900
+JOB-1246,Data Scientist,Marseille,CDD,Senior (5+ ans),68592,"PyTorch, Python",Full remote,2024-03-11,3,1,5716
+JOB-1247,Data Engineer,Marseille,CDI,Junior (0-2 ans),50913,"SQL, Airflow, Docker",Présentiel,2024-09-11,9,3,4242
+JOB-1248,Data Analyst,Paris,Alternance,Senior (5+ ans),59942,"Pandas, Python, SQL, Tableau",Full remote,2024-09-08,9,3,4995
+JOB-1249,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),76790,"AWS, Airflow, SQL",Présentiel,2024-06-27,6,2,6399
+JOB-1250,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),59045,"TensorFlow, SQL",Hybride,2024-11-18,11,4,4920
+JOB-1251,Data Scientist,Paris,CDI,Junior (0-2 ans),53394,"TensorFlow, SQL",Hybride,2024-06-15,6,2,4449
+JOB-1252,Data Analyst,Paris,CDI,Senior (5+ ans),61892,"SQL, Excel, Power BI, Tableau",Full remote,2025-01-31,1,1,5157
+JOB-1253,BI Analyst,Marseille,Alternance,Intermédiaire (2-5 ans),42232,"Power BI, SQL, Tableau, ETL",Présentiel,2024-04-20,4,2,3519
+JOB-1254,BI Analyst,Lille,CDI,Senior (5+ ans),48007,"ETL, Tableau, Excel",Hybride,2024-08-14,8,3,4000
+JOB-1255,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),74640,"TensorFlow, Python",Hybride,2024-08-17,8,3,6220
+JOB-1256,Data Scientist,Toulouse,CDI,Junior (0-2 ans),51018,"Python, Statistiques, TensorFlow, PyTorch",Présentiel,2024-10-03,10,4,4251
+JOB-1257,Data Analyst,Bordeaux,Alternance,Junior (0-2 ans),36500,"Excel, Pandas, SQL, Tableau",Full remote,2024-09-22,9,3,3041
+JOB-1258,Data Analyst,Lyon,Stage,Senior (5+ ans),51737,"Pandas, Python, Excel",Full remote,2024-07-10,7,3,4311
+JOB-1259,Data Scientist,Paris,Alternance,Senior (5+ ans),72788,"Python, Statistiques",Full remote,2024-09-13,9,3,6065
+JOB-1260,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),51497,"PyTorch, Scikit-learn",Full remote,2024-05-19,5,2,4291
+JOB-1261,Data Engineer,Lille,CDI,Intermédiaire (2-5 ans),50614,"Spark, Python, AWS, Airflow",Présentiel,2025-01-04,1,1,4217
+JOB-1262,Data Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),59374,"AWS, SQL, Python, Spark",Présentiel,2024-07-19,7,3,4947
+JOB-1263,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),43223,"Pandas, SQL, Excel, Python",Hybride,2024-04-13,4,2,3601
+JOB-1264,Data Analyst,Rennes,CDD,Intermédiaire (2-5 ans),47138,"SQL, Python, Power BI",Présentiel,2024-05-22,5,2,3928
+JOB-1265,Data Scientist,Strasbourg,CDI,Junior (0-2 ans),44667,"SQL, PyTorch",Hybride,2025-01-25,1,1,3722
+JOB-1266,Data Scientist,Paris,CDI,Senior (5+ ans),78177,"Scikit-learn, SQL, TensorFlow",Hybride,2024-10-15,10,4,6514
+JOB-1267,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46149,"SQL, Tableau",Full remote,2024-04-16,4,2,3845
+JOB-1268,BI Analyst,Lyon,CDI,Junior (0-2 ans),35983,"Excel, DAX, Power BI, SQL",Hybride,2024-05-09,5,2,2998
+JOB-1269,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),46278,"Statistiques, PyTorch, SQL, Python",Hybride,2024-12-19,12,4,3856
+JOB-1270,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),47126,"Python, Excel, Power BI, Tableau",Hybride,2024-09-20,9,3,3927
+JOB-1271,Data Engineer,Bordeaux,Alternance,Senior (5+ ans),70230,"Docker, Python, Airflow",Full remote,2025-01-22,1,1,5852
+JOB-1272,Data Analyst,Lyon,CDI,Junior (0-2 ans),42694,"SQL, Power BI",Hybride,2024-03-28,3,1,3557
+JOB-1273,Data Engineer,Lyon,CDI,Senior (5+ ans),68640,"Airflow, Python, Spark",Full remote,2024-08-10,8,3,5720
+JOB-1274,MLOps Engineer,Nantes,Alternance,Junior (0-2 ans),55468,"AWS, CI/CD, Kubernetes",Full remote,2024-05-28,5,2,4622
+JOB-1275,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),71664,"Statistiques, TensorFlow, SQL, Scikit-learn",Full remote,2024-06-18,6,2,5972
+JOB-1277,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),54698,"Python, SQL",Présentiel,2024-08-22,8,3,4558
+JOB-1278,Data Scientist,Paris,CDI,Junior (0-2 ans),58286,"PyTorch, Statistiques, Scikit-learn",Hybride,2024-11-17,11,4,4857
+JOB-1279,Data Analyst,Paris,CDI,Senior (5+ ans),62471,"Tableau, Excel, Pandas",Présentiel,2025-01-27,1,1,5205
+JOB-1280,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),71563,"Statistiques, Scikit-learn",Full remote,2025-01-09,1,1,5963
+JOB-1281,Data Analyst,Paris,CDD,Junior (0-2 ans),50027,"Tableau, Power BI, Excel, Pandas",Présentiel,2024-11-05,11,4,4168
+JOB-1282,Data Analyst,Lille,Alternance,Intermédiaire (2-5 ans),48930,"Python, Pandas, SQL",Full remote,2024-04-20,4,2,4077
+JOB-1283,Data Analyst,Lille,CDI,Junior (0-2 ans),38241,"Excel, SQL",Full remote,2024-03-11,3,1,3186
+JOB-1284,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),54676,"Python, Scikit-learn, SQL, Statistiques",Hybride,2024-12-27,12,4,4556
+JOB-1285,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),59047,"Scikit-learn, PyTorch, TensorFlow, SQL",Full remote,2024-08-11,8,3,4920
+JOB-1286,Data Engineer,Lyon,Alternance,Intermédiaire (2-5 ans),59996,"Airflow, Spark, SQL, Python",Hybride,2024-08-26,8,3,4999
+JOB-1287,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),79091,"Kubernetes, Docker",Full remote,2025-01-17,1,1,6590
+JOB-1288,MLOps Engineer,Paris,CDI,Junior (0-2 ans),61881,"CI/CD, Terraform, Docker, Kubernetes",Hybride,2024-09-14,9,3,5156
+JOB-1289,BI Analyst,Toulouse,CDI,Junior (0-2 ans),40206,"Excel, SQL, Tableau",Hybride,2024-11-16,11,4,3350
+JOB-1290,Data Analyst,Toulouse,CDI,Intermédiaire (2-5 ans),49005,"Tableau, Power BI, Pandas",Full remote,2024-08-30,8,3,4083
+JOB-1291,Data Engineer,Non renseigné,CDI,Junior (0-2 ans),47032,"Python, AWS, SQL",Présentiel,2025-01-11,1,1,3919
+JOB-1292,Data Analyst,Marseille,CDI,Senior (5+ ans),53436,"SQL, Power BI",Présentiel,2024-12-29,12,4,4453
+JOB-1293,Data Analyst,Paris,CDI,Senior (5+ ans),52061,"Pandas, Tableau",Présentiel,2024-01-09,1,1,4338
+JOB-1294,Data Scientist,Nantes,Alternance,Senior (5+ ans),63511,"Statistiques, TensorFlow",Présentiel,2024-01-08,1,1,5292
+JOB-1295,NLP Engineer,Paris,Alternance,Intermédiaire (2-5 ans),78378,"Hugging Face, BERT",Full remote,2025-01-08,1,1,6531
+JOB-1296,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),56872,"Tableau, Power BI, Python, Excel",Présentiel,2024-01-02,1,1,4739
+JOB-1297,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),57616,"Python, Statistiques, SQL, PyTorch",Full remote,2024-02-16,2,1,4801
+JOB-1298,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),51015,"Python, SQL",Full remote,2024-11-22,11,4,4251
+JOB-1299,Data Scientist,Paris,Alternance,Junior (0-2 ans),56429,"PyTorch, Scikit-learn, Statistiques, SQL",Full remote,2024-07-13,7,3,4702
+JOB-1300,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),61444,"SQL, Spark",Full remote,2024-03-31,3,1,5120
+JOB-1301,MLOps Engineer,Paris,CDI,Junior (0-2 ans),62600,"AWS, CI/CD, Terraform",Présentiel,2024-09-24,9,3,5216
+JOB-1302,Data Scientist,Toulouse,Alternance,Junior (0-2 ans),45760,"SQL, Scikit-learn, Statistiques, TensorFlow",Hybride,2024-06-26,6,2,3813
+JOB-1303,Data Engineer,Nantes,CDI,Intermédiaire (2-5 ans),52050,"AWS, Spark, Python, Docker",Full remote,2024-05-12,5,2,4337
+JOB-1304,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),47339,"Python, Power BI, Pandas, Tableau",Présentiel,2024-06-14,6,2,3944
+JOB-1305,Data Scientist,Paris,CDD,Junior (0-2 ans),58152,"Python, TensorFlow, PyTorch, SQL",Hybride,2024-08-31,8,3,4846
+JOB-1306,Data Scientist,Toulouse,CDI,Senior (5+ ans),62033,"Scikit-learn, SQL, PyTorch",Full remote,2024-08-12,8,3,5169
+JOB-1307,ML Engineer,Lyon,CDD,Intermédiaire (2-5 ans),53145,"Kubernetes, PyTorch, Docker",Présentiel,2024-07-10,7,3,4428
+JOB-1308,Data Engineer,Lyon,CDI,Junior (0-2 ans),49388,"AWS, Python",Hybride,2024-08-06,8,3,4115
+JOB-1309,ML Engineer,Rennes,CDI,Junior (0-2 ans),55832,"PyTorch, Docker, FastAPI, MLflow",Full remote,2024-03-07,3,1,4652
+JOB-1310,Data Engineer,Lille,CDI,Junior (0-2 ans),53623,"Spark, Airflow",Hybride,2024-03-25,3,1,4468
+JOB-1311,Data Scientist,Nantes,CDI,Junior (0-2 ans),50896,"Python, Scikit-learn, Statistiques",Full remote,2024-08-11,8,3,4241
+JOB-1312,Data Analyst,Paris,CDD,Senior (5+ ans),61148,"SQL, Power BI, Python",Hybride,2024-02-21,2,1,5095
+JOB-1313,Data Scientist,Nantes,CDD,Senior (5+ ans),62632,"SQL, PyTorch, Scikit-learn, Python",Hybride,2024-03-06,3,1,5219
+JOB-1314,Data Scientist,Rennes,CDI,Intermédiaire (2-5 ans),51494,"PyTorch, SQL, Statistiques",Présentiel,2024-02-06,2,1,4291
+JOB-1315,Data Scientist,Nantes,Stage,Junior (0-2 ans),50056,"Scikit-learn, PyTorch, TensorFlow, Statistiques",Hybride,2024-09-13,9,3,4171
+JOB-1316,ML Engineer,Toulouse,Alternance,Senior (5+ ans),75511,"PyTorch, FastAPI, Kubernetes, Python",Full remote,2024-04-18,4,2,6292
+JOB-1317,Data Scientist,Paris,CDI,Junior (0-2 ans),58828,"TensorFlow, PyTorch",Hybride,2024-12-11,12,4,4902
+JOB-1318,ML Engineer,Paris,Stage,Intermédiaire (2-5 ans),72939,"Kubernetes, MLflow",Full remote,2024-08-26,8,3,6078
+JOB-1319,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),72717,"Python, PyTorch, Docker",Full remote,2024-10-21,10,4,6059
+JOB-1320,Data Scientist,Nantes,CDI,Intermédiaire (2-5 ans),58152,"SQL, PyTorch, Python, Scikit-learn",Hybride,2024-05-12,5,2,4846
+JOB-1321,Data Engineer,Paris,Alternance,Senior (5+ ans),81799,"Spark, Airflow, Docker, AWS",Hybride,2024-02-27,2,1,6816
+JOB-1322,ML Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),57805,"Python, PyTorch, FastAPI, MLflow",Présentiel,2024-10-29,10,4,4817
+JOB-1323,Data Analyst,Lyon,CDD,Senior (5+ ans),45806,"SQL, Power BI, Excel",Full remote,2024-03-03,3,1,3817
+JOB-1324,BI Analyst,Lyon,CDI,Intermédiaire (2-5 ans),39463,"Tableau, Excel, ETL",Présentiel,2024-05-31,5,2,3288
+JOB-1325,ML Engineer,Paris,CDI,Junior (0-2 ans),63808,"Python, Kubernetes, Docker",Hybride,2024-11-21,11,4,5317
+JOB-1326,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),55432,"Python, Pandas, SQL",Présentiel,2024-02-18,2,1,4619
+JOB-1327,Data Analyst,Paris,CDI,Senior (5+ ans),47392,"Power BI, Tableau, Python",Présentiel,2024-09-25,9,3,3949
+JOB-1328,Data Engineer,Paris,CDI,Junior (0-2 ans),60809,"Docker, Python, Airflow, Spark",Présentiel,2024-02-10,2,1,5067
+JOB-1329,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),61899,"PyTorch, TensorFlow",Présentiel,2024-11-30,11,4,5158
+JOB-1330,Data Engineer,Paris,Stage,Senior (5+ ans),77843,"AWS, Spark",Hybride,2024-11-11,11,4,6486
+JOB-1331,Data Scientist,Marseille,CDI,Senior (5+ ans),67827,"Statistiques, SQL, Scikit-learn",Hybride,2024-05-20,5,2,5652
+JOB-1332,Data Engineer,Bordeaux,CDI,Intermédiaire (2-5 ans),66220,"Airflow, SQL, Spark, AWS",Full remote,2024-07-27,7,3,5518
+JOB-1333,Data Analyst,Lille,CDD,Junior (0-2 ans),40429,"Tableau, Excel, SQL",Full remote,2024-04-25,4,2,3369
+JOB-1334,Data Analyst,Paris,CDI,Junior (0-2 ans),50687,"Tableau, Power BI, Pandas, Excel",Présentiel,2024-06-17,6,2,4223
+JOB-1335,Data Scientist,Lyon,CDD,Intermédiaire (2-5 ans),50564,"TensorFlow, SQL, Scikit-learn",Hybride,2025-01-15,1,1,4213
+JOB-1336,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),48389,"Python, Statistiques, PyTorch",Présentiel,2024-09-06,9,3,4032
+JOB-1337,Data Engineer,Non renseigné,CDI,Senior (5+ ans),79665,"Spark, Docker, AWS",Hybride,2024-12-11,12,4,6638
+JOB-1338,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),73839,"SQL, PyTorch, Python, Scikit-learn",Présentiel,2025-01-15,1,1,6153
+JOB-1339,Data Scientist,Paris,Stage,Junior (0-2 ans),58152,"Python, PyTorch, SQL, Statistiques",Full remote,2024-02-26,2,1,4846
+JOB-1340,Data Engineer,Paris,CDI,Senior (5+ ans),72376,"Airflow, AWS, Docker, SQL",Full remote,2024-08-02,8,3,6031
+JOB-1341,BI Analyst,Paris,Alternance,Intermédiaire (2-5 ans),46920,"ETL, Tableau, Excel, SQL",Hybride,2024-09-10,9,3,3910
+JOB-1342,ML Engineer,Paris,Stage,Junior (0-2 ans),62562,"Kubernetes, Docker",Full remote,2024-09-29,9,3,5213
+JOB-1343,ML Engineer,Bordeaux,CDD,Intermédiaire (2-5 ans),67199,"Kubernetes, MLflow",Présentiel,2024-08-02,8,3,5599
+JOB-1344,MLOps Engineer,Paris,CDD,Intermédiaire (2-5 ans),81507,"AWS, Terraform",Présentiel,2024-02-11,2,1,6792
+JOB-1345,Data Engineer,Bordeaux,Stage,Intermédiaire (2-5 ans),60617,"SQL, AWS",Présentiel,2024-08-29,8,3,5051
+JOB-1346,Data Engineer,Rennes,CDI,Intermédiaire (2-5 ans),57214,"Airflow, AWS, SQL, Python",Hybride,2024-07-07,7,3,4767
+JOB-1347,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),58334,"Spark, SQL",Hybride,2024-02-03,2,1,4861
+JOB-1348,BI Analyst,Paris,CDI,Junior (0-2 ans),43607,"Excel, Power BI, DAX, ETL",Présentiel,2024-11-24,11,4,3633
+JOB-1349,Data Analyst,Toulouse,CDI,Senior (5+ ans),46913,"Python, Power BI",Présentiel,2024-02-05,2,1,3909
+JOB-1350,Data Analyst,Paris,CDD,Senior (5+ ans),63006,"Power BI, SQL, Pandas",Hybride,2025-01-01,1,1,5250
+JOB-1351,Data Scientist,Nantes,CDD,Senior (5+ ans),67657,"Python, SQL, Statistiques, TensorFlow",Full remote,2024-05-29,5,2,5638
+JOB-1352,ML Engineer,Lille,Alternance,Junior (0-2 ans),50466,"FastAPI, MLflow, Kubernetes",Hybride,2024-03-04,3,1,4205
+JOB-1353,Data Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),49041,"Pandas, Python",Hybride,2024-07-30,7,3,4086
+JOB-1354,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),74233,"Python, Spark, Docker",Hybride,2024-12-29,12,4,6186
+JOB-1355,Data Scientist,Paris,CDI,Junior (0-2 ans),57723,"TensorFlow, SQL, PyTorch",Présentiel,2024-05-20,5,2,4810
+JOB-1356,Data Engineer,Bordeaux,CDI,Junior (0-2 ans),52906,"Spark, AWS",Hybride,2024-12-31,12,4,4408
+JOB-1357,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),44876,"Pandas, Power BI, Excel",Full remote,2025-01-15,1,1,3739
+JOB-1359,Data Scientist,Toulouse,CDI,Intermédiaire (2-5 ans),47892,"Statistiques, SQL, PyTorch, TensorFlow",Full remote,2024-06-25,6,2,3991
+JOB-1360,Data Engineer,Toulouse,CDI,Intermédiaire (2-5 ans),60222,"Airflow, SQL, Docker",Full remote,2024-09-04,9,3,5018
+JOB-1361,BI Analyst,Paris,Stage,Intermédiaire (2-5 ans),47333,"Power BI, ETL, DAX",Hybride,2024-11-07,11,4,3944
+JOB-1362,ML Engineer,Lille,CDD,Intermédiaire (2-5 ans),57675,"MLflow, Python, PyTorch",Présentiel,2024-04-13,4,2,4806
+JOB-1363,Data Scientist,Paris,CDD,Senior (5+ ans),71222,"Python, TensorFlow, PyTorch, SQL",Hybride,2024-10-17,10,4,5935
+JOB-1364,Data Scientist,Paris,Alternance,Junior (0-2 ans),49886,"Scikit-learn, PyTorch, SQL, Python",Full remote,2024-11-07,11,4,4157
+JOB-1365,Data Analyst,Non renseigné,Alternance,Intermédiaire (2-5 ans),47483,"Python, Tableau",Hybride,2024-02-01,2,1,3956
+JOB-1366,Data Analyst,Paris,Alternance,Intermédiaire (2-5 ans),47885,"Tableau, SQL",Hybride,2024-11-20,11,4,3990
+JOB-1367,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),47490,"Tableau, Pandas",Full remote,2024-11-02,11,4,3957
+JOB-1368,Data Scientist,Lyon,CDD,Senior (5+ ans),69179,"PyTorch, SQL",Présentiel,2024-04-09,4,2,5764
+JOB-1369,Data Engineer,Toulouse,Alternance,Senior (5+ ans),60617,"Airflow, AWS, Spark",Hybride,2024-11-19,11,4,5051
+JOB-1370,Data Analyst,Lyon,CDI,Senior (5+ ans),50016,"Excel, Tableau, Python",Hybride,2024-05-20,5,2,4168
+JOB-1371,Data Engineer,Lyon,CDD,Junior (0-2 ans),51881,"Airflow, Python",Hybride,2024-09-17,9,3,4323
+JOB-1372,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),58152,"Python, SQL, TensorFlow",Présentiel,2024-12-17,12,4,4846
+JOB-1373,Data Scientist,Paris,Alternance,Senior (5+ ans),80214,"TensorFlow, Statistiques",Hybride,2024-06-12,6,2,6684
+JOB-1374,ML Engineer,Lyon,CDD,Senior (5+ ans),77610,"MLflow, PyTorch",Hybride,2024-03-21,3,1,6467
+JOB-1375,Data Analyst,Paris,CDI,Junior (0-2 ans),41347,"Python, Excel, Power BI, Tableau",Présentiel,2024-08-01,8,3,3445
+JOB-1376,ML Engineer,Paris,Stage,Intermédiaire (2-5 ans),78872,"Docker, PyTorch, FastAPI",Hybride,2025-01-07,1,1,6572
+JOB-1377,Data Scientist,Non renseigné,CDI,Intermédiaire (2-5 ans),54291,"SQL, Python, PyTorch",Full remote,2024-07-28,7,3,4524
+JOB-1378,Data Scientist,Lille,Stage,Senior (5+ ans),60974,"PyTorch, Scikit-learn",Full remote,2024-12-04,12,4,5081
+JOB-1379,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),62252,"Spark, AWS, SQL",Full remote,2024-11-12,11,4,5187
+JOB-1380,Data Scientist,Marseille,CDI,Junior (0-2 ans),47370,"PyTorch, SQL, Statistiques",Full remote,2024-12-03,12,4,3947
+JOB-1381,Data Scientist,Rennes,Alternance,Junior (0-2 ans),58152,"Statistiques, SQL, Python, PyTorch",Full remote,2024-11-23,11,4,4846
+JOB-1382,Data Scientist,Lyon,CDI,Junior (0-2 ans),47295,"Scikit-learn, Python, TensorFlow",Présentiel,2024-07-30,7,3,3941
+JOB-1383,ML Engineer,Marseille,CDD,Intermédiaire (2-5 ans),66913,"Python, Kubernetes, PyTorch, MLflow",Présentiel,2024-10-06,10,4,5576
+JOB-1384,ML Engineer,Paris,CDI,Junior (0-2 ans),65670,"PyTorch, Python",Présentiel,2024-12-30,12,4,5472
+JOB-1385,Data Engineer,Rennes,CDI,Senior (5+ ans),70228,"SQL, Docker, Spark, AWS",Full remote,2024-08-23,8,3,5852
+JOB-1386,Data Scientist,Paris,Stage,Junior (0-2 ans),59688,"PyTorch, Python, Scikit-learn, Statistiques",Présentiel,2024-07-29,7,3,4974
+JOB-1387,Data Scientist,Lille,Alternance,Senior (5+ ans),63020,"Statistiques, TensorFlow",Full remote,2024-10-16,10,4,5251
+JOB-1388,Data Scientist,Paris,CDI,Senior (5+ ans),79335,"SQL, TensorFlow, Statistiques, PyTorch",Full remote,2025-01-11,1,1,6611
+JOB-1389,Data Analyst,Paris,CDD,Junior (0-2 ans),44891,"Tableau, SQL",Présentiel,2024-08-27,8,3,3740
+JOB-1390,Data Engineer,Grenoble,Alternance,Senior (5+ ans),67068,"Spark, Airflow, AWS",Présentiel,2024-03-18,3,1,5589
+JOB-1391,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),72312,"Docker, Airflow, Python, SQL",Présentiel,2024-05-30,5,2,6026
+JOB-1392,Data Analyst,Lille,CDI,Junior (0-2 ans),40233,"Python, Excel, Pandas",Présentiel,2024-12-11,12,4,3352
+JOB-1393,ML Engineer,Lyon,CDD,Junior (0-2 ans),57516,"Docker, MLflow, PyTorch, Python",Full remote,2024-04-15,4,2,4793
+JOB-1394,Data Scientist,Paris,CDI,Senior (5+ ans),69364,"Scikit-learn, Statistiques",Hybride,2024-02-05,2,1,5780
+JOB-1395,Data Scientist,Paris,CDI,Junior (0-2 ans),51055,"Scikit-learn, SQL, TensorFlow",Full remote,2024-04-21,4,2,4254
+JOB-1396,ML Engineer,Paris,Alternance,Senior (5+ ans),80686,"Kubernetes, Python",Hybride,2025-01-15,1,1,6723
+JOB-1397,BI Analyst,Paris,CDI,Intermédiaire (2-5 ans),43607,"Power BI, Excel",Présentiel,2024-03-04,3,1,3633
+JOB-1398,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),47829,"Python, Pandas",Full remote,2024-09-07,9,3,3985
+JOB-1399,Data Engineer,Paris,Stage,Intermédiaire (2-5 ans),70498,"Python, AWS",Hybride,2024-09-01,9,3,5874
+JOB-1400,Data Analyst,Paris,CDI,Junior (0-2 ans),47360,"Power BI, SQL, Excel",Hybride,2024-06-07,6,2,3946
+JOB-1401,ML Engineer,Paris,Alternance,Intermédiaire (2-5 ans),62458,"Python, Kubernetes, MLflow, FastAPI",Hybride,2025-01-08,1,1,5204
+JOB-1402,Data Engineer,Paris,CDI,Junior (0-2 ans),62648,"Python, SQL, AWS, Docker",Présentiel,2024-08-28,8,3,5220
+JOB-1403,ML Engineer,Paris,Alternance,Senior (5+ ans),83157,"Docker, FastAPI, Kubernetes, Python",Hybride,2024-03-29,3,1,6929
+JOB-1404,Data Analyst,Lyon,CDI,Senior (5+ ans),52314,"Python, Excel, SQL, Power BI",Full remote,2024-09-11,9,3,4359
+JOB-1405,Data Analyst,Paris,CDI,Senior (5+ ans),54490,"Excel, SQL, Tableau, Python",Full remote,2024-08-28,8,3,4540
+JOB-1406,Data Analyst,Marseille,Stage,Junior (0-2 ans),38239,"Tableau, Pandas, Python",Full remote,2024-02-21,2,1,3186
+JOB-1407,Data Analyst,Strasbourg,CDI,Senior (5+ ans),47139,"Power BI, Pandas",Hybride,2024-10-01,10,4,3928
+JOB-1408,Data Scientist,Marseille,Alternance,Junior (0-2 ans),43704,"SQL, TensorFlow, Scikit-learn",Hybride,2024-12-02,12,4,3642
+JOB-1409,Data Scientist,Rennes,CDD,Junior (0-2 ans),48924,"PyTorch, Statistiques, Scikit-learn",Full remote,2024-04-22,4,2,4077
+JOB-1410,Data Scientist,Lille,CDI,Intermédiaire (2-5 ans),47362,"Python, SQL, TensorFlow, Statistiques",Full remote,2024-05-07,5,2,3946
+JOB-1411,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),48994,"Pandas, Tableau, Excel",Full remote,2024-06-16,6,2,4082
+JOB-1412,Data Scientist,Nantes,CDD,Senior (5+ ans),69908,"PyTorch, SQL",Présentiel,2024-01-25,1,1,5825
+JOB-1413,ML Engineer,Grenoble,CDI,Intermédiaire (2-5 ans),66481,"PyTorch, Kubernetes",Hybride,2024-01-06,1,1,5540
+JOB-1414,Data Engineer,Lyon,CDI,Intermédiaire (2-5 ans),53738,"Airflow, Docker, SQL, AWS",Présentiel,2024-05-14,5,2,4478
+JOB-1415,Data Scientist,Paris,CDI,Senior (5+ ans),71839,"TensorFlow, Scikit-learn, PyTorch",Hybride,2024-09-06,9,3,5986
+JOB-1416,ML Engineer,Lyon,CDI,Senior (5+ ans),72795,"Docker, Python, FastAPI, PyTorch",Présentiel,2024-01-14,1,1,6066
+JOB-1417,NLP Engineer,Paris,CDI,Intermédiaire (2-5 ans),76021,"Python, BERT",Présentiel,2024-05-31,5,2,6335
+JOB-1418,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),46639,"Tableau, Python",Hybride,2024-09-18,9,3,3886
+JOB-1419,Data Analyst,Marseille,CDI,Junior (0-2 ans),44017,"Pandas, Excel, Python, Tableau",Présentiel,2024-09-25,9,3,3668
+JOB-1420,Data Analyst,Lyon,CDI,Intermédiaire (2-5 ans),42808,"Python, Excel, Pandas, SQL",Présentiel,2024-03-25,3,1,3567
+JOB-1421,Data Engineer,Marseille,CDI,Senior (5+ ans),67150,"SQL, AWS, Airflow, Python",Hybride,2024-01-26,1,1,5595
+JOB-1423,NLP Engineer,Paris,CDI,Intermédiaire (2-5 ans),60626,"Hugging Face, BERT, Python",Full remote,2025-01-21,1,1,5052
+JOB-1424,Data Scientist,Paris,Alternance,Senior (5+ ans),76481,"SQL, Scikit-learn",Présentiel,2024-08-02,8,3,6373
+JOB-1425,Data Scientist,Paris,Alternance,Junior (0-2 ans),52602,"Scikit-learn, SQL, Python",Présentiel,2025-01-13,1,1,4383
+JOB-1426,Data Engineer,Nantes,CDI,Junior (0-2 ans),54766,"Spark, Python, AWS",Présentiel,2024-06-08,6,2,4563
+JOB-1427,Data Scientist,Bordeaux,CDD,Junior (0-2 ans),45998,"TensorFlow, Python, SQL",Full remote,2024-02-06,2,1,3833
+JOB-1428,BI Analyst,Bordeaux,Alternance,Senior (5+ ans),42403,"Excel, Tableau",Full remote,2024-11-16,11,4,3533
+JOB-1429,Data Scientist,Toulouse,Alternance,Intermédiaire (2-5 ans),63077,"TensorFlow, Scikit-learn, Python",Full remote,2025-01-09,1,1,5256
+JOB-1430,Data Engineer,Toulouse,CDI,Senior (5+ ans),70780,"Airflow, Docker, AWS, Python",Présentiel,2024-02-23,2,1,5898
+JOB-1431,BI Analyst,Paris,Alternance,Junior (0-2 ans),49149,"ETL, DAX, Tableau",Hybride,2024-12-07,12,4,4095
+JOB-1432,ML Engineer,Grenoble,CDI,Junior (0-2 ans),48294,"PyTorch, MLflow, Kubernetes",Full remote,2024-10-29,10,4,4024
+JOB-1433,Data Scientist,Paris,Stage,Senior (5+ ans),75144,"Statistiques, PyTorch, SQL",Présentiel,2024-09-22,9,3,6262
+JOB-1434,BI Analyst,Nantes,CDI,Junior (0-2 ans),42882,"SQL, DAX, ETL, Excel",Full remote,2024-07-03,7,3,3573
+JOB-1435,Data Engineer,Nantes,CDD,Senior (5+ ans),63136,"Docker, Python, Spark, Airflow",Hybride,2024-08-23,8,3,5261
+JOB-1436,Data Engineer,Lyon,Stage,Senior (5+ ans),64064,"Docker, Airflow, Python, AWS",Présentiel,2024-04-02,4,2,5338
+JOB-1437,Data Analyst,Rennes,CDI,Senior (5+ ans),52009,"Pandas, Power BI",Hybride,2024-07-02,7,3,4334
+JOB-1438,ML Engineer,Paris,Stage,Junior (0-2 ans),60424,"Python, Docker, Kubernetes",Présentiel,2024-11-21,11,4,5035
+JOB-1439,Data Analyst,Lille,CDI,Senior (5+ ans),46007,"Pandas, Excel, Power BI, Python",Full remote,2024-09-12,9,3,3833
+JOB-1440,BI Analyst,Paris,CDD,Intermédiaire (2-5 ans),49961,"Tableau, ETL",Full remote,2025-01-04,1,1,4163
+JOB-1441,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),52154,"Python, Excel, Power BI",Hybride,2024-06-21,6,2,4346
+JOB-1442,ML Engineer,Strasbourg,Alternance,Senior (5+ ans),77439,"Python, FastAPI, PyTorch",Présentiel,2024-06-07,6,2,6453
+JOB-1443,BI Analyst,Nantes,CDD,Senior (5+ ans),41435,"Power BI, Excel, SQL, DAX",Full remote,2024-02-16,2,1,3452
+JOB-1444,Data Engineer,Strasbourg,CDD,Senior (5+ ans),62571,"Docker, Spark",Présentiel,2024-06-30,6,2,5214
+JOB-1445,Data Scientist,Strasbourg,CDI,Senior (5+ ans),62382,"Statistiques, PyTorch, Python",Hybride,2024-04-25,4,2,5198
+JOB-1446,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),59896,"Python, SQL, Scikit-learn",Présentiel,2024-04-22,4,2,4991
+JOB-1447,Data Analyst,Paris,CDD,Junior (0-2 ans),40568,"Excel, Python",Full remote,2024-11-09,11,4,3380
+JOB-1448,Data Scientist,Paris,CDD,Senior (5+ ans),77117,"SQL, Scikit-learn",Présentiel,2024-10-24,10,4,6426
+JOB-1449,Data Scientist,Toulouse,Stage,Intermédiaire (2-5 ans),59771,"PyTorch, TensorFlow, Statistiques",Hybride,2024-07-08,7,3,4980
+JOB-1450,Data Scientist,Strasbourg,CDI,Intermédiaire (2-5 ans),64649,"PyTorch, Scikit-learn",Hybride,2024-12-25,12,4,5387
+JOB-1451,Data Analyst,Lyon,CDI,Senior (5+ ans),52491,"Pandas, Power BI, Excel, SQL",Présentiel,2024-04-26,4,2,4374
+JOB-1452,Data Engineer,Nantes,CDD,Intermédiaire (2-5 ans),64527,"Airflow, Spark",Présentiel,2024-01-28,1,1,5377
+JOB-1453,Data Scientist,Paris,CDD,Junior (0-2 ans),49495,"Python, Statistiques",Hybride,2024-10-13,10,4,4124
+JOB-1454,Data Engineer,Strasbourg,CDI,Intermédiaire (2-5 ans),64859,"Docker, Spark",Full remote,2025-01-03,1,1,5404
+JOB-1455,Data Analyst,Paris,Alternance,Junior (0-2 ans),50725,"Power BI, Pandas, Python, Tableau",Full remote,2024-12-04,12,4,4227
+JOB-1456,Data Scientist,Lyon,CDD,Intermédiaire (2-5 ans),55073,"Statistiques, SQL, Scikit-learn, TensorFlow",Présentiel,2024-10-27,10,4,4589
+JOB-1457,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),64488,"Statistiques, Python, PyTorch",Présentiel,2024-02-02,2,1,5374
+JOB-1458,Data Scientist,Bordeaux,Alternance,Junior (0-2 ans),44752,"Scikit-learn, PyTorch, Python, TensorFlow",Hybride,2025-01-08,1,1,3729
+JOB-1459,Data Analyst,Paris,Stage,Intermédiaire (2-5 ans),55444,"Power BI, Pandas, Tableau, Excel",Hybride,2024-03-11,3,1,4620
+JOB-1460,ML Engineer,Paris,CDI,Junior (0-2 ans),60454,"Docker, Kubernetes, Python",Full remote,2024-05-13,5,2,5037
+JOB-1461,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),67140,"SQL, Python, TensorFlow",Full remote,2024-11-06,11,4,5595
+JOB-1462,Data Analyst,Lyon,CDD,Junior (0-2 ans),41353,"Tableau, SQL",Full remote,2024-06-16,6,2,3446
+JOB-1463,Data Scientist,Paris,Stage,Intermédiaire (2-5 ans),56755,"Scikit-learn, PyTorch",Présentiel,2024-11-13,11,4,4729
+JOB-1464,Data Scientist,Lyon,Stage,Junior (0-2 ans),49437,"Scikit-learn, Statistiques, TensorFlow, SQL",Full remote,2024-08-13,8,3,4119
+JOB-1465,Data Engineer,Marseille,CDI,Junior (0-2 ans),49799,"Python, AWS, Docker",Présentiel,2024-03-02,3,1,4149
+JOB-1466,ML Engineer,Paris,CDI,Intermédiaire (2-5 ans),80580,"MLflow, FastAPI",Full remote,2024-02-21,2,1,6715
+JOB-1467,Data Scientist,Toulouse,Stage,Senior (5+ ans),68476,"PyTorch, Statistiques, SQL",Hybride,2024-02-29,2,1,5706
+JOB-1468,Data Engineer,Paris,CDI,Junior (0-2 ans),57282,"SQL, Airflow, Python",Hybride,2024-01-31,1,1,4773
+JOB-1469,BI Analyst,Strasbourg,Alternance,Senior (5+ ans),48954,"DAX, SQL, ETL, Tableau",Présentiel,2024-06-13,6,2,4079
+JOB-1470,BI Analyst,Lyon,Alternance,Intermédiaire (2-5 ans),43346,"ETL, Power BI, Tableau, DAX",Full remote,2024-08-17,8,3,3612
+JOB-1471,ML Engineer,Paris,CDD,Intermédiaire (2-5 ans),63742,"Python, Kubernetes, FastAPI",Hybride,2024-02-23,2,1,5311
+JOB-1472,Data Scientist,Lyon,CDI,Intermédiaire (2-5 ans),58296,"PyTorch, Python, Statistiques",Full remote,2024-02-15,2,1,4858
+JOB-1473,Data Scientist,Toulouse,Stage,Intermédiaire (2-5 ans),54813,"TensorFlow, Python, Statistiques, SQL",Hybride,2024-07-16,7,3,4567
+JOB-1474,Data Analyst,Rennes,CDI,Senior (5+ ans),54645,"Pandas, Tableau, Python",Présentiel,2024-07-08,7,3,4553
+JOB-1475,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),60617,"SQL, Spark",Full remote,2024-12-31,12,4,5051
+JOB-1476,Data Analyst,Paris,CDD,Junior (0-2 ans),44109,"Python, SQL, Excel",Full remote,2024-05-03,5,2,3675
+JOB-1477,Data Engineer,Strasbourg,CDI,Junior (0-2 ans),53707,"SQL, Spark, Airflow",Full remote,2024-03-20,3,1,4475
+JOB-1478,Data Analyst,Paris,CDD,Senior (5+ ans),60105,"Pandas, Tableau, Excel",Full remote,2024-11-30,11,4,5008
+JOB-1479,Data Engineer,Paris,CDD,Intermédiaire (2-5 ans),65020,"Airflow, Spark, SQL",Hybride,2024-05-09,5,2,5418
+JOB-1480,Data Engineer,Non renseigné,CDI,Intermédiaire (2-5 ans),66422,"SQL, Docker, Python",Présentiel,2024-02-28,2,1,5535
+JOB-1481,Data Analyst,Strasbourg,CDI,Junior (0-2 ans),38342,"Python, Excel, Power BI",Hybride,2024-10-01,10,4,3195
+JOB-1482,Data Analyst,Marseille,CDI,Senior (5+ ans),54078,"Python, SQL, Power BI",Full remote,2024-03-06,3,1,4506
+JOB-1483,Data Scientist,Paris,CDI,Junior (0-2 ans),51570,"SQL, Scikit-learn",Full remote,2025-01-25,1,1,4297
+JOB-1484,Data Engineer,Paris,CDI,Intermédiaire (2-5 ans),69455,"SQL, Airflow, Python, Spark",Présentiel,2025-01-27,1,1,5787
+JOB-1485,MLOps Engineer,Bordeaux,Alternance,Junior (0-2 ans),51098,"Kubernetes, CI/CD",Hybride,2024-03-30,3,1,4258
+JOB-1486,Data Scientist,Paris,CDD,Intermédiaire (2-5 ans),70147,"TensorFlow, Statistiques",Full remote,2024-04-25,4,2,5845
+JOB-1487,Data Analyst,Paris,CDD,Intermédiaire (2-5 ans),49628,"SQL, Python, Excel",Présentiel,2024-03-23,3,1,4135
+JOB-1488,Data Analyst,Rennes,CDI,Intermédiaire (2-5 ans),43093,"Tableau, Pandas, SQL",Présentiel,2025-01-03,1,1,3591
+JOB-1489,Data Analyst,Rennes,CDI,Junior (0-2 ans),40658,"Pandas, Python",Full remote,2024-07-14,7,3,3388
+JOB-1490,Data Analyst,Paris,CDI,Intermédiaire (2-5 ans),50344,"Pandas, SQL",Présentiel,2024-10-06,10,4,4195
+JOB-1491,Data Analyst,Toulouse,Stage,Senior (5+ ans),47896,"Power BI, Excel, Pandas, Python",Présentiel,2024-05-01,5,2,3991
+JOB-1492,Data Engineer,Toulouse,CDI,Senior (5+ ans),62988,"Airflow, SQL, Docker",Présentiel,2024-07-03,7,3,5249
+JOB-1493,Data Analyst,Paris,Alternance,Senior (5+ ans),56483,"Excel, Python, Pandas",Présentiel,2024-01-11,1,1,4706
+JOB-1494,Data Scientist,Paris,CDI,Intermédiaire (2-5 ans),61462,"Scikit-learn, SQL, PyTorch, TensorFlow",Hybride,2024-04-16,4,2,5121
+JOB-1495,NLP Engineer,Paris,CDI,Intermédiaire (2-5 ans),65328,"Transformers, LangChain, spaCy",Hybride,2024-06-15,6,2,5444
+JOB-1496,Data Engineer,Paris,CDI,Junior (0-2 ans),56555,"SQL, AWS, Docker, Spark",Présentiel,2024-11-12,11,4,4712
+JOB-1497,Data Scientist,Non renseigné,Alternance,Senior (5+ ans),61682,"PyTorch, TensorFlow, Scikit-learn",Hybride,2024-03-13,3,1,5140
+JOB-1498,Data Scientist,Lyon,CDI,Senior (5+ ans),65626,"SQL, Python, Scikit-learn, Statistiques",Hybride,2024-10-09,10,4,5468
+JOB-1499,BI Analyst,Nantes,Stage,Intermédiaire (2-5 ans),42665,"SQL, Power BI, Excel",Présentiel,2024-12-07,12,4,3555
+JOB-1500,Data Analyst,Grenoble,CDD,Senior (5+ ans),45933,"Power BI, Tableau, Python, SQL",Hybride,2024-06-11,6,2,3827
